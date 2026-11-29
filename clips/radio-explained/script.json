@@ -19,22 +19,18 @@
         "F199",
         "F252"
       ],
-      "text": "GTA 5 never let you do this. GTA 6 does: listen to the radio on foot.",
+      "text": "GTA 5 never let you do this. GTA 6 does. Radio on foot.",
       "visual": "screenshots/People/Real Dimez/Real_Dimez_04.jpg",
       "focus": 0.45,
       "dim": 0.12,
-      "headline": "1/5 · ON FOOT",
+      "headline": "1/5 · GTA 5 vs 6",
       "scene": {
         "type": "slam",
         "pos": "low",
+        "hide": true,
         "em": [
           "never",
           "foot."
-        ],
-        "lit": [
-          "gta",
-          "5",
-          "never"
         ]
       }
     },
@@ -92,8 +88,7 @@
         "value": 17,
         "label": "radio stations",
         "sub": "240+ songs at launch",
-        "word": "17",
-        "count": false
+        "word": "17"
       }
     },
     {
@@ -146,7 +141,7 @@
     },
     {
       "fact": "CTA",
-      "text": "Will you keep the radio on? Comment below.",
+      "text": "Radio on foot: will you keep it on? Comment below.",
       "visual": "screenshots/People/Real Dimez/Real_Dimez_04.jpg",
       "focus": 0.45,
       "dim": 0.15,

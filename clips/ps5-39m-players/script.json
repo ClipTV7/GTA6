@@ -3,9 +3,9 @@
   "format": "explainer",
   "theme": "news",
   "tag": "GTA 6 NEWS",
-  "kicker": "SONY RECORD · NOV 19-22",
+  "kicker": "SONY'S 39M · NOV 19-22",
   "title": "39 million PS5 players for GTA 6: what it really means",
-  "yt_title": "Did GTA 6 really sell 39 MILLION on PS5? 🎮 Not quite",
+  "yt_title": "Did GTA 6 really sell 39 MILLION on PS5? 🎮 It's FAKE",
   "description": "Did GTA 6 really sell 39 million on PS5? No. Sony says over 39 million unique players played it on PS5 in its first four days, November 19-22, the biggest launch in PlayStation history (Kotaku). Reportedly, that's about 683 million hours played. But '39 million copies sold' is fake: Sony counted players, not sales. Take-Two's official number is 32.5 million copies sold before launch, plus $3.79B on day one. Are you one of the 39 million? Comment below.",
   "rumor_note": "Reported (Sony's original post not checked): about 683 million hours played on PS5 in four days.",
   "tiktok_caption": "Did GTA 6 really sell 39 MILLION on PS5? 🎮 Are you one of them? 👇",
@@ -32,6 +32,8 @@
           "sell"
         ],
         "lit": [
+          "really",
+          "sell",
           "39",
           "million",
           "ps5?"
@@ -101,7 +103,7 @@
             "reveal_word": "fake"
           },
           {
-            "t": "Official: 32.5M sold pre-release (Take-Two)",
+            "t": "32.5M sold pre-launch · all platforms",
             "status": "CONFIRMED",
             "word": "officially"
           }
