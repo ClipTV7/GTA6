@@ -3,61 +3,127 @@
   "format": "explainer",
   "title": "GTA 6 radio vs GTA 5: what changed",
   "yt_title": "GTA 6 radio works ON FOOT now 🎧 vs GTA 5",
-  "description": "Can you listen to the radio on foot in GTA 6? Yes: Rockstar says you can play radio and podcasts while walking around, something GTA 5 never allowed (VGC, GameSpot). Guides reportedly say you need headphones, an idea Rockstar reportedly tried back in 2002. GTA 5 launched with 17 stations and more than 240 songs; GTA 6 has no official count yet, and guides reportedly list between 20 and 22 stations. Streamers: a Mute Licensed Music setting reportedly cuts licensed songs only (Shacknews). No spoilers. Which station is your favorite? Comment below.",
-  "rumor_note": "Rumor (guides): headphones needed for on-foot radio, 20-22 stations, and the Mute Licensed Music setting (one reliable outlet).",
-  "tiktok_caption": "GTA 6 radio works ON FOOT now 🎧 Favorite station? 👇",
-  "hashtags": ["#GTA6", "#GTAVI", "#GTA", "#GTARadio", "#GTA6Tips"],
+  "description": "GTA 5 never let you do this. GTA 6 does: Rockstar says you can listen to the radio and podcasts on foot (VGC). Guides reportedly say you need headphones, and a former Rockstar dev says they tried the idea back in 2002 (GamesRadar, single source). GTA 5 launched with 17 stations and more than 240 songs; GTA 6 has no official count yet, and guides reportedly list between 20 and 22 stations. Streamers: a Mute Licensed Music setting reportedly cuts licensed songs only (Shacknews, single source). No spoilers. Will you keep the radio on? Comment below.",
+  "rumor_note": "Rumor (guides / single sources): headphones needed for on-foot radio, the 2002 anecdote, 20-22 stations, and the Mute Licensed Music setting.",
+  "tiktok_caption": "GTA 5 never let you do this 🎧 GTA 6 radio works ON FOOT. Radio on or off? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#GTARadio",
+    "#GTA6Tips"
+  ],
   "lines": [
     {
-      "fact": ["F199", "F252"],
-      "text": "Can you listen to the radio on foot in GTA 6? Yes. GTA 5 never let you do that.",
-      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_08.jpg",
-      "focus": 0.5,
+      "fact": [
+        "F199",
+        "F252"
+      ],
+      "text": "GTA 5 never let you do this. GTA 6 does: listen to the radio on foot.",
+      "visual": "screenshots/People/Real Dimez/Real_Dimez_04.jpg",
+      "focus": 0.45,
       "dim": 0.12,
-      "headline": "1/4 · ON FOOT",
-      "scene": {"type": "cards", "title": "Radio", "items": [
-        {"t": "GTA 5: vehicles only", "ok": false, "word": "never"},
-        {"t": "GTA 6: on foot too", "ok": true, "word": "yes."}]}
+      "headline": "1/5 · ON FOOT",
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "never",
+          "foot."
+        ],
+        "lit": [
+          "gta",
+          "5",
+          "never"
+        ]
+      }
     },
     {
       "fact": "F199",
       "text": "Rockstar says you can play radio and podcasts while walking around.",
-      "visual": "screenshots/People/Real Dimez/Real_Dimez_04.jpg",
-      "focus": 0.5,
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_08.jpg",
+      "focus": 0.62,
       "dim": 0.22,
-      "headline": "2/4 · PER ROCKSTAR",
-      "scene": {"type": "route", "kicker": "Confirmed by Rockstar", "title": "Radio + podcasts", "sub": "While walking around", "from": "CAR RADIO", "to": "ON FOOT", "go_word": "walking"}
+      "headline": "2/5 · PER ROCKSTAR",
+      "scene": {
+        "type": "route",
+        "kicker": "Confirmed by Rockstar",
+        "title": "Radio + podcasts",
+        "sub": "While walking around",
+        "from": "CAR RADIO",
+        "to": "ON FOOT",
+        "go_word": "walking"
+      }
     },
     {
       "fact": "F245",
-      "text": "Guides reportedly say you need headphones for it. Rockstar tried a similar idea back in 2002.",
+      "text": "Guides reportedly say you need headphones for it. A former Rockstar dev says they tried it back in 2002.",
       "visual": "screenshots/People/DreQuan Priest/DreQuan_Priest_04.jpg",
       "focus": 0.5,
       "dim": 0.22,
-      "headline": "HEADPHONES?",
-      "scene": {"type": "cards", "title": "Reported", "items": [
-        {"t": "Headphones needed (guides)", "status": "RUMOR", "word": "headphones"},
-        {"t": "Tried for Vice City in 2002", "status": "RUMOR", "word": "2002"}]}
+      "headline": "3/5 · HEADPHONES?",
+      "scene": {
+        "type": "cards",
+        "title": "Reported",
+        "items": [
+          {
+            "t": "Headphones needed (guides)",
+            "status": "RUMOR",
+            "word": "headphones"
+          },
+          {
+            "t": "Tried for Vice City in 2002",
+            "status": "RUMOR",
+            "word": "2002"
+          }
+        ]
+      }
     },
     {
       "fact": "F252",
       "text": "GTA 5 launched with 17 stations and more than 240 songs.",
-      "visual": "screenshots/Places/Vice City/Vice_City_22.jpg",
+      "visual": "screenshots/Places/Grassrivers/Grassrivers_05.jpg",
       "focus": 0.5,
       "dim": 0.22,
-      "headline": "3/4 · GTA 5 (2013)",
-      "scene": {"type": "stat", "title": "GTA 5 at launch", "value": 17, "label": "radio stations", "sub": "240+ songs · Red Bull", "word": "17", "count": false}
+      "headline": "4/5 · GTA 5 (2013)",
+      "scene": {
+        "type": "stat",
+        "title": "GTA 5 at launch",
+        "value": 17,
+        "label": "radio stations",
+        "sub": "240+ songs at launch",
+        "word": "17",
+        "count": false
+      }
     },
     {
-      "fact": ["F200", "F252"],
+      "fact": [
+        "F200",
+        "F252"
+      ],
       "text": "GTA 6 has no official count yet. Guides reportedly list between 20 and 22 stations.",
       "visual": "screenshots/Places/Vice City/Vice_City_17.jpg",
       "focus": 0.5,
       "dim": 0.22,
-      "headline": "4/4 · GTA 6",
-      "scene": {"type": "bars", "title": "Radio stations", "note": "GTA 6: guides only · no official total", "rows": [
-        {"label": "GTA 5", "value": 17, "text": "17"},
-        {"label": "GTA 6", "value": 21, "text": "20-22?", "word": "between"}]}
+      "headline": "5/5 · GTA 6",
+      "scene": {
+        "type": "bars",
+        "title": "Radio stations",
+        "note": "GTA 6: guides only · no official total",
+        "rows": [
+          {
+            "label": "GTA 5 (launch)",
+            "value": 17,
+            "text": "17"
+          },
+          {
+            "label": "GTA 6",
+            "value": 21,
+            "text": "20-22?",
+            "word": "between"
+          }
+        ]
+      }
     },
     {
       "fact": "F262",
@@ -66,17 +132,37 @@
       "focus": 0.55,
       "dim": 0.22,
       "headline": "STREAMER TIP",
-      "scene": {"type": "cards", "title": "Settings › Audio", "items": [
-        {"t": "Mute Licensed Music", "status": "RUMOR", "word": "mute"}]}
+      "scene": {
+        "type": "cards",
+        "title": "Settings › Audio",
+        "items": [
+          {
+            "t": "Mute Licensed Music",
+            "status": "RUMOR",
+            "word": "mute"
+          }
+        ]
+      }
     },
     {
       "fact": "CTA",
-      "text": "Which station is your favorite? Comment below.",
-      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_08.jpg",
-      "focus": 0.5,
+      "text": "Will you keep the radio on? Comment below.",
+      "visual": "screenshots/People/Real Dimez/Real_Dimez_04.jpg",
+      "focus": 0.45,
       "dim": 0.15,
-      "headline": "YOUR STATION?",
-      "scene": {"type": "list", "title": "You listen to…", "items": ["Hip-hop", "Rock & pop", "Talk & podcasts", "Radio off"], "letters": true, "active": "cycle", "cta": "COMMENT BELOW ↓"}
+      "headline": "RADIO ON?",
+      "scene": {
+        "type": "list",
+        "title": "Your radio",
+        "items": [
+          "Always on",
+          "Headphones on foot",
+          "Radio off"
+        ],
+        "letters": true,
+        "active": "cycle",
+        "cta": "COMMENT BELOW ↓"
+      }
     }
   ]
 }

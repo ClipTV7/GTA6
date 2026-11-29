@@ -5,10 +5,10 @@
   "tag": "GTA 6 NEWS",
   "kicker": "SONY RECORD · NOV 19-22",
   "title": "39 million PS5 players for GTA 6: what it really means",
-  "yt_title": "39 MILLION played GTA 6 on PS5… but it's not sales 🎮",
-  "description": "Is GTA 6 the biggest PlayStation launch ever? Sony says yes: over 39 million unique players played it on PS5 in its first four days, November 19-22 (Kotaku, GamesRadar). Reportedly, that's about 683 million hours played. But '39 million copies sold' is fake: Sony counted players, not sales, and gave no sales figure. The only official sales numbers are Take-Two's 32.5M pre-release copies and $3.79B on day one. Are you one of the 39 million? Comment below.",
+  "yt_title": "Did GTA 6 really sell 39 MILLION on PS5? 🎮 Not quite",
+  "description": "Did GTA 6 really sell 39 million on PS5? No. Sony says over 39 million unique players played it on PS5 in its first four days, November 19-22, the biggest launch in PlayStation history (Kotaku). Reportedly, that's about 683 million hours played. But '39 million copies sold' is fake: Sony counted players, not sales. Take-Two's official number is 32.5 million copies sold before launch, plus $3.79B on day one. Are you one of the 39 million? Comment below.",
   "rumor_note": "Reported (Sony's original post not checked): about 683 million hours played on PS5 in four days.",
-  "tiktok_caption": "39 MILLION played GTA 6 on PS5… but it's not sales 🎮 Are you one of them? 👇",
+  "tiktok_caption": "Did GTA 6 really sell 39 MILLION on PS5? 🎮 Are you one of them? 👇",
   "hashtags": [
     "#GTA6",
     "#GTAVI",
@@ -19,7 +19,7 @@
   "lines": [
     {
       "fact": "F254",
-      "text": "Is GTA 6 the biggest PlayStation launch ever?",
+      "text": "Did GTA 6 really sell 39 million on PS5?",
       "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_01.jpg",
       "focus": 0.45,
       "dim": 0.12,
@@ -28,20 +28,19 @@
         "type": "slam",
         "pos": "low",
         "em": [
-          "biggest",
-          "ever?"
+          "39",
+          "sell"
         ],
         "lit": [
-          "gta",
-          "6",
-          "biggest",
-          "playstation"
+          "39",
+          "million",
+          "ps5?"
         ]
       }
     },
     {
       "fact": "F254",
-      "text": "Sony says over 39 million people played it on PS5 in four days.",
+      "text": "Sony counts over 39 million players on PS5 in its first four days.",
       "visual": "screenshots/Places/Vice City/Vice_City_13.jpg",
       "focus": 0.5,
       "dim": 0.22,
@@ -78,11 +77,12 @@
     {
       "fact": [
         "F256",
-        "F254"
+        "F254",
+        "F166"
       ],
-      "text": "But 39 million copies sold is fake. Sony counted players, not sales.",
-      "visual": "screenshots/People/Boobie Ike/Boobie_Ike_01.jpg",
-      "focus": 0.45,
+      "text": "But 39 million copies sold is fake. Sony counted players, not sales. Officially, Take-Two says it sold 32.5 million before launch.",
+      "visual": "screenshots/Places/Vice City/Vice_City_10.jpg",
+      "focus": 0.5,
       "dim": 0.22,
       "headline": "REAL OR NOT?",
       "scene": {
@@ -99,6 +99,11 @@
             "status": "FALSE",
             "word": "copies",
             "reveal_word": "fake"
+          },
+          {
+            "t": "Official: 32.5M sold pre-release (Take-Two)",
+            "status": "CONFIRMED",
+            "word": "officially"
           }
         ]
       }
