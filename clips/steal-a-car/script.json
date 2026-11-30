@@ -1,0 +1,164 @@
+{
+  "slug": "steal-a-car",
+  "format": "explainer",
+  "title": "How to steal a car in GTA 6: tools and trackers",
+  "yt_title": "You can't just steal ANY car in GTA 6 🚗 Here's why",
+  "description": "Can you still hotwire any car in GTA 6? Not anymore: Rockstar says you need tools (GamesRadar). For older cars, a Slim Jim gets you in; for keyless cars, you need a Key Cloner (Guardian interview via Vice, PC Gamer). If someone's driving, you can still carjack them. A phone app reportedly scans a parked car first: locks, alarm and any tracker. Many expensive cars reportedly carry a tracker: a yellow one calls the cops if you stop and can be removed at a Pay 'n' Spray, a red one reportedly can't be removed, so keep moving or ditch the car (Shacknews, unconfirmed). No spoilers. Which car are you stealing first? Comment below.",
+  "rumor_note": "Rumor (one reliable outlet + guides): yellow and red car trackers and how they work.",
+  "tiktok_caption": "You can't just steal ANY car in GTA 6 🚗 Which one first? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#GTA6Tips",
+    "#Rockstar"
+  ],
+  "lines": [
+    {
+      "fact": "F266",
+      "text": "Can you still hotwire any car in GTA 6? Not anymore. Rockstar says you need tools.",
+      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_06.jpg",
+      "focus": 0.5,
+      "dim": 0.12,
+      "headline": "1/3 · TOOLS",
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "hide": true,
+        "em": [
+          "hotwire",
+          "tools."
+        ]
+      }
+    },
+    {
+      "fact": [
+        "F266",
+        "F062"
+      ],
+      "text": "For older cars, a Slim Jim gets you in. For keyless cars, you need a Key Cloner. And if someone's driving, you can still carjack them.",
+      "visual": "screenshots/Places/Vice City/Vice_City_09.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "2/3 · WHICH TOOL?",
+      "scene": {
+        "type": "list",
+        "title": "Car → what you need",
+        "items": [
+          "Older car → Slim Jim",
+          "Keyless car → Key Cloner",
+          "Someone driving → carjack"
+        ],
+        "active": "words",
+        "item_words": [
+          "older",
+          "keyless",
+          "driving"
+        ]
+      }
+    },
+    {
+      "fact": "F268",
+      "text": "Your phone reportedly scans a parked car first: locks, alarm, and any tracker.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_04.jpg",
+      "focus": 0.45,
+      "dim": 0.22,
+      "headline": "SCAN IT FIRST",
+      "scene": {
+        "type": "list",
+        "title": "Phone scan · reported",
+        "items": [
+          "Locks",
+          "Alarm",
+          "Tracker"
+        ],
+        "active": "words",
+        "item_words": [
+          "locks",
+          "alarm",
+          "tracker"
+        ]
+      }
+    },
+    {
+      "fact": "F267",
+      "text": "But many expensive cars reportedly carry a tracker.",
+      "visual": "screenshots/Places/Vice City/Vice_City_24.jpg",
+      "focus": 0.4,
+      "dim": 0.22,
+      "headline": "3/3 · TRACKERS",
+      "scene": {
+        "type": "cards",
+        "title": "Reported by guides",
+        "items": [
+          {
+            "t": "High-end cars: GPS tracker",
+            "status": "RUMOR",
+            "word": "tracker"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F267",
+      "text": "A yellow tracker reportedly calls the cops if you stop. You can remove it at a Pay and Spray.",
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_12.jpg",
+      "focus": 0.45,
+      "dim": 0.22,
+      "headline": "YELLOW TRACKER",
+      "scene": {
+        "type": "route",
+        "kicker": "Reported",
+        "title": "Yellow tracker",
+        "sub": "Stop too long and the cops know",
+        "from": "YELLOW TRACKER",
+        "to": "PAY 'N' SPRAY",
+        "go_word": "remove"
+      }
+    },
+    {
+      "fact": "F267",
+      "text": "A red one reportedly can't be removed. Keep moving, or ditch the car.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_11.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "RED TRACKER",
+      "scene": {
+        "type": "cards",
+        "title": "Reported",
+        "items": [
+          {
+            "t": "Red tracker: can't be removed",
+            "status": "RUMOR",
+            "word": "removed"
+          },
+          {
+            "t": "Slow down and you're reported",
+            "status": "RUMOR",
+            "word": "moving"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "CTA",
+      "text": "Which car are you stealing first? Comment below.",
+      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_06.jpg",
+      "focus": 0.5,
+      "dim": 0.15,
+      "headline": "YOUR PICK?",
+      "scene": {
+        "type": "list",
+        "title": "First steal",
+        "items": [
+          "Old classic",
+          "Keyless supercar",
+          "Whatever's closest"
+        ],
+        "letters": true,
+        "active": "cycle",
+        "cta": "COMMENT BELOW ↓"
+      }
+    }
+  ]
+}
