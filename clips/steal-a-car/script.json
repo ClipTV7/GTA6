@@ -3,7 +3,7 @@
   "format": "explainer",
   "title": "How to steal a car in GTA 6: tools and trackers",
   "yt_title": "You can't just steal ANY car in GTA 6 🚗 Here's why",
-  "description": "Can you still hotwire any car in GTA 6? Not anymore: Rockstar says you need tools (GamesRadar). For older cars, a Slim Jim gets you in; for keyless cars, you need a Key Cloner (Guardian interview via Vice). If someone's driving, you can still carjack them. A phone app reportedly scans a parked car first: locks, alarm and any tracker. Many expensive cars reportedly carry a tracker: a yellow one calls the cops if you stop and can be removed at a Pay 'n' Spray, a red one reportedly can't be removed, so keep moving or ditch the car (Shacknews, unconfirmed). No spoilers. Can you still hotwire any car? Not without the right tool. Comment your first steal.",
+  "description": "Can you still hotwire any car in GTA 6? Not anymore: Rockstar says you need tools (GamesRadar). For older cars, a Slim Jim gets you in; for keyless cars, you need a Key Cloner (Guardian interview via Vice). If someone's driving, you can still carjack them. A phone app reportedly scans a parked car first: locks, alarm and any tracker. Many expensive cars reportedly carry a tracker: a yellow one may call the cops if you stop and can be removed at a Pay 'n' Spray, a red one reportedly can't be removed, so keep moving or ditch the car (Shacknews, unconfirmed). No spoilers. Can you still hotwire any car? Not without the right tool. Comment your first steal.",
   "rumor_note": "Rumor (one reliable outlet + guides): yellow and red car trackers and how they work.",
   "tiktok_caption": "You can't just steal ANY car in GTA 6 🚗 Which one first? 👇",
   "hashtags": [
@@ -35,7 +35,8 @@
           "hotwire",
           "any",
           "car"
-        ]
+        ],
+        "hide": true
       }
     },
     {
@@ -89,7 +90,7 @@
     },
     {
       "fact": "F267",
-      "text": "Many expensive cars reportedly carry a tracker.",
+      "text": "But many expensive cars reportedly carry a tracker.",
       "visual": "screenshots/Places/Vice City/Vice_City_24.jpg",
       "focus": 0.4,
       "dim": 0.22,

@@ -6,7 +6,7 @@
   "kicker": "GTA 6 ONLINE · NOV 30",
   "title": "Is GTA 6 Online coming in December?",
   "yt_title": "Is GTA 6 Online coming in DECEMBER? 🌐 Real or fake",
-  "description": "Is GTA 6 Online coming in December? One leaker reportedly claimed it would launch within a month of release, but Rockstar hasn't announced any date or beta yet (Push Square). The viral 'March 2027' press release was reportedly made with AI: it's fake (TalkEsport). Reportedly, insiders point to 2027 instead (Forbes). December or 2027? Comment your guess.",
+  "description": "Is GTA 6 Online coming in December? One leaker reportedly claimed it would launch within a month of release, but Rockstar hasn't announced any date or beta yet (Push Square). The viral 'March 2027' press release was reportedly made with AI: it's fake (TalkEsport). Recent reports say it could be 2027 instead (Forbes). December or 2027? Comment your guess.",
   "rumor_note": "Rumors: a leaker's 'within a month of launch' claim, and insiders pointing to 2027 (Forbes). No Rockstar announcement.",
   "tiktok_caption": "Is GTA 6 Online coming in DECEMBER? 🌐 December or 2027? 👇",
   "hashtags": [
@@ -98,8 +98,8 @@
         "focus": "current",
         "items": [
           {
-            "t": "No date announced",
-            "status": "CONFIRMED",
+            "t": "Leaker: within a month",
+            "status": "RUMOR",
             "pre": true
           },
           {
@@ -113,7 +113,7 @@
     },
     {
       "fact": "F036",
-      "text": "Reportedly, insiders point to 2027 instead.",
+      "text": "Recent reports say it could be 2027 instead.",
       "visual": "screenshots/Places/Vice City/Vice_City_14.jpg",
       "focus": 0.5,
       "dim": 0.22,
