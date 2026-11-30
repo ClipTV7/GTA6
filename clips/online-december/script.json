@@ -6,10 +6,16 @@
   "kicker": "GTA 6 ONLINE · NOV 30",
   "title": "Is GTA 6 Online coming in December?",
   "yt_title": "Is GTA 6 Online coming in DECEMBER? 🌐 Real or fake",
-  "description": "Is GTA 6 Online coming in December? One leaker reportedly claimed it would launch within a month of release, but Rockstar hasn't announced any date or beta yet (Push Square). The 'March 2027' press release going around is fake, and so is the claim that you must finish 100% of the story to unlock it (Mashable via Yahoo). Will you play it on day one? Comment below.",
-  "rumor_note": "Rumor (leaker, April 2026): GTA 6 Online within a month of release. No Rockstar announcement.",
-  "tiktok_caption": "Is GTA 6 Online coming in DECEMBER? 🌐 Day one for you? 👇",
-  "hashtags": ["#GTA6", "#GTAVI", "#GTAOnline", "#GTA", "#Rockstar"],
+  "description": "Is GTA 6 Online coming in December? One leaker reportedly claimed it would launch within a month of release, but Rockstar hasn't announced any date or beta yet (Push Square). The viral 'March 2027' press release was reportedly made with AI: it's fake (TalkEsport). Reportedly, insiders point to 2027 instead (Forbes). December or 2027? Comment your guess.",
+  "rumor_note": "Rumors: a leaker's 'within a month of launch' claim, and insiders pointing to 2027 (Forbes). No Rockstar announcement.",
+  "tiktok_caption": "Is GTA 6 Online coming in DECEMBER? 🌐 December or 2027? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTAOnline",
+    "#GTA",
+    "#Rockstar"
+  ],
   "lines": [
     {
       "fact": "F012",
@@ -18,7 +24,24 @@
       "focus": 0.5,
       "dim": 0.12,
       "receipt": false,
-      "scene": {"type": "slam", "pos": "low", "em": ["online", "december?"], "lit": ["gta", "6", "online", "december?"]}
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "online",
+          "december?"
+        ],
+        "lit": [
+          "wait,",
+          "is",
+          "gta",
+          "6",
+          "online",
+          "coming",
+          "in",
+          "december?"
+        ]
+      }
     },
     {
       "fact": "F271",
@@ -27,38 +50,101 @@
       "focus": 0.5,
       "dim": 0.22,
       "headline": "THE LEAK",
-      "scene": {"type": "cards", "title": "Leaker claim · April 2026", "items": [
-        {"t": "Online within a month of launch", "status": "RUMOR", "word": "month"}]}
+      "scene": {
+        "type": "cards",
+        "title": "Leaker claim · April 2026",
+        "items": [
+          {
+            "t": "Online within a month of launch",
+            "status": "RUMOR",
+            "word": "month"
+          }
+        ]
+      }
     },
     {
       "fact": "F012",
       "text": "Rockstar hasn't announced any date or beta yet.",
-      "visual": "screenshots/Places/Vice City/Vice_City_14.jpg",
+      "visual": "screenshots/Places/Vice City/Vice_City_20.jpg",
       "focus": 0.5,
       "dim": 0.22,
       "headline": "ROCKSTAR",
-      "scene": {"type": "cards", "title": "As of Nov 30", "items": [
-        {"t": "No date announced", "status": "CONFIRMED", "word": "date"},
-        {"t": "No beta announced", "status": "CONFIRMED", "word": "beta"}]}
+      "scene": {
+        "type": "cards",
+        "title": "As of Nov 30",
+        "items": [
+          {
+            "t": "No date announced",
+            "status": "CONFIRMED",
+            "word": "date"
+          },
+          {
+            "t": "No beta announced",
+            "status": "CONFIRMED",
+            "word": "beta"
+          }
+        ]
+      }
     },
     {
-      "fact": ["F237", "F224"],
-      "text": "The March 2027 press release is fake. So is the claim you must finish 100 percent of the story.",
+      "fact": "F237",
+      "text": "The viral March 2027 press release was reportedly made with AI. It's fake.",
       "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_04.jpg",
       "focus": 0.5,
       "dim": 0.22,
       "headline": "REAL OR NOT?",
-      "scene": {"type": "cards", "focus": "current", "items": [
-        {"t": "Rockstar press release: March 2027", "status": "FALSE", "word": "march", "reveal_word": "fake"},
-        {"t": "Finish 100% of the story to unlock", "status": "FALSE", "word": "claim", "reveal_word": "story"}]}
+      "scene": {
+        "type": "cards",
+        "focus": "current",
+        "items": [
+          {
+            "t": "No date announced",
+            "status": "CONFIRMED",
+            "pre": true
+          },
+          {
+            "t": "Viral press release: March 2027",
+            "status": "FALSE",
+            "word": "viral",
+            "reveal_word": "fake"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F036",
+      "text": "Reportedly, insiders point to 2027 instead.",
+      "visual": "screenshots/Places/Vice City/Vice_City_14.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "THE ANSWER?",
+      "scene": {
+        "type": "cards",
+        "title": "Reports",
+        "items": [
+          {
+            "t": "GTA 6 Online: sometime in 2027",
+            "status": "RUMOR",
+            "word": "2027"
+          }
+        ]
+      }
     },
     {
       "fact": "CTA",
-      "text": "Will you play it on day one? Comment below.",
+      "text": "Will it come in December, or 2027? Comment your guess.",
       "visual": "screenshots/Places/Vice City/Vice_City_25.jpg",
       "focus": 0.5,
       "dim": 0.12,
-      "scene": {"type": "slam", "pos": "low", "em": ["day", "comment"]}
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "december,",
+          "2027?",
+          "comment"
+        ]
+      }
     }
   ]
 }
