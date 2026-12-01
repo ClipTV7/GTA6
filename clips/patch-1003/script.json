@@ -95,11 +95,11 @@
         "F209",
         "F161"
       ],
-      "text": "It also reportedly killed an Xbox 60 frames trick. There's still no official first-person mode.",
+      "text": "On Xbox, it reportedly killed a 60 frames trick. There's still no official first-person mode.",
       "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_04.jpg",
       "focus": 0.5,
       "dim": 0.22,
-      "headline": "ALSO",
+      "headline": "XBOX TRICK?",
       "scene": {
         "type": "cards",
         "focus": "current",

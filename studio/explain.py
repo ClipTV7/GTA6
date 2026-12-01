@@ -118,7 +118,7 @@ def main():
         if hold:
             make.run(["ffmpeg", "-y", "-v", "error", "-i", wavs[i], "-af", f"apad=pad_dur={hold}", wavs[i] + ".tmp.wav"])
             os.replace(wavs[i] + ".tmp.wav", wavs[i])
-    if script.get("theme") == "news":  # 0,12 s d'avance : l'impact sonore tombe avant le premier mot
+    if True:  # 0,12 s d'avance (news + explained) : le premier mot de l'accroche ne se perd plus au mixage
         make.run(["ffmpeg", "-y", "-v", "error", "-i", wavs[0], "-af", "adelay=120", wavs[0] + ".tmp.wav"])
         os.replace(wavs[0] + ".tmp.wav", wavs[0])
     print("[2/5] timing des mots (Whisper)")
