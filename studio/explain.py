@@ -186,6 +186,23 @@ def main():
                 t0 = next((w["s"] for w in lw if k and re.sub(r"[^a-z0-9]", "", w["w"].lower()).startswith(k)), None)
                 if t0:
                     sfx_events.append(("impact", t0 - 0.05, 0.9) if it.get("status") == "FALSE" else ("tick", t0 - 0.12, 1.2))
+        # EXPLAINED : ticks discrets sur les mots-clés animés (listes, barres, stats, trajets, jauges)
+        keys = []
+        if sc["type"] == "list" and sc.get("active") == "words":
+            keys += sc.get("item_words", [])
+        if sc["type"] == "bars":
+            keys += [r.get("word") for r in sc.get("rows", []) if r.get("word")]
+        if sc["type"] == "stat" and i:
+            keys.append(sc.get("word"))
+        if sc["type"] == "route":
+            keys.append(sc.get("go_word"))
+        if sc["type"] == "meter":
+            keys.append(sc.get("to_word"))
+        for kw in keys:
+            k = re.sub(r"[^a-z0-9]", "", (kw or "").lower())
+            t0 = next((w["s"] for w in lw if k and re.sub(r"[^a-z0-9]", "", w["w"].lower()).startswith(k)), None)
+            if t0:
+                sfx_events.append(("tick", t0 - 0.12, 1.0))
         if ln.get("sticker"):
             st = ln["sticker"]
             if st["name"] not in MASCOTS:
@@ -241,7 +258,7 @@ def main():
         f.writelines(f"file '{p}'\n" for p in vparts)
     make.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", os.path.join(work, "vconcat.txt"),
               os.path.join(work, "voice.wav")])
-    if sfx_events and script.get("theme") == "news":  # bruitages discrets sous la voix
+    if sfx_events:  # bruitages discrets sous la voix (news + explained)
         sd = os.path.join(ROOT, ".cache", "sfx")
         os.makedirs(sd, exist_ok=True)
         for n, spec in SFX.items():
@@ -253,14 +270,14 @@ def main():
         for n, (name, t0, vol) in enumerate(ev, 1):
             cmd += ["-i", os.path.join(sd, name + ".wav")]
             ms = int(t0 * 1000)
-            fc.append(f"[{n}:a]adelay={ms}|{ms},volume={vol:.3f}[e{n}]")
+            fc.append(f"[{n}:a]adelay={ms}|{ms},volume={vol * (1 if script.get('theme') == 'news' else 0.75):.3f}[e{n}]")
         fc.append("[0:a]" + "".join(f"[e{n}]" for n in range(1, len(ev) + 1)) +
                   f"amix=inputs={len(ev) + 1}:duration=first:normalize=0[a]")
         cmd += ["-filter_complex", ";".join(fc), "-map", "[a]", os.path.join(work, "voice_sfx.wav")]
         make.run(cmd)
         os.replace(os.path.join(work, "voice_sfx.wav"), os.path.join(work, "voice.wav"))
 
-    if script.get("theme") == "news":  # le mix final (voix + bruitages) doit encore dire chaque mot du script
+    if sfx_events:  # le mix final (voix + bruitages) doit encore dire chaque mot du script
         from faster_whisper import WhisperModel
         import numpy as np
         pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(work, "voice.wav"), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
