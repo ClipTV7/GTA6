@@ -1,0 +1,129 @@
+{
+  "slug": "patch-1003",
+  "format": "explainer",
+  "theme": "news",
+  "tag": "GTA 6 NEWS",
+  "kicker": "PATCH 1.003 · NOV 30",
+  "title": "The new GTA 6 patch killed the first-person glitch",
+  "yt_title": "The new GTA 6 patch just KILLED first-person 😬",
+  "description": "Did the new GTA 6 patch just kill first-person? Patch 1.003.000 landed November 30th with fixes for stuck weather and progress blockers (Vice, GameSpot). Yes, it also removed the player-found first-person glitch (GameSpot, GameStar). It also reportedly killed an Xbox 60 fps trick (GameSpot). There's still no official first-person mode. Have you lost first person? Comment below.",
+  "rumor_note": "Rumor: the patch may have killed an unofficial Xbox 60 fps trick (GameSpot says 'may have').",
+  "tiktok_caption": "The new GTA 6 patch just KILLED first-person 😬 Lost it too? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#GTA6Update",
+    "#Rockstar"
+  ],
+  "lines": [
+    {
+      "fact": "F276",
+      "text": "Did the new GTA 6 patch just kill first person?",
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_13.jpg",
+      "focus": 0.3,
+      "dim": 0.1,
+      "receipt": false,
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "kill",
+          "person?"
+        ],
+        "lit": [
+          "did",
+          "the",
+          "new",
+          "gta",
+          "6",
+          "patch"
+        ]
+      }
+    },
+    {
+      "fact": "F275",
+      "text": "The new patch landed November 30th, with fixes for stuck weather and progress blockers.",
+      "visual": "screenshots/Places/Vice City/Vice_City_04.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "PATCH 1.003.000",
+      "scene": {
+        "type": "list",
+        "title": "Fixed · Nov 30",
+        "items": [
+          "Stuck weather",
+          "Progress blockers",
+          "Xbox Quick Resume bug",
+          "BuckMe interest"
+        ],
+        "active": "words",
+        "item_words": [
+          "weather",
+          "progress"
+        ]
+      }
+    },
+    {
+      "fact": "F276",
+      "text": "Yes, it also removed the player-found first-person glitch.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_05.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "GLITCH: GONE",
+      "scene": {
+        "type": "cards",
+        "title": "First-person glitch",
+        "items": [
+          {
+            "t": "Removed by the patch",
+            "status": "CONFIRMED",
+            "color": "#e5322d",
+            "word": "removed"
+          }
+        ]
+      }
+    },
+    {
+      "fact": [
+        "F209",
+        "F161"
+      ],
+      "text": "It also reportedly killed an Xbox 60 frames trick. There's still no official first-person mode.",
+      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_04.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "ALSO",
+      "scene": {
+        "type": "cards",
+        "focus": "current",
+        "items": [
+          {
+            "t": "Xbox 60 fps trick: killed?",
+            "status": "RUMOR",
+            "word": "xbox"
+          },
+          {
+            "t": "Official first-person mode",
+            "ok": false,
+            "word": "official"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "CTA",
+      "text": "Have you lost first person? Comment below.",
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_13.jpg",
+      "focus": 0.3,
+      "dim": 0.1,
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "comment"
+        ]
+      }
+    }
+  ]
+}

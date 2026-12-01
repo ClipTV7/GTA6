@@ -1,0 +1,175 @@
+{
+  "slug": "paul-walker-car",
+  "format": "explainer",
+  "title": "Paul Walker's Fast & Furious car is hidden in GTA 6",
+  "yt_title": "Paul Walker's car is HIDDEN in GTA 6 💚 Here's where",
+  "description": "Is Paul Walker's car really hidden in GTA 6? Yes. It's the green Mitsubishi Eclipse from The Fast and the Furious, a tribute to Paul Walker (GamesRadar, Insider Gaming, BGR, Jalopnik). Head to a luxury villa on Vespucci Island, in Vice City: the car sits in its garage. According to guides, you disable the alarm panel to open the garage, then register the car at a Pay 'n' Spray to keep it. Opening the trunk reportedly triggers a snake jump scare, a nod to Toy Story (unconfirmed). No spoilers. Have you found it yet? Comment below.",
+  "rumor_note": "Rumor (guides, no reliable outlet): the snake jump scare in the trunk.",
+  "tiktok_caption": "Paul Walker's car is HIDDEN in GTA 6 💚 Found it yet? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#FastAndFurious",
+    "#PaulWalker"
+  ],
+  "lines": [
+    {
+      "fact": "F183",
+      "text": "Is Paul Walker's car really hidden in GTA 6? Yes.",
+      "visual": "screenshots/Places/Vice City/Vice_City_24.jpg",
+      "focus": 0.4,
+      "dim": 0.08,
+      "headline": "EASTER EGG",
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "hide": true,
+        "em": [
+          "paul",
+          "walker's",
+          "hidden"
+        ],
+        "lit": [
+          "is",
+          "paul",
+          "walker's",
+          "car"
+        ]
+      }
+    },
+    {
+      "fact": "F183",
+      "text": "It's the green Eclipse from Fast and Furious, a tribute to Paul Walker.",
+      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_20.jpg",
+      "focus": 0.5,
+      "dim": 0.2,
+      "headline": "THE CAR",
+      "scene": {
+        "type": "cards",
+        "title": "Confirmed by 4 outlets",
+        "items": [
+          {
+            "t": "Green Mitsubishi Eclipse",
+            "status": "CONFIRMED",
+            "color": "#3ddc84",
+            "word": "green"
+          },
+          {
+            "t": "Paul Walker tribute",
+            "status": "CONFIRMED",
+            "word": "tribute"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F183",
+      "text": "Head to a luxury villa on Vespucci Island, in Vice City. The car sits in its garage.",
+      "visual": "screenshots/Places/Vice City/Vice_City_26.jpg",
+      "focus": 0.5,
+      "dim": 0.2,
+      "headline": "WHERE",
+      "scene": {
+        "type": "route",
+        "kicker": "Vice City",
+        "title": "Vespucci Island",
+        "sub": "A luxury villa's garage",
+        "from": "VICE CITY",
+        "to": "VILLA GARAGE",
+        "go_word": "garage"
+      }
+    },
+    {
+      "fact": "F183",
+      "text": "And you don't need a special edition. It's there in every edition, early in the game.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_19.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "WHO GETS IT?",
+      "scene": {
+        "type": "cards",
+        "title": "Availability",
+        "items": [
+          {
+            "t": "Every edition",
+            "status": "CONFIRMED",
+            "word": "every"
+          },
+          {
+            "t": "Early in the game",
+            "status": "CONFIRMED",
+            "word": "early"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F183",
+      "text": "According to guides, you disable the alarm panel to open the garage, then register the car at a Pay and Spray to keep it.",
+      "visual": "screenshots/Places/Vice City/Vice_City_02.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "KEEP IT",
+      "scene": {
+        "type": "list",
+        "title": "Steps · guides",
+        "items": [
+          "Disable the alarm panel",
+          "Open the garage",
+          "Register at Pay 'n' Spray"
+        ],
+        "active": "words",
+        "item_words": [
+          "alarm",
+          "garage",
+          "register"
+        ]
+      }
+    },
+    {
+      "fact": "F278",
+      "text": "Opening the trunk reportedly triggers a snake jump scare, a nod to Toy Story.",
+      "visual": "screenshots/Places/Grassrivers/Grassrivers_07.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "THE TRUNK?",
+      "scene": {
+        "type": "cards",
+        "title": "Not confirmed",
+        "items": [
+          {
+            "t": "Snake in the trunk",
+            "status": "RUMOR",
+            "word": "snake"
+          },
+          {
+            "t": "Toy Story nod",
+            "status": "RUMOR",
+            "word": "toy"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "CTA",
+      "text": "Have you found it yet? Comment below.",
+      "visual": "screenshots/Places/Vice City/Vice_City_24.jpg",
+      "focus": 0.4,
+      "dim": 0.12,
+      "headline": "FOUND IT?",
+      "scene": {
+        "type": "list",
+        "title": "The Eclipse",
+        "items": [
+          "Already in my garage",
+          "Heading there now",
+          "Didn't know"
+        ],
+        "letters": true,
+        "active": "cycle",
+        "cta": "COMMENT BELOW ↓"
+      }
+    }
+  ]
+}
