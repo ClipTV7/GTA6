@@ -5,10 +5,10 @@
   "tag": "GTA 6 NEWS",
   "kicker": "PATCH 1.003 · NOV 30",
   "title": "The new GTA 6 patch killed the first-person glitch",
-  "yt_title": "The new GTA 6 patch just KILLED first-person 😬",
-  "description": "Did the new GTA 6 patch just kill first-person? Patch 1.003.000 landed November 30th with fixes for stuck weather and progress blockers (Vice, GameSpot). Yes, it also removed the player-found first-person glitch (GameSpot, GameStar). It also reportedly killed an Xbox 60 fps trick (GameSpot). There's still no official first-person mode. Have you lost first person? Comment below.",
+  "yt_title": "The new GTA 6 patch just KILLED the first-person glitch 😬",
+  "description": "Did the new GTA 6 patch just kill first person? Yes: patch 1.003.000, out November 30th, removed the player-found first-person glitch (GameSpot). It also fixed stuck weather and progress blockers (Vice). It also reportedly killed an Xbox 60 fps trick (GameSpot). There's still no official first-person mode. Will Rockstar ever add a real first person mode? Comment your guess.",
   "rumor_note": "Rumor: the patch may have killed an unofficial Xbox 60 fps trick (GameSpot says 'may have').",
-  "tiktok_caption": "The new GTA 6 patch just KILLED first-person 😬 Lost it too? 👇",
+  "tiktok_caption": "The new GTA 6 patch just KILLED the first-person glitch 😬 Real mode next? 👇",
   "hashtags": [
     "#GTA6",
     "#GTAVI",
@@ -42,19 +42,38 @@
       }
     },
     {
+      "fact": "F276",
+      "text": "Yes. The November 30th patch removed the player-found first-person glitch.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_05.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "GLITCH: GONE",
+      "scene": {
+        "type": "cards",
+        "title": "Patch 1.003.000 · Nov 30",
+        "items": [
+          {
+            "t": "First-person glitch removed",
+            "status": "CONFIRMED",
+            "color": "#e5322d",
+            "word": "removed"
+          }
+        ]
+      }
+    },
+    {
       "fact": "F275",
-      "text": "The new patch landed November 30th, with fixes for stuck weather and progress blockers.",
+      "text": "It also fixed stuck weather and progress blockers.",
       "visual": "screenshots/Places/Vice City/Vice_City_04.jpg",
       "focus": 0.5,
       "dim": 0.22,
-      "headline": "PATCH 1.003.000",
+      "headline": "ALSO FIXED",
       "scene": {
         "type": "list",
         "title": "Fixed · Nov 30",
         "items": [
           "Stuck weather",
           "Progress blockers",
-          "Xbox Quick Resume bug",
           "BuckMe interest"
         ],
         "active": "words",
@@ -62,26 +81,13 @@
           "weather",
           "progress"
         ]
-      }
-    },
-    {
-      "fact": "F276",
-      "text": "Yes, it also removed the player-found first-person glitch.",
-      "visual": "screenshots/People/Jason Duval/Jason_Duval_05.jpg",
-      "focus": 0.5,
-      "dim": 0.22,
-      "headline": "GLITCH: GONE",
-      "scene": {
-        "type": "cards",
-        "title": "First-person glitch",
-        "items": [
-          {
-            "t": "Removed by the patch",
-            "status": "CONFIRMED",
-            "color": "#e5322d",
-            "word": "removed"
-          }
-        ]
+      },
+      "sticker": {
+        "name": "sun",
+        "x": 820,
+        "y": 1010,
+        "w": 140,
+        "word": "weather"
       }
     },
     {
@@ -104,8 +110,8 @@
             "word": "xbox"
           },
           {
-            "t": "Official first-person mode",
-            "ok": false,
+            "t": "Official first-person mode: not announced",
+            "status": "CONFIRMED",
             "word": "official"
           }
         ]
@@ -113,7 +119,7 @@
     },
     {
       "fact": "CTA",
-      "text": "Have you lost first person? Comment below.",
+      "text": "Will Rockstar ever add a real first person mode? Comment your guess.",
       "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_13.jpg",
       "focus": 0.3,
       "dim": 0.1,
@@ -121,6 +127,7 @@
         "type": "slam",
         "pos": "low",
         "em": [
+          "real",
           "comment"
         ]
       }

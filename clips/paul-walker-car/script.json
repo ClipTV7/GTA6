@@ -3,9 +3,9 @@
   "format": "explainer",
   "title": "Paul Walker's Fast & Furious car is hidden in GTA 6",
   "yt_title": "Paul Walker's car is HIDDEN in GTA 6 💚 Here's where",
-  "description": "Is Paul Walker's car really hidden in GTA 6? Yes. It's the green Mitsubishi Eclipse from The Fast and the Furious, a tribute to Paul Walker (GamesRadar, Insider Gaming, BGR, Jalopnik). Head to a luxury villa on Vespucci Island, in Vice City: the car sits in its garage. According to guides, you disable the alarm panel to open the garage, then register the car at a Pay 'n' Spray to keep it. Opening the trunk reportedly triggers a snake jump scare, a nod to Toy Story (unconfirmed). No spoilers. Have you found it yet? Comment below.",
+  "description": "Is Paul Walker's car really hidden in GTA 6? Yes: It's the green Mitsubishi Eclipse from The Fast and the Furious, a tribute to Paul Walker (GamesRadar, Insider Gaming, BGR, Jalopnik). Head to a luxury villa on Vespucci Island, in Vice City: the car sits in its garage. According to guides, you disable the alarm panel to open the garage, then register the car at a Pay 'n' Spray to keep it. Opening the trunk reportedly triggers a snake jump scare, a nod to Toy Story (unconfirmed). No spoilers. Is it in your garage yet? Comment below.",
   "rumor_note": "Rumor (guides, no reliable outlet): the snake jump scare in the trunk.",
-  "tiktok_caption": "Paul Walker's car is HIDDEN in GTA 6 💚 Found it yet? 👇",
+  "tiktok_caption": "Paul Walker's car is HIDDEN in GTA 6 💚 In your garage yet? 👇",
   "hashtags": [
     "#GTA6",
     "#GTAVI",
@@ -16,9 +16,9 @@
   "lines": [
     {
       "fact": "F183",
-      "text": "Is Paul Walker's car really hidden in GTA 6? Yes.",
-      "visual": "screenshots/Places/Vice City/Vice_City_24.jpg",
-      "focus": 0.4,
+      "text": "Is Paul Walker's car really hidden in GTA 6?",
+      "visual": "screenshots/Places/Vice City/Vice_City_10.jpg",
+      "focus": 0.5,
       "dim": 0.08,
       "headline": "EASTER EGG",
       "scene": {
@@ -56,7 +56,7 @@
             "word": "green"
           },
           {
-            "t": "Paul Walker tribute",
+            "t": "Seen as a Paul Walker tribute",
             "status": "CONFIRMED",
             "word": "tribute"
           }
@@ -75,14 +75,14 @@
         "kicker": "Vice City",
         "title": "Vespucci Island",
         "sub": "A luxury villa's garage",
-        "from": "VICE CITY",
+        "from": "VESPUCCI ISLAND",
         "to": "VILLA GARAGE",
         "go_word": "garage"
       }
     },
     {
       "fact": "F183",
-      "text": "And you don't need a special edition. It's there in every edition, early in the game.",
+      "text": "And you don't need a special edition. It's there in every single edition, early in the game.",
       "visual": "screenshots/People/Jason Duval/Jason_Duval_19.jpg",
       "focus": 0.5,
       "dim": 0.22,
@@ -153,9 +153,9 @@
     },
     {
       "fact": "CTA",
-      "text": "Have you found it yet? Comment below.",
-      "visual": "screenshots/Places/Vice City/Vice_City_24.jpg",
-      "focus": 0.4,
+      "text": "Is it in your garage yet? Comment below.",
+      "visual": "screenshots/Places/Vice City/Vice_City_10.jpg",
+      "focus": 0.5,
       "dim": 0.12,
       "headline": "FOUND IT?",
       "scene": {
