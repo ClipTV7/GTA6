@@ -1,0 +1,70 @@
+{
+  "slug": "justice-score",
+  "format": "explainer",
+  "theme": "news",
+  "tag": "GTA 6 NEWS",
+  "kicker": "ORIGINAL SCORE · DEC 11",
+  "title": "GTA 6's second soundtrack by Justice drops Dec 11",
+  "yt_title": "GTA 6 is getting a SECOND soundtrack 🎧 Dec 11",
+  "description": "Is GTA 6 getting a second soundtrack? Yes. French duo Justice made Grand Theft Auto VI: Original Score, out December 11th on streaming, CD and vinyl (Rockstar). It has 30 tracks, plus digital bonus tracks. That's the day after The Game Awards, where GTA 6 has 8 nominations. The first single, Pusher, is already out. Which soundtrack is better? Comment below.",
+  "tiktok_caption": "GTA 6 is getting a SECOND soundtrack 🎧 Which one's better? 👇",
+  "hashtags": ["#GTA6", "#GTAVI", "#Justice", "#GTA", "#Rockstar"],
+  "lines": [
+    {
+      "fact": "F286",
+      "text": "Is GTA 6 getting a second soundtrack? Yes.",
+      "visual": "screenshots/People/DreQuan Priest/DreQuan_Priest_04.jpg",
+      "focus": 0.5,
+      "dim": 0.1,
+      "receipt": false,
+      "scene": {"type": "slam", "pos": "low", "em": ["second", "yes."], "lit": ["is", "gta", "6", "getting", "a", "second", "soundtrack?"]}
+    },
+    {
+      "fact": "F286",
+      "text": "French duo Justice made the original score. It's out December 11th.",
+      "visual": "screenshots/People/Real Dimez/Real_Dimez_04.jpg",
+      "focus": 0.45,
+      "dim": 0.22,
+      "headline": "JUSTICE · ORIGINAL SCORE",
+      "scene": {"type": "date", "title": "Release · per Rockstar", "month": "DECEMBER", "day": "11", "weekday": "FRIDAY", "chips": [{"t": "STREAMING", "word": "out"}, {"t": "CD + VINYL", "word": "december"}]}
+    },
+    {
+      "fact": "F286",
+      "text": "It has 30 tracks, plus digital bonus tracks.",
+      "visual": "screenshots/Places/Vice City/Vice_City_13.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "THE SCORE",
+      "scene": {"type": "stat", "title": "Original Score", "value": 30, "label": "tracks", "sub": "+ digital bonus tracks", "word": "30"}
+    },
+    {
+      "fact": ["F079", "F075"],
+      "text": "That's the day after the Game Awards, where GTA 6 has 8 nominations.",
+      "visual": "screenshots/People/DreQuan Priest/DreQuan_Priest_02.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "GAME AWARDS",
+      "scene": {"type": "cards", "focus": "current", "items": [
+        {"t": "The Game Awards: Dec 10", "status": "CONFIRMED", "word": "awards"},
+        {"t": "GTA 6: 8 nominations", "status": "CONFIRMED", "word": "nominations"}]}
+    },
+    {
+      "fact": "F286",
+      "text": "The first single, Pusher, is already out.",
+      "visual": "screenshots/People/Boobie Ike/Boobie_Ike_02.jpg",
+      "focus": 0.45,
+      "dim": 0.22,
+      "headline": "OUT NOW",
+      "scene": {"type": "cards", "title": "Justice · single", "items": [
+        {"t": "\"Pusher\": streaming now", "status": "CONFIRMED", "word": "pusher"}]}
+    },
+    {
+      "fact": "CTA",
+      "text": "Which soundtrack is better? Comment below.",
+      "visual": "screenshots/People/DreQuan Priest/DreQuan_Priest_04.jpg",
+      "focus": 0.5,
+      "dim": 0.1,
+      "scene": {"type": "slam", "pos": "low", "em": ["better?", "comment"]}
+    }
+  ]
+}
