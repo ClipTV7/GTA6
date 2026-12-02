@@ -20,7 +20,7 @@
     {
       "fact": "F012",
       "text": "Wait, is GTA 6 Online coming in December?",
-      "visual": "screenshots/Places/Vice City/Vice_City_25.jpg",
+      "visual": "screenshots/Places/Vice City/Vice_City_08.jpg",
       "focus": 0.5,
       "dim": 0.12,
       "receipt": false,
@@ -133,7 +133,7 @@
     {
       "fact": "CTA",
       "text": "Will it come in December, or 2027? Comment your guess.",
-      "visual": "screenshots/Places/Vice City/Vice_City_25.jpg",
+      "visual": "screenshots/Places/Vice City/Vice_City_08.jpg",
       "focus": 0.5,
       "dim": 0.12,
       "scene": {
