@@ -3,7 +3,7 @@
   "format": "explainer",
   "title": "How to steal a fighter jet in GTA 6",
   "yt_title": "You can steal a FIGHTER JET in GTA 6 ✈️ Here's where",
-  "description": "Can you steal a fighter jet in GTA 6? Yes. Head to Mile Zero Air Station, the military base in the southwest of the map (Destructoid, BGR, SlashGear). According to guides, it's open from Chapter 1, the jets sit on the northern airfield and the tanks are in the south. Taking one reportedly gets you four or five stars, but guides don't agree (3 to 6 reported), and military jets reportedly come after you, so stay low and fast. And unlike GTA 5 or San Andreas, there's reportedly no flight school to pass first (guides). No spoilers. Have you stolen the fighter jet yet? Comment below.",
+  "description": "Can you steal a fighter jet in GTA 6? Yes. Head to Mile Zero Air Station, the military base in the southwest of the map (Destructoid). According to guides, it's open from Chapter 1, the jets sit on the northern airfield and the tanks are in the south. Taking one reportedly gets you four or five stars, but guides don't agree (3 to 6 reported), and military jets reportedly come after you, so stay low and fast. And unlike GTA 5 or San Andreas, there's reportedly no flight school to pass first (guides). No spoilers. Have you stolen the fighter jet yet? Comment below.",
   "rumor_note": "Rumor (guides disagree): the wanted level for stealing the jet (3 to 6 stars reported), jets chasing you, and no flight school.",
   "tiktok_caption": "You can steal a FIGHTER JET in GTA 6 ✈️ Stolen it yet? 👇",
   "hashtags": [
@@ -20,7 +20,7 @@
       "visual": "screenshots/Places/Vice City/Vice_City_01.jpg",
       "focus": 0.6,
       "dim": 0.08,
-      "headline": "1/3 · FIGHTER JET",
+      "headline": "GTA 6 · HOW TO",
       "scene": {
         "type": "slam",
         "pos": "low",
@@ -45,15 +45,21 @@
       "visual": "screenshots/Places/Leonida Keys/Leonida_Keys_01.jpg",
       "focus": 0.5,
       "dim": 0.2,
-      "headline": "2/3 · WHERE",
+      "headline": "WHERE",
       "scene": {
-        "type": "route",
-        "kicker": "Southwest of the map",
-        "title": "Mile Zero Air Station",
-        "sub": "Military base",
-        "from": "START",
-        "to": "MILE ZERO",
-        "go_word": "military"
+        "type": "list",
+        "title": "Where to go",
+        "items": [
+          "Mile Zero Air Station",
+          "Southwest of the map",
+          "Military base"
+        ],
+        "active": "words",
+        "item_words": [
+          "mile",
+          "southwest",
+          "military"
+        ]
       }
     },
     {
@@ -62,7 +68,7 @@
       "visual": "screenshots/Places/Mount Kalaga National Park/Mount_Kalaga_National_Park_02.jpg",
       "focus": 0.45,
       "dim": 0.22,
-      "headline": "3/3 · THE BASE",
+      "headline": "THE BASE",
       "scene": {
         "type": "list",
         "title": "Mile Zero · guides",
@@ -131,8 +137,8 @@
     {
       "fact": "F261",
       "text": "And unlike GTA 5 or San Andreas, there's reportedly no flight school to pass first.",
-      "visual": "screenshots/Places/Leonida Keys/Leonida_Keys_01.jpg",
-      "focus": 0.3,
+      "visual": "screenshots/Places/Vice City/Vice_City_15.jpg",
+      "focus": 0.5,
       "dim": 0.22,
       "headline": "VS GTA 5",
       "scene": {
@@ -141,12 +147,11 @@
         "items": [
           {
             "t": "GTA 5 / San Andreas: flight school",
-            "ok": true,
             "word": "unlike"
           },
           {
-            "t": "GTA 6: none needed (reported)",
-            "ok": false,
+            "t": "GTA 6: none needed",
+            "status": "RUMOR",
             "word": "school"
           }
         ]
