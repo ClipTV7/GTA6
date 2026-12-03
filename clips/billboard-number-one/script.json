@@ -95,7 +95,7 @@
       "headline": "FOR SCALE",
       "scene": {
         "type": "bars",
-        "title": "Biggest soundtrack weeks",
+        "title": "Soundtrack weeks since 2018",
         "note": "Multi-artist soundtracks · per Billboard",
         "rows": [
           {
@@ -108,7 +108,7 @@
             "label": "A Star Is Born",
             "value": 231,
             "text": "231K",
-            "word": "231,000"
+            "word": "which"
           }
         ]
       }
