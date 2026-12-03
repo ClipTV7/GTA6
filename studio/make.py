@@ -312,11 +312,36 @@ def word_timings(wavs, lines, cfg, gap):
             print(f"  [VOIX ?] ligne {i + 1} : premier mot « {script_words[0]} » peu net (p={heard[0].probability:.2f})")
         if missing:  # contrôle automatique : un mot que Whisper n'entend pas est souvent mal prononcé
             print(f"  [VOIX ?] ligne {i + 1} : Whisper n'entend pas « {' '.join(missing)} » (entendu : {' '.join(w.word.strip() for w in heard)})")
-        if heard and len(heard) == len(script_words):
-            times = [(w.start, w.end) for w in heard]
-        else:  # Whisper a entendu autrement : on répartit le texte du script sur la parole détectée
-            a = heard[0].start if heard else 0.0
-            b = heard[-1].end if heard else d
+        # recolle les morceaux que Whisper détache (« multi » + « -artist », « 7 » + « .99 »)
+        merged = []
+        for w in heard:
+            if merged and w.word.strip()[:1] in "-.'" and not w.word.startswith(" "):
+                prev = merged[-1]
+                merged[-1] = type("W", (), {"word": prev.word + w.word.strip(), "start": prev.start, "end": w.end})()
+            else:
+                merged.append(w)
+        if merged and len(merged) == len(script_words):
+            times = [(w.start, w.end) for w in merged]
+        elif heard:  # calage par caractères : chaque mot du script suit la position de ses lettres dans ce que Whisper a entendu
+            hc = []
+            for w in heard:
+                c = canon(w.word, heard=True) or "_"
+                for k in range(len(c)):
+                    hc.append(w.start + (w.end - w.start) * k / len(c))
+            hc.append(heard[-1].end)
+            sw = [canon(w) or "_" for w in script_words]
+            tot = sum(len(x) for x in sw)
+            ratio = (len(hc) - 1) / max(1, tot)
+            if abs(ratio - 1) > 0.15:
+                print(f"  [SYNC ?] ligne {i + 1} : calage approximatif des sous-titres (écart {abs(ratio - 1):.0%})")
+            times, pos = [], 0
+            for x in sw:
+                a_ = hc[min(len(hc) - 1, int(pos * ratio))]
+                pos += len(x)
+                b_ = hc[min(len(hc) - 1, max(0, int(pos * ratio) - 1))]
+                times.append((a_, max(b_, a_ + 0.05)))
+        else:
+            a, b = 0.0, d
             total = sum(len(w) + 1 for w in script_words)
             times, c = [], a
             for w in script_words:
