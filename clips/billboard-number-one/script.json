@@ -6,9 +6,15 @@
   "kicker": "BILLBOARD 200 · DEC 5 CHART",
   "title": "GTA 6's album is the first game soundtrack to hit No. 1",
   "yt_title": "No game soundtrack had EVER done this… until GTA 6 🏆",
-  "description": "No game soundtrack had ever done this. Until GTA 6. Grand Theft Auto VI: The Album debuted at No. 1 on the Billboard 200 (chart dated Dec 5), the first video game soundtrack ever to top it (Billboard, Variety). It moved 165,000 US units in its first week, including about 57,000 on vinyl (Luminate). Billboard says that's the biggest week for a multi-artist soundtrack since A Star Is Born. Which track is your favorite? Comment below.",
-  "tiktok_caption": "No game soundtrack had EVER done this… until GTA 6 🏆 Favorite track? 👇",
-  "hashtags": ["#GTA6", "#GTAVI", "#Billboard", "#GTA", "#Rockstar"],
+  "description": "No game soundtrack had ever done this. Until GTA 6. Grand Theft Auto VI: The Album debuted at No. 1 on the Billboard 200 (chart dated Dec 5), the first video game soundtrack ever to top it (Billboard, Variety). It moved 165,000 US units in its first week, including about 57,000 on vinyl (Luminate). Billboard says that's the biggest week for a multi-artist soundtrack since A Star Is Born, which did 231,000. Will it stay number one? Comment your guess.",
+  "tiktok_caption": "No game soundtrack had EVER done this… until GTA 6 🏆 Will it stay No. 1? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#Billboard",
+    "#GTA",
+    "#Rockstar"
+  ],
   "lines": [
     {
       "fact": "F277",
@@ -17,16 +23,41 @@
       "focus": 0.45,
       "dim": 0.1,
       "receipt": false,
-      "scene": {"type": "slam", "pos": "low", "hide": true, "em": ["ever", "until"], "lit": ["no", "game", "soundtrack", "had", "ever", "done", "this."]}
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "hide": true,
+        "em": [
+          "ever",
+          "until"
+        ],
+        "lit": [
+          "no",
+          "game",
+          "soundtrack",
+          "had",
+          "ever",
+          "done",
+          "this."
+        ]
+      }
     },
     {
       "fact": "F277",
       "text": "GTA 6: The Album debuted at number one on the Billboard 200.",
-      "visual": "screenshots/People/DreQuan Priest/DreQuan_Priest_04.jpg",
+      "visual": "screenshots/Places/Vice City/Vice_City_13.jpg",
       "focus": 0.5,
       "dim": 0.22,
       "headline": "BILLBOARD 200",
-      "scene": {"type": "stat", "title": "Chart dated Dec 5", "value": 1, "prefix": "#", "label": "on the Billboard 200", "sub": "First video game soundtrack ever", "word": "debuted"}
+      "scene": {
+        "type": "stat",
+        "title": "Chart dated Dec 5",
+        "value": 1,
+        "prefix": "#",
+        "label": "on the Billboard 200",
+        "sub": "First video game soundtrack ever",
+        "word": "debuted"
+      }
     },
     {
       "fact": "F277",
@@ -35,27 +66,67 @@
       "focus": 0.5,
       "dim": 0.22,
       "headline": "WEEK ONE",
-      "scene": {"type": "bars", "title": "US units · week 1", "note": "Luminate data via Billboard", "rows": [
-        {"label": "All units", "value": 165, "text": "165K", "word": "165,000"},
-        {"label": "Vinyl", "value": 57, "text": "~57K", "word": "vinyl"}]}
+      "scene": {
+        "type": "bars",
+        "title": "US album units (sales + streams)",
+        "note": "Luminate data via Billboard",
+        "rows": [
+          {
+            "label": "All units",
+            "value": 165,
+            "text": "165K",
+            "word": "165,000"
+          },
+          {
+            "label": "Vinyl",
+            "value": 57,
+            "text": "~57K",
+            "word": "57,000"
+          }
+        ]
+      }
     },
     {
       "fact": "F277",
-      "text": "Billboard says that's the biggest week for a multi-artist soundtrack since A Star Is Born.",
-      "visual": "screenshots/People/Boobie Ike/Boobie_Ike_03.jpg",
-      "focus": 0.45,
+      "text": "Billboard says that's the biggest week for a multi-artist soundtrack since A Star Is Born, which did 231,000.",
+      "visual": "screenshots/People/DreQuan Priest/DreQuan_Priest_03.jpg",
+      "focus": 0.5,
       "dim": 0.22,
       "headline": "FOR SCALE",
-      "scene": {"type": "cards", "title": "Per Billboard", "items": [
-        {"t": "Biggest multi-artist soundtrack week since A Star Is Born", "status": "CONFIRMED", "word": "biggest"}]}
+      "scene": {
+        "type": "bars",
+        "title": "Biggest soundtrack weeks",
+        "note": "Multi-artist soundtracks · per Billboard",
+        "rows": [
+          {
+            "label": "GTA VI: The Album",
+            "value": 165,
+            "text": "165K",
+            "word": "biggest"
+          },
+          {
+            "label": "A Star Is Born",
+            "value": 231,
+            "text": "231K",
+            "word": "231,000"
+          }
+        ]
+      }
     },
     {
       "fact": "CTA",
-      "text": "Which track is your favorite? Comment below.",
+      "text": "Will it stay number one? Comment your guess.",
       "visual": "screenshots/People/Real Dimez/Real_Dimez_04.jpg",
       "focus": 0.45,
       "dim": 0.1,
-      "scene": {"type": "slam", "pos": "low", "em": ["favorite?", "comment"]}
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "stay",
+          "comment"
+        ]
+      }
     }
   ]
 }

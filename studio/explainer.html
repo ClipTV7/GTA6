@@ -248,7 +248,7 @@ B.slam=(sc,root)=>{const p=sc.scene;const box=el('div','slam',null,root);const e
       o.s.classList.toggle('on',a>=1)})}};
 B.cards=(sc,root)=>{const p=sc.scene;const panel=el('div','panel'+(p.items.length>4?' compact':''),null,root);if(p.title)el('div','ptitle',p.title,panel);
   const rows=p.items.map((it,i)=>{const r=el('div','card',null,panel);if(it.n!=null)el('div','cn',String(it.n),r);
-    if(it.ok!=null)el('div','ic '+(it.ok?'yes':'no'),it.ok?'✓':'✗',r);el('div','ct',it.t,r);if(it.color)r.style.boxShadow='inset 22px 0 0 '+it.color;
+    if(it.ok!=null)el('div','ic '+(it.ok?'yes':'no'),it.ok?'✓':'✗',r);el('div','ct',it.t,r);if(it.color){r.style.boxShadow='inset 22px 0 0 '+it.color;r.style.paddingLeft='40px'}
     let st=null,cls=null,lab=null;if(it.status){cls=it.status==='CONFIRMED'?'ok':it.status==='RUMOR'?'rumor':'fake';
       lab=it.label||(it.status==='CONFIRMED'?'✓ CONFIRMED':it.status==='RUMOR'?'RUMOR':'FAKE');st=el('div','st q','?',r)}
     const t=it.pre?0:wordAt(sc,it.word,.1+i*.14);return {r,it,st,cls,lab,t,rt:it.reveal_word?wordAt(sc,it.reveal_word,null):t}});

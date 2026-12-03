@@ -3,7 +3,7 @@
   "format": "explainer",
   "title": "GTA 6 has a hidden easy mode",
   "yt_title": "GTA 6 has a HIDDEN easy mode 🎮 Here's where",
-  "description": "Is GTA 6 too hard? It has a hidden easy mode. Go to Settings, then Gameplay, then the Accessibility section (Rockstar support, Kotaku, GGRecon). Accessible Combat: enemies have less health, and they hit you softer. Reduced Vehicle Damage: your car survives gunfire and crashes better. And unlike cheats, it reportedly won't block your saves (GGRecon; cheats blocking saves per PC Gamer). Nobody has confirmed its effect on trophies yet. No spoilers. Would you use easy mode? Comment below.",
+  "description": "Is GTA 6 too hard? It has a hidden easy mode. Go to Settings, then Gameplay, then the Accessibility section (Rockstar support, Kotaku, GGRecon). Accessible Combat: enemies have less health, and they hit you softer. Reduced Vehicle Damage: your car survives gunfire and crashes better. And unlike cheats, it reportedly won't block your saves (GGRecon; cheats blocking saves per PC Gamer). Rockstar hasn't said whether trophies still unlock with it. No spoilers. Would you use easy mode? Comment below.",
   "rumor_note": "Rumor (one reliable outlet each): cheats block saving and disable trophies for the session.",
   "tiktok_caption": "GTA 6 has a HIDDEN easy mode 🎮 Would you use it? 👇",
   "hashtags": [
@@ -20,7 +20,7 @@
       "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_01.jpg",
       "focus": 0.5,
       "dim": 0.1,
-      "headline": "HIDDEN SETTING",
+      "headline": "HIDDEN EASY MODE",
       "scene": {
         "type": "slam",
         "pos": "low",
@@ -63,7 +63,7 @@
     },
     {
       "fact": "F295",
-      "text": "First, Accessible Combat: enemies have less health, and they hit you softer. Perfect for tough shootouts.",
+      "text": "First, Accessible Combat: enemies have less health, and they hit you softer.",
       "visual": "screenshots/People/Jason Duval/Jason_Duval_16.jpg",
       "focus": 0.5,
       "dim": 0.25,
@@ -88,8 +88,8 @@
     {
       "fact": "F295",
       "text": "Second, Reduced Vehicle Damage: your car survives gunfire, hazards, and crashes better.",
-      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_04.jpg",
-      "focus": 0.5,
+      "visual": "screenshots/Places/Vice City/Vice_City_24.jpg",
+      "focus": 0.4,
       "dim": 0.25,
       "headline": "TOGGLE 2",
       "scene": {
@@ -144,7 +144,7 @@
         "items": [
           {
             "t": "Easy mode: saves still work",
-            "status": "CONFIRMED",
+            "status": "RUMOR",
             "color": "#3ddc84",
             "word": "unlike"
           },
@@ -159,22 +159,23 @@
     },
     {
       "fact": "F295",
-      "text": "Nobody has confirmed its effect on trophies yet, so keep that in mind.",
+      "text": "Rockstar hasn't said whether trophies still unlock with it.",
       "visual": "screenshots/Places/Vice City/Vice_City_17.jpg",
       "focus": 0.5,
       "dim": 0.25,
       "headline": "TROPHIES?",
       "scene": {
         "type": "cards",
-        "title": "Trophies",
+        "title": "Not confirmed yet",
         "items": [
           {
-            "t": "Effect on trophies: unknown",
+            "t": "Trophies with easy mode: no word from Rockstar",
             "hl": true,
             "word": "trophies"
           }
         ]
-      }
+      },
+      "receipt": false
     },
     {
       "fact": "CTA",
@@ -189,7 +190,7 @@
         "items": [
           "Turned it on",
           "Never",
-          "Only for chases"
+          "Only for hard missions"
         ],
         "letters": true,
         "active": "cycle",
