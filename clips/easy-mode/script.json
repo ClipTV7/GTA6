@@ -1,0 +1,200 @@
+{
+  "slug": "easy-mode",
+  "format": "explainer",
+  "title": "GTA 6 has a hidden easy mode",
+  "yt_title": "GTA 6 has a HIDDEN easy mode 🎮 Here's where",
+  "description": "Is GTA 6 too hard? It has a hidden easy mode. Go to Settings, then Gameplay, then the Accessibility section (Rockstar support, Kotaku, GGRecon). Accessible Combat: enemies have less health, and they hit you softer. Reduced Vehicle Damage: your car survives gunfire and crashes better. And unlike cheats, it reportedly won't block your saves (GGRecon; cheats blocking saves per PC Gamer). Nobody has confirmed its effect on trophies yet. No spoilers. Would you use easy mode? Comment below.",
+  "rumor_note": "Rumor (one reliable outlet each): cheats block saving and disable trophies for the session.",
+  "tiktok_caption": "GTA 6 has a HIDDEN easy mode 🎮 Would you use it? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#GTA6Tips",
+    "#Accessibility"
+  ],
+  "lines": [
+    {
+      "fact": "F295",
+      "text": "Is GTA 6 too hard? It has a hidden easy mode.",
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_01.jpg",
+      "focus": 0.5,
+      "dim": 0.1,
+      "headline": "HIDDEN SETTING",
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "hide": true,
+        "em": [
+          "hard?",
+          "easy"
+        ],
+        "lit": [
+          "is",
+          "gta",
+          "6",
+          "too",
+          "hard?"
+        ]
+      }
+    },
+    {
+      "fact": "F295",
+      "text": "Go to Settings, then the Gameplay tab, and scroll to the Accessibility section. It's easy to miss.",
+      "visual": "screenshots/Places/Vice City/Vice_City_03.jpg",
+      "focus": 0.5,
+      "dim": 0.25,
+      "headline": "WHERE",
+      "scene": {
+        "type": "list",
+        "title": "Path",
+        "items": [
+          "Settings",
+          "Gameplay",
+          "Accessibility"
+        ],
+        "active": "words",
+        "item_words": [
+          "settings",
+          "gameplay",
+          "accessibility"
+        ]
+      }
+    },
+    {
+      "fact": "F295",
+      "text": "First, Accessible Combat: enemies have less health, and they hit you softer. Perfect for tough shootouts.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_16.jpg",
+      "focus": 0.5,
+      "dim": 0.25,
+      "headline": "TOGGLE 1",
+      "scene": {
+        "type": "cards",
+        "title": "Accessible Combat",
+        "items": [
+          {
+            "t": "Enemies: less health",
+            "status": "CONFIRMED",
+            "word": "health"
+          },
+          {
+            "t": "Enemies: less damage to you",
+            "status": "CONFIRMED",
+            "word": "softer"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F295",
+      "text": "Second, Reduced Vehicle Damage: your car survives gunfire, hazards, and crashes better.",
+      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_04.jpg",
+      "focus": 0.5,
+      "dim": 0.25,
+      "headline": "TOGGLE 2",
+      "scene": {
+        "type": "cards",
+        "title": "Reduced Vehicle Damage",
+        "items": [
+          {
+            "t": "Tougher vs gunfire",
+            "status": "CONFIRMED",
+            "word": "gunfire"
+          },
+          {
+            "t": "Tougher vs hazards + crashes",
+            "status": "CONFIRMED",
+            "word": "crashes"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F295",
+      "text": "This isn't a mod or a trick. Rockstar lists both toggles on its own support page.",
+      "visual": "screenshots/Places/Vice City/Vice_City_10.jpg",
+      "focus": 0.5,
+      "dim": 0.25,
+      "headline": "OFFICIAL",
+      "scene": {
+        "type": "cards",
+        "title": "Rockstar support",
+        "items": [
+          {
+            "t": "Both toggles listed officially",
+            "status": "CONFIRMED",
+            "word": "rockstar"
+          }
+        ]
+      }
+    },
+    {
+      "fact": [
+        "F295",
+        "F164"
+      ],
+      "text": "And unlike cheats, it reportedly won't block your saves. Cheats reportedly do.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_12.jpg",
+      "focus": 0.5,
+      "dim": 0.25,
+      "headline": "VS CHEATS",
+      "scene": {
+        "type": "cards",
+        "focus": "current",
+        "items": [
+          {
+            "t": "Easy mode: saves still work",
+            "status": "CONFIRMED",
+            "color": "#3ddc84",
+            "word": "unlike"
+          },
+          {
+            "t": "Cheats: saving blocked",
+            "status": "RUMOR",
+            "color": "#e5322d",
+            "word": "block"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F295",
+      "text": "Nobody has confirmed its effect on trophies yet, so keep that in mind.",
+      "visual": "screenshots/Places/Vice City/Vice_City_17.jpg",
+      "focus": 0.5,
+      "dim": 0.25,
+      "headline": "TROPHIES?",
+      "scene": {
+        "type": "cards",
+        "title": "Trophies",
+        "items": [
+          {
+            "t": "Effect on trophies: unknown",
+            "hl": true,
+            "word": "trophies"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "CTA",
+      "text": "Would you use easy mode? Comment below.",
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_01.jpg",
+      "focus": 0.5,
+      "dim": 0.12,
+      "headline": "YOUR CALL?",
+      "scene": {
+        "type": "list",
+        "title": "Easy mode?",
+        "items": [
+          "Turned it on",
+          "Never",
+          "Only for chases"
+        ],
+        "letters": true,
+        "active": "cycle",
+        "cta": "COMMENT BELOW ↓"
+      }
+    }
+  ]
+}
