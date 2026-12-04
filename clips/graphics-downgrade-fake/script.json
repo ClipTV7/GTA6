@@ -5,28 +5,63 @@
   "tag": "GTA 6 NEWS",
   "kicker": "DOWNGRADE? · DIGITAL FOUNDRY",
   "title": "Did GTA 6 get a secret graphics downgrade?",
-  "yt_title": "Did GTA 6 get a secret graphics DOWNGRADE? 👀 Tested",
-  "description": "Did GTA 6 get a secret graphics downgrade? Digital Foundry retested it after patch 01.002.002 on PS5 and PS5 Pro, with the same time of day and the same weather (via Notebookcheck). The only difference was more clouds, from the weather fix. So that secret downgrade is fake. The newest patch, 1.003.000, even fixes blurry road textures (Vice). Is GTA 6 looking better or worse to you? Comment below.",
-  "tiktok_caption": "Did GTA 6 get a secret graphics DOWNGRADE? 👀 Better or worse for you? 👇",
-  "hashtags": ["#GTA6", "#GTAVI", "#GTA", "#DigitalFoundry", "#PS5"],
+  "yt_title": "Did GTA 6 secretly get UGLIER? 👀 Digital Foundry checked",
+  "description": "Did GTA 6 secretly get uglier after a patch? Digital Foundry retested it after patch 01.002.002 on PS5 and PS5 Pro, with the same time of day and the same weather (via Notebookcheck). The only difference was more clouds, from the weather fix. So the secret downgrade from that patch is fake. The newest patch, 1.003.000, even fixes blurry road textures (Vice). Is GTA 6 looking better or worse to you? Comment below.",
+  "tiktok_caption": "Did GTA 6 secretly get UGLIER? 👀 Better or worse for you? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#DigitalFoundry",
+    "#PS5"
+  ],
   "lines": [
     {
       "fact": "F302",
-      "text": "Did GTA 6 get a secret graphics downgrade?",
+      "text": "Wait, did GTA 6 secretly get uglier after a patch?",
       "visual": "screenshots/Places/Vice City/Vice_City_15.jpg",
       "focus": 0.5,
       "dim": 0.1,
       "receipt": false,
-      "scene": {"type": "slam", "pos": "low", "em": ["secret", "downgrade?"], "lit": ["did", "gta", "6", "get", "a", "secret", "graphics", "downgrade?"]}
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "uglier"
+        ],
+        "lit": [
+          "wait,",
+          "did",
+          "gta",
+          "6",
+          "secretly",
+          "get",
+          "uglier"
+        ]
+      }
     },
     {
       "fact": "F302",
-      "text": "Digital Foundry retested it after the patch, with the same time of day and the same weather.",
+      "text": "Digital Foundry retested it after the first patch, with the same time of day and the same weather.",
       "visual": "screenshots/Places/Mount Kalaga National Park/Mount_Kalaga_National_Park_04.jpg",
       "focus": 0.5,
       "dim": 0.22,
       "headline": "THE TEST",
-      "scene": {"type": "list", "title": "Digital Foundry · PS5 + PS5 Pro", "items": ["Before vs after patch", "Same time of day", "Same weather"], "active": "words", "item_words": ["patch", "time", "weather"]}
+      "scene": {
+        "type": "list",
+        "title": "Digital Foundry · PS5 + PS5 Pro",
+        "items": [
+          "Before vs after patch 1",
+          "Same time of day",
+          "Same weather"
+        ],
+        "active": "words",
+        "item_words": [
+          "patch",
+          "time",
+          "weather"
+        ]
+      }
     },
     {
       "fact": "F302",
@@ -35,19 +70,45 @@
       "focus": 0.5,
       "dim": 0.22,
       "headline": "THE RESULT",
-      "scene": {"type": "cards", "title": "What changed", "items": [
-        {"t": "More clouds (weather fix)", "status": "CONFIRMED", "word": "clouds"}]}
+      "scene": {
+        "type": "cards",
+        "title": "What changed",
+        "items": [
+          {
+            "t": "More clouds (weather fix)",
+            "status": "CONFIRMED",
+            "word": "clouds"
+          }
+        ]
+      }
     },
     {
-      "fact": ["F303", "F275"],
+      "fact": [
+        "F303",
+        "F275"
+      ],
       "text": "So that secret downgrade is fake. The newest patch even fixes blurry road textures.",
       "visual": "screenshots/Places/Leonida Keys/Leonida_Keys_01.jpg",
       "focus": 0.5,
       "dim": 0.22,
       "headline": "REAL OR NOT?",
-      "scene": {"type": "cards", "focus": "current", "items": [
-        {"t": "Secret graphics downgrade", "status": "FALSE", "word": "secret", "reveal_word": "fake"},
-        {"t": "Patch 1.003: fixes blurry road textures", "status": "CONFIRMED", "word": "blurry"}]}
+      "scene": {
+        "type": "cards",
+        "focus": "current",
+        "items": [
+          {
+            "t": "Patch 1 downgrade",
+            "status": "FALSE",
+            "word": "secret",
+            "reveal_word": "fake"
+          },
+          {
+            "t": "Patch 1.003: fixes blurry road textures",
+            "status": "CONFIRMED",
+            "word": "blurry"
+          }
+        ]
+      }
     },
     {
       "fact": "CTA",
@@ -55,7 +116,15 @@
       "visual": "screenshots/Places/Vice City/Vice_City_15.jpg",
       "focus": 0.5,
       "dim": 0.1,
-      "scene": {"type": "slam", "pos": "low", "em": ["better", "worse", "comment"]}
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "better",
+          "worse",
+          "comment"
+        ]
+      }
     }
   ]
 }
