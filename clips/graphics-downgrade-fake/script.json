@@ -3,7 +3,7 @@
   "format": "explainer",
   "theme": "news",
   "tag": "GTA 6 NEWS",
-  "kicker": "DOWNGRADE? · DIGITAL FOUNDRY",
+  "kicker": "UGLIER? · DIGITAL FOUNDRY",
   "title": "Did GTA 6 get a secret graphics downgrade?",
   "yt_title": "Did GTA 6 secretly get UGLIER? 👀 Digital Foundry checked",
   "description": "Did GTA 6 secretly get uglier after a patch? Digital Foundry retested it after patch 01.002.002 on PS5 and PS5 Pro, with the same time of day and the same weather (via Notebookcheck). The only difference was more clouds, from the weather fix. So the secret downgrade from that patch is fake. The newest patch, 1.003.000, even fixes blurry road textures (Vice). Is GTA 6 looking better or worse to you? Comment below.",
@@ -97,13 +97,13 @@
         "focus": "current",
         "items": [
           {
-            "t": "Patch 1 downgrade",
+            "t": "Downgrade after 1st patch",
             "status": "FALSE",
             "word": "secret",
             "reveal_word": "fake"
           },
           {
-            "t": "Patch 1.003: fixes blurry road textures",
+            "t": "Newest patch: fixes blurry road textures",
             "status": "CONFIRMED",
             "word": "blurry"
           }
