@@ -1,0 +1,179 @@
+{
+  "slug": "atm-heist",
+  "format": "explainer",
+  "title": "You can steal a whole ATM in GTA 6",
+  "yt_title": "You can steal a WHOLE ATM in GTA 6 🏧 Here's how",
+  "description": "Can GTA 6 players steal a whole ATM? Yes, the entire machine. You need a tow truck, or a truck fitted with a winch (guides say the winch is a mod shop upgrade). Hook an outdoor ATM, then drag it until it breaks open, or blow it open; indoor ATMs can't be towed (PC Gamer, Insider Gaming). PC Gamer made about $11,000 per ATM. But the money is marked: without a Dye Pack Jammer, the ink explodes on it (PC Gamer, GameSpot), and guides say marked bills go to a fence. No spoilers. Have you towed an ATM yet? Comment below.",
+  "tiktok_caption": "You can steal a WHOLE ATM in GTA 6 🏧 Tried it yet? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#GTA6Tips",
+    "#GTA6Money"
+  ],
+  "lines": [
+    {
+      "fact": "F304",
+      "text": "Can GTA 6 players steal a whole ATM? Yes. The entire machine.",
+      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_15.jpg",
+      "focus": 0.5,
+      "dim": 0.1,
+      "headline": "HOW TO",
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "hide": true,
+        "em": [
+          "whole",
+          "atm?"
+        ],
+        "lit": [
+          "can",
+          "gta",
+          "6",
+          "players",
+          "steal",
+          "a",
+          "whole",
+          "atm?"
+        ]
+      }
+    },
+    {
+      "fact": "F304",
+      "text": "You need a tow truck, or a truck fitted with a winch. According to guides, you add the winch at a mod shop.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_14.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "STEP 1 · THE TRUCK",
+      "scene": {
+        "type": "list",
+        "title": "You need",
+        "items": [
+          "A tow truck",
+          "Or: any truck + winch",
+          "Winch: mod shop upgrade (guides)"
+        ],
+        "active": "words",
+        "item_words": [
+          "tow",
+          "winch",
+          "mod"
+        ]
+      }
+    },
+    {
+      "fact": "F304",
+      "text": "Hook an outdoor ATM, then drag it around until it breaks open. You can also blow it open.",
+      "visual": "screenshots/Places/Vice City/Vice_City_22.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "STEP 2 · DRAG IT",
+      "scene": {
+        "type": "route",
+        "kicker": "Tow it",
+        "title": "Drag until it breaks",
+        "sub": "Or blow it open",
+        "from": "HOOK THE ATM",
+        "to": "IT BREAKS OPEN",
+        "go_word": "drag"
+      }
+    },
+    {
+      "fact": "F304",
+      "text": "Indoor ATMs can't be towed, so pick one outside.",
+      "visual": "screenshots/Places/Vice City/Vice_City_09.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "WHICH ATM?",
+      "scene": {
+        "type": "cards",
+        "title": "Towable?",
+        "items": [
+          {
+            "t": "Outdoor ATM",
+            "ok": true,
+            "word": "outside"
+          },
+          {
+            "t": "Indoor ATM",
+            "ok": false,
+            "word": "indoor"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F304",
+      "text": "In its own test, PC Gamer made about 11,000 dollars per ATM.",
+      "visual": "screenshots/Places/Ambrosia/Ambrosia_01.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "THE PAYOUT",
+      "scene": {
+        "type": "stat",
+        "title": "Per ATM · PC Gamer test",
+        "value": 11000,
+        "prefix": "~$",
+        "label": "per ATM",
+        "sub": "One outlet's haul",
+        "word": "11,000",
+        "count": false
+      }
+    },
+    {
+      "fact": [
+        "F304",
+        "F157"
+      ],
+      "text": "But the money is marked. Without a jammer, the ink explodes on it. According to guides, you then sell it to a fence.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_09.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "THE CATCH",
+      "scene": {
+        "type": "cards",
+        "title": "Marked bills",
+        "items": [
+          {
+            "t": "Dye Pack Jammer needed",
+            "status": "CONFIRMED",
+            "color": "#3d8bff",
+            "word": "jammer"
+          },
+          {
+            "t": "No jammer = ink on the cash",
+            "status": "CONFIRMED",
+            "color": "#e5322d",
+            "word": "ink"
+          },
+          {
+            "t": "Marked bills → a fence (guides)",
+            "word": "fence"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "CTA",
+      "text": "Have you towed an ATM yet? Comment below.",
+      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_15.jpg",
+      "focus": 0.5,
+      "dim": 0.12,
+      "headline": "TRIED IT?",
+      "scene": {
+        "type": "list",
+        "title": "Your ATM run",
+        "items": [
+          "Already rich",
+          "Need a winch first",
+          "Too risky"
+        ],
+        "letters": true,
+        "active": "cycle",
+        "cta": "COMMENT BELOW ↓"
+      }
+    }
+  ]
+}
