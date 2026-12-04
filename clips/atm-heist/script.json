@@ -2,8 +2,8 @@
   "slug": "atm-heist",
   "format": "explainer",
   "title": "You can steal a whole ATM in GTA 6",
-  "yt_title": "You can steal a WHOLE ATM in GTA 6 🏧 Here's how",
-  "description": "Can GTA 6 players steal a whole ATM? Yes, the whole machine. But there's a catch. You need a tow truck, or a truck fitted with a winch (guides say the winch is a mod shop upgrade). Hook an outdoor ATM, then drag it until it breaks open, or blow it open; indoor ATMs can't be towed (PC Gamer, Insider Gaming). PC Gamer made about $11,000 per ATM. But the money is marked: without a Dye Pack Jammer, the ink explodes on it (PC Gamer, GameSpot), and guides say marked bills go to a fence, a black-market buyer. No spoilers. Will you drag it, or blow it up? Comment below.",
+  "yt_title": "You can steal a WHOLE ATM in GTA 6 🏧 (but there's a catch)",
+  "description": "Can GTA 6 players steal a whole ATM? Yes, the whole machine. But there's a catch. You need a tow truck, or a truck fitted with a winch (guides say the winch is a mod shop upgrade). Hook an outdoor ATM, then drag it until it breaks open, or blow it open; indoor ATMs can't be towed (PC Gamer, Insider Gaming). PC Gamer made about $11,000 per ATM. Here's the catch: the money is marked: without a Dye Pack Jammer, the ink explodes on it (PC Gamer, GameSpot), and guides say marked bills go to a fence, a black-market buyer. No spoilers. Will you drag it, or blow it up? Comment below.",
   "tiktok_caption": "You can steal a WHOLE ATM in GTA 6 🏧 Drag it or blow it? 👇",
   "hashtags": [
     "#GTA6",
@@ -150,7 +150,7 @@
             "word": "ink"
           },
           {
-            "t": "Marked bills → a fence (black-market buyer)",
+            "t": "Marked bills → fence (guides)",
             "word": "fence"
           }
         ]
@@ -162,7 +162,7 @@
       "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_15.jpg",
       "focus": 0.5,
       "dim": 0.12,
-      "headline": "TRIED IT?",
+      "headline": "DRAG OR BLOW?",
       "scene": {
         "type": "list",
         "title": "Your ATM run",
