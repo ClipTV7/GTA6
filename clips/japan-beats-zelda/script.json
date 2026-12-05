@@ -1,0 +1,156 @@
+{
+  "slug": "japan-beats-zelda",
+  "format": "explainer",
+  "theme": "news",
+  "tag": "GTA 6 NEWS",
+  "kicker": "JAPAN · FAMITSU",
+  "title": "GTA 6 is No. 1 in Japan, ahead of Zelda",
+  "yt_title": "GTA 6 just beat Zelda in Japan… and digital isn't even counted 🇯🇵",
+  "description": "Can GTA 6 beat Zelda in Japan? It just did. On Famitsu's boxed sales chart, GTA 6 debuted at No. 1 with 200,759 copies in four days (Nov 19-22), nearly six times Zelda: Ocarina of Time on Switch 2 (35,295), and it stayed No. 1 in week two for 248,883 in total (Gematsu). These are boxed copies only (the Japanese box holds a download code): PlayStation Store sales aren't counted, and PS5 consoles (41,472) also outsold Switch 2 (36,817) in launch week. Can anything beat GTA 6 in Japan now? Comment below.",
+  "tiktok_caption": "GTA 6 beat Zelda in Japan by nearly 6x 🇯🇵 and digital sales aren't even counted. Can anything beat it now? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#Japan",
+    "#Famitsu"
+  ],
+  "lines": [
+    {
+      "fact": "F317",
+      "status": "CONFIRMED",
+      "source": "https://www.gematsu.com/2026/12/famitsu-sales-11-23-26-11-29-26",
+      "text": "Can GTA 6 beat Zelda in Japan? It just did.",
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_10.jpg",
+      "focus": 0.53,
+      "dim": 0.1,
+      "chip_word": "did",
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "beat",
+          "zelda",
+          "did."
+        ],
+        "lit": [
+          "can",
+          "gta",
+          "6",
+          "beat",
+          "zelda",
+          "in",
+          "japan?"
+        ]
+      }
+    },
+    {
+      "fact": "F317",
+      "status": "CONFIRMED",
+      "source": "https://www.gematsu.com/2026/12/famitsu-sales-11-23-26-11-29-26",
+      "text": "Number one at launch, with about 200,000 boxes in four days.",
+      "visual": "screenshots/Places/Vice City/Vice_City_27.jpg",
+      "focus": 0.45,
+      "dim": 0.22,
+      "headline": "LAUNCH WEEK",
+      "scene": {
+        "type": "stat",
+        "title": "Famitsu · Japan boxed chart",
+        "value": 200759,
+        "label": "boxed copies in 4 days",
+        "sub": "Nov 19-22 · No. 1",
+        "word": "200"
+      }
+    },
+    {
+      "fact": "F317",
+      "status": "CONFIRMED",
+      "source": "https://www.gematsu.com/2026/12/famitsu-sales-11-23-26-11-29-26",
+      "text": "That's nearly six times Zelda: Ocarina of Time on Switch 2.",
+      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_11.jpg",
+      "focus": 0.62,
+      "dim": 0.22,
+      "headline": "VS ZELDA",
+      "scene": {
+        "type": "bars",
+        "title": "Launch week · boxed copies",
+        "note": "Zelda: Ocarina of Time on Switch 2 · Famitsu",
+        "rows": [
+          {
+            "label": "Zelda",
+            "value": 35295,
+            "text": "35,295",
+            "word": "zelda"
+          },
+          {
+            "label": "GTA 6",
+            "value": 200759,
+            "text": "200,759",
+            "word": "six"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F317",
+      "status": "CONFIRMED",
+      "source": "https://www.gematsu.com/2026/12/famitsu-sales-11-23-26-11-29-26",
+      "text": "In week two, still number one. Nearly 250,000 total.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_11.jpg",
+      "focus": 0.58,
+      "dim": 0.22,
+      "headline": "WEEK TWO",
+      "scene": {
+        "type": "stat",
+        "title": "Famitsu · after two weeks",
+        "value": 248883,
+        "label": "boxed copies in total",
+        "sub": "+48,124 in week 2 (Nov 23-29) · still No. 1",
+        "word": "nearly"
+      }
+    },
+    {
+      "fact": "F317",
+      "status": "CONFIRMED",
+      "source": "https://www.gematsu.com/2026/12/famitsu-sales-11-23-26-11-29-26",
+      "text": "And that's boxes only. Digital sales aren't even counted.",
+      "visual": "screenshots/People/Raul Bautista/Raul_Bautista_01.jpg",
+      "focus": 0.6,
+      "dim": 0.22,
+      "headline": "THE CATCH",
+      "scene": {
+        "type": "cards",
+        "title": "What Famitsu counts",
+        "focus": "current",
+        "items": [
+          {
+            "t": "Counted: boxed copies (code in the box)",
+            "status": "CONFIRMED",
+            "word": "boxes"
+          },
+          {
+            "t": "Not counted: PlayStation Store sales",
+            "status": "CONFIRMED",
+            "word": "digital"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "CTA",
+      "text": "Can anything beat GTA 6 in Japan now? Comment below.",
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_10.jpg",
+      "focus": 0.53,
+      "dim": 0.12,
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "beat",
+          "japan",
+          "comment"
+        ]
+      }
+    }
+  ]
+}
