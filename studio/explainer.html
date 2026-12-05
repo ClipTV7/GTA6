@@ -278,7 +278,7 @@ const S=D.scenes.map((sc,i)=>{sc.index=i;const root=el('div','scene',null,stage)
   let head=null;if(sc.headline){head=el('div','headline',sc.headline,root)}
   let rec=null;if(sc.status&&sc.receipt!==false){rec=el('div','receipt',null,root);
     const cls=sc.status==='CONFIRMED'?'ok':sc.status==='RUMOR'?'rumor':'fake';
-    if(!sc.multi||(sc.status!=='CONFIRMED'&&sc.scene.type!=='cards'))el('div','chip '+cls,sc.badge||(sc.status==='CONFIRMED'?'✓ CONFIRMED':sc.status==='RUMOR'?'RUMOR':'FAKE CLAIM'),rec);
+    if(!sc.multi||(sc.status!=='CONFIRMED'&&sc.scene.type!=='cards'))rec.chip=el('div','chip '+cls,sc.badge||(sc.status==='CONFIRMED'?'✓ CONFIRMED':sc.status==='RUMOR'?'RUMOR':'FAKE CLAIM'),rec);
     if(sc.source)el('div','src',(sc.sources_label||'SOURCE: ')+sc.source,rec)}
   return {sc,root,upd,head,rec}});
 window.layout=()=>S.forEach(s=>{s.root.style.display='block';
@@ -310,6 +310,8 @@ window.render=function(t){
   if(s.head){const a=sc.index===0?1:ap(lt,0,.22);s.head.style.opacity=a;
     s.head.style.transform=`${news?'':'translateX(-50%) '}scale(${sc.index===0?1:1+.14*(1-ap(lt,0,.24))})`}
   if(s.rec)s.rec.style.opacity=sc.index===0?1:ap(lt,.35,.3);
+  if(s.rec&&s.rec.chip&&sc.chip_word){const ct=wordAt(sc,sc.chip_word,0),c=ap(lt,ct-.05,.2); // statut révélé sur le mot (accroche-question)
+    s.rec.chip.style.opacity=c;s.rec.chip.style.transform=`scale(${1+.25*(1-c)})`}
   s.upd(lt);
   const sp=sc.scene.type==='split';caps.style.top=sp?'660px':'1236px';if(s.rec)s.rec.style.top=sp?'574px':(s.rec.dataset.low?s.rec.dataset.top+'px':'1150px');
   caps.style.display=sc.scene.type==='slam'?'none':'block';

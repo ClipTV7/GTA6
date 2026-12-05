@@ -164,7 +164,7 @@ def main():
         hosts = list(dict.fromkeys((urlparse(u).hostname or "").replace("www.", "") for u in srcs if u.startswith("http")))
         scenes.append({
             "start": s, "dur": d, "bg": bg, "bgs": bgs, "headline": ln.get("headline"), "scene": sc,
-            "status": None if ln.get("fact") == "CTA" else ln["status"], "badge": ln.get("badge"),
+            "status": None if ln.get("fact") == "CTA" else ln["status"], "badge": ln.get("badge"), "chip_word": ln.get("chip_word"),
             "receipt": ln.get("receipt", True),
             "source": (" · ".join(hosts[:2]) + (f" +{len(hosts) - 2}" if len(hosts) > 2 else "")) if hosts else None,
             "sources_label": "SOURCES: " if len(hosts) > 1 else "SOURCE: ",
