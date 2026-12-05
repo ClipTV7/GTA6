@@ -3,7 +3,7 @@
   "format": "explainer",
   "title": "GTA 6 can drive itself: Auto Drive explained",
   "yt_title": "Wait, GTA 6 can DRIVE ITSELF? 🚗 How Auto Drive works",
-  "description": "Can GTA 6 drive itself? Yes: it's called Auto Drive. Set a waypoint, hold Down on the D-pad, press Options (PS5) or Menu (Xbox) to enter the Cinematic camera, then hold the prompted button (Circle / B) and the car drives itself to the marker; the triggers pick one of three speeds, and you can reroute or cancel at any time (GamesRadar, GameSpot, VGC guides). The catch: the menu warns the AI driver can still crash, and you can't use your phone meanwhile. An Accessibility option set to Unrestricted lets it work even during chases. Would you let it drive? Comment below.",
+  "description": "Can GTA 6 drive itself? Yes: it's called Auto Drive. Set a waypoint, hold Down on the D-pad, press Options (PS5) or Menu (Xbox) to enter the Cinematic camera, then hold the prompted button (Circle / B) and the car drives itself to the marker; the triggers pick one of three speeds, and you can reroute or cancel at any time (GamesRadar, VGC guides). The catch: the menu warns the AI driver can still crash, and you can't use your phone meanwhile. An Accessibility option set to Unrestricted lets it work even during chases. Would you let it drive? Comment below.",
   "tiktok_caption": "GTA 6 can literally drive itself 🚗 Would you let it drive? 👇",
   "hashtags": [
     "#GTA6",
@@ -17,7 +17,7 @@
       "fact": "F312",
       "status": "CONFIRMED",
       "source": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-auto-drive/",
-      "text": "Wait, can GTA 6 drive itself? Yes. Here's how, but there's a catch.",
+      "text": "Wait, can GTA 6 drive itself? Yes. Even in chases.",
       "chip_word": "yes",
       "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_03.jpg",
       "focus": 0.72,
@@ -30,7 +30,7 @@
         "em": [
           "itself?",
           "yes.",
-          "catch."
+          "chases."
         ],
         "lit": [
           "wait,",
@@ -84,13 +84,17 @@
         "from": "YOU",
         "to": "WAYPOINT",
         "go_word": "drives"
-      }
+      },
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-auto-drive/",
+        "https://www.videogameschronicle.com/guide/how-to-auto-drive-in-gta-6/"
+      ]
     },
     {
       "fact": "F312",
       "status": "CONFIRMED",
       "source": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-auto-drive/",
-      "text": "The triggers pick one of three speeds.",
+      "text": "Pick one of three speeds with the triggers.",
       "visual": "screenshots/People/Jason Duval/Jason_Duval_19.jpg",
       "focus": 0.78,
       "dim": 0.22,
@@ -135,7 +139,7 @@
       "fact": "F312",
       "status": "CONFIRMED",
       "source": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-auto-drive/",
-      "text": "Here's the catch: the menu warns the AI driver can still crash. And you can't use your phone while it drives.",
+      "text": "But the menu warns the AI driver can still crash. And you can't use your phone while it drives.",
       "visual": "screenshots/People/Brian Heder/Brian_Heder_01.jpg",
       "focus": 0.4,
       "dim": 0.22,
@@ -146,12 +150,10 @@
         "items": [
           {
             "t": "The AI driver can still crash",
-            "ok": false,
             "word": "crash"
           },
           {
             "t": "No phone while it drives",
-            "ok": false,
             "word": "phone"
           }
         ]
@@ -184,7 +186,7 @@
         "type": "list",
         "title": "Would you let it drive?",
         "items": [
-          "Yes, sit back",
+          "Yes, even in chases",
           "Only on long trips",
           "Never, I drive"
         ],

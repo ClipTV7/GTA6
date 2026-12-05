@@ -55,7 +55,7 @@
       "headline": "LAUNCH WEEK",
       "scene": {
         "type": "stat",
-        "title": "Famitsu · Japan boxed chart",
+        "title": "Famitsu · Japan's sales chart",
         "value": 200759,
         "label": "boxed copies in 4 days",
         "sub": "Nov 19-22 · No. 1",
@@ -67,13 +67,13 @@
       "status": "CONFIRMED",
       "source": "https://www.gematsu.com/2026/12/famitsu-sales-11-23-26-11-29-26",
       "text": "That's nearly six times Zelda: Ocarina of Time on Switch 2.",
-      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_11.jpg",
-      "focus": 0.62,
+      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_03.jpg",
+      "focus": 0.4,
       "dim": 0.22,
       "headline": "VS ZELDA",
       "scene": {
         "type": "bars",
-        "title": "Launch week · boxed copies",
+        "title": "Same week · boxed copies",
         "note": "Zelda: Ocarina of Time on Switch 2 · Famitsu",
         "rows": [
           {
@@ -113,7 +113,7 @@
       "fact": "F317",
       "status": "CONFIRMED",
       "source": "https://www.gematsu.com/2026/12/famitsu-sales-11-23-26-11-29-26",
-      "text": "And that's boxes only. Digital sales aren't even counted.",
+      "text": "And that's boxes only. Digital isn't counted, so the real number is even bigger.",
       "visual": "screenshots/People/Raul Bautista/Raul_Bautista_01.jpg",
       "focus": 0.6,
       "dim": 0.22,
