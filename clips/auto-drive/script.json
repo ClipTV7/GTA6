@@ -167,10 +167,8 @@
       "dim": 0.22,
       "headline": "EVEN IN CHASES",
       "scene": {
-        "type": "branch",
-        "root": "SET TO UNRESTRICTED",
-        "leaf": "WORKS EVEN IN CHASES",
-        "leaf_word": "chases"
+        "type": "photo",
+        "chip": "ACCESSIBILITY › AUTO DRIVE: UNRESTRICTED"
       }
     },
     {
