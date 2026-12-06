@@ -1,0 +1,182 @@
+{
+  "slug": "pc-date-fake",
+  "format": "explainer",
+  "theme": "news",
+  "tag": "GTA 6 NEWS",
+  "kicker": "PC DATE? · FACT CHECK",
+  "title": "Is GTA 6 on PC now confirmed?",
+  "yt_title": "Is GTA 6 on PC now confirmed? 🖥️ What Take-Two's takedowns really say",
+  "description": "Is GTA 6 on PC confirmed? Take-Two's Dec 1 and Dec 3 takedown notices against thousands of unofficial GTA 6 PC port projects mention its own future 'commercial release': PC Gamer reads it as a sign of an official PC version, while others call it standard legal wording. A PC launch in Q1 2027 is still only a rumor from anonymous sources (GamesBeat), and headlines saying the PC release date is confirmed are fake: Rockstar has announced no PC date, price or specs (PC Gamer). Is a PC version coming? Comment your guess.",
+  "tiktok_caption": "Take-Two's takedowns just hinted at GTA 6 on PC 🖥️ but that 'confirmed PC date' is fake. When do you think it lands? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#GTA6PC",
+    "#PCGaming"
+  ],
+  "lines": [
+    {
+      "fact": "F332",
+      "status": "CONFIRMED",
+      "source": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+      "text": "Wait, is GTA 6 on PC confirmed?",
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_10.jpg",
+      "focus": 0.53,
+      "dim": 0.1,
+      "receipt": false,
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "pc",
+          "confirmed?"
+        ],
+        "lit": [
+          "wait,",
+          "is",
+          "gta",
+          "6",
+          "on",
+          "pc",
+          "confirmed?"
+        ]
+      }
+    },
+    {
+      "fact": "F332",
+      "status": "CONFIRMED",
+      "source": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+      "text": "This week, Take Two took down thousands of unofficial PC ports.",
+      "visual": "screenshots/Places/Vice City/Vice_City_17.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "TAKEDOWNS",
+      "scene": {
+        "type": "list",
+        "title": "Take-Two · Dec 1 + Dec 3",
+        "items": [
+          "Takedown notices on GitHub",
+          "Thousands of unofficial PC ports"
+        ],
+        "active": "words",
+        "item_words": [
+          "took",
+          "thousands"
+        ]
+      }
+    },
+    {
+      "fact": "F332",
+      "status": "CONFIRMED",
+      "source": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+      "text": "And the notices mention its own commercial release.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_04.jpg",
+      "focus": 0.27,
+      "dim": 0.22,
+      "headline": "THE WORDING",
+      "scene": {
+        "type": "quote",
+        "title": "Take-Two's takedown notices",
+        "text": "Prior to Take-Two's <b>commercial release</b>",
+        "who": "Notices of Dec 1 + Dec 3 · via PC Gamer",
+        "word": "notices"
+      }
+    },
+    {
+      "fact": "F332",
+      "status": "CONFIRMED",
+      "source": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+      "text": "Some call it a PC hint. Others, legal jargon.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_02.jpg",
+      "focus": 0.45,
+      "dim": 0.22,
+      "headline": "HINT OR JARGON?",
+      "scene": {
+        "type": "cards",
+        "title": "How it was read",
+        "focus": "current",
+        "items": [
+          {
+            "t": "Outlets: a sign of a PC version",
+            "word": "hint"
+          },
+          {
+            "t": "Others: standard legal wording",
+            "word": "jargon"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F035",
+      "status": "RUMOR",
+      "source": "https://www.tweaktown.com/news/114580/grand-theft-auto-6-pc-and-physical-disc-news-will-come-from-rockstar-confirms-take-two/index.html",
+      "text": "A PC launch in early 2027 is still just a rumor.",
+      "visual": "screenshots/Places/Vice City/Vice_City_27.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "EARLY 2027?",
+      "scene": {
+        "type": "cards",
+        "title": "PC release window",
+        "items": [
+          {
+            "t": "PC in Q1 2027 (GamesBeat, anonymous sources)",
+            "status": "RUMOR",
+            "word": "early"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F333",
+      "status": "FALSE",
+      "source": "https://pcgamer.com/games/grand-theft-auto/gta-6-pc-release-date/",
+      "text": "Is the PC date confirmed? No, that's fake. Rockstar has announced no date.",
+      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_03.jpg",
+      "focus": 0.62,
+      "dim": 0.22,
+      "chip_word": "fake",
+      "headline": "REAL OR NOT?",
+      "scene": {
+        "type": "cards",
+        "focus": "current",
+        "items": [
+          {
+            "t": "Takedowns mention a 'commercial release'",
+            "status": "CONFIRMED",
+            "pre": true
+          },
+          {
+            "t": "PC in Q1 2027",
+            "status": "RUMOR",
+            "pre": true
+          },
+          {
+            "t": "PC release date confirmed",
+            "status": "FALSE",
+            "word": "date",
+            "reveal_word": "fake"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "CTA",
+      "text": "Is a PC version coming? Probably. Is there a date? Not yet. Comment your guess.",
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_10.jpg",
+      "focus": 0.53,
+      "dim": 0.12,
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "pc",
+          "date?",
+          "comment"
+        ]
+      }
+    }
+  ]
+}

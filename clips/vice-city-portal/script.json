@@ -1,0 +1,214 @@
+{
+  "slug": "vice-city-portal",
+  "format": "explainer",
+  "title": "GTA 6 hides a portal back to 2002",
+  "yt_title": "Wait, GTA 6 hides a PORTAL back to 2002? 🌀 The Vice City secret",
+  "description": "Does GTA 6 hide a portal back to 2002? Yes. Players found that letters painted on Leonida's 12 LPL power substations spell LIFEISPASSINGMEBY, the GTA Vice City (2002) cheat that sped up the clock (Kotaku, GGRecon). Start at a TV with the Malibu Club logo in a Key Lento radio tower, flip each substation's switch in the right order, get a text, then a purple portal opens at night at a power station's Reactor 2 and takes you into a PS2-style Malibu Club. Come back and you unlock Tommy Vercetti's Hawaiian shirt and a motorcycle. Guides still disagree on the switch order, the shirt colour and the bike, so we don't list them. No story spoilers. Have you found it yet? Comment below.",
+  "tiktok_caption": "GTA 6 hides a portal back to 2002 Vice City 🌀 Have you found it yet? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#ViceCity",
+    "#GTA6EasterEgg"
+  ],
+  "lines": [
+    {
+      "fact": "F329",
+      "status": "CONFIRMED",
+      "source": "https://kotaku.com/gta-6-contains-a-very-hidden-secret-that-teleports-you-back-in-time-to-vice-city-on-the-ps2-2000759500",
+      "text": "Wait, does GTA 6 hide a portal back to 2002? Yes.",
+      "chip_word": "yes",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_04.jpg",
+      "focus": 0.36,
+      "dim": 0.1,
+      "headline": "EASTER EGG",
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "hide": true,
+        "em": [
+          "portal",
+          "2002?",
+          "yes."
+        ],
+        "lit": [
+          "wait,",
+          "does",
+          "gta",
+          "6",
+          "hide",
+          "a",
+          "portal",
+          "back",
+          "to",
+          "2002?"
+        ]
+      }
+    },
+    {
+      "fact": "F329",
+      "status": "CONFIRMED",
+      "source": "https://kotaku.com/gta-6-contains-a-very-hidden-secret-that-teleports-you-back-in-time-to-vice-city-on-the-ps2-2000759500",
+      "sources": [
+        "https://kotaku.com/gta-6-contains-a-very-hidden-secret-that-teleports-you-back-in-time-to-vice-city-on-the-ps2-2000759500",
+        "https://www.ggrecon.com/articles/gta-6-vice-city-portal-easter-egg/"
+      ],
+      "text": "Fans found letters painted on twelve power substations across Leonida.",
+      "visual": "screenshots/Places/Ambrosia/Ambrosia_04.jpg",
+      "focus": 0.23,
+      "dim": 0.22,
+      "headline": "12 SUBSTATIONS",
+      "scene": {
+        "type": "stat",
+        "title": "LPL power substations",
+        "value": 12,
+        "label": "substations",
+        "sub": "Each one has a painted letter",
+        "word": "twelve",
+        "count": false
+      }
+    },
+    {
+      "fact": "F329",
+      "status": "CONFIRMED",
+      "source": "https://kotaku.com/gta-6-contains-a-very-hidden-secret-that-teleports-you-back-in-time-to-vice-city-on-the-ps2-2000759500",
+      "text": "Together, they spell: Life is passing me by.",
+      "visual": "screenshots/Places/Vice City/Vice_City_27.jpg",
+      "focus": 0.45,
+      "dim": 0.24,
+      "headline": "THE CODE",
+      "scene": {
+        "type": "quote",
+        "title": "The letters spell",
+        "text": "<b>LIFEISPASSINGMEBY</b>",
+        "who": "Life is passing me by",
+        "word": "life"
+      }
+    },
+    {
+      "fact": "F329",
+      "status": "CONFIRMED",
+      "source": "https://kotaku.com/gta-6-contains-a-very-hidden-secret-that-teleports-you-back-in-time-to-vice-city-on-the-ps2-2000759500",
+      "text": "It's a Vice City cheat from 2002 that sped up the clock.",
+      "visual": "screenshots/Places/Vice City/Vice_City_01.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "A 2002 CHEAT",
+      "scene": {
+        "type": "meter",
+        "title": "GTA Vice City cheat · 2002",
+        "left": "NORMAL CLOCK",
+        "right": "FAST CLOCK",
+        "from_word": "sped",
+        "to_word": "clock",
+        "hint": "It sped up time"
+      }
+    },
+    {
+      "fact": "F329",
+      "status": "CONFIRMED",
+      "source": "https://kotaku.com/gta-6-contains-a-very-hidden-secret-that-teleports-you-back-in-time-to-vice-city-on-the-ps2-2000759500",
+      "sources": [
+        "https://kotaku.com/gta-6-contains-a-very-hidden-secret-that-teleports-you-back-in-time-to-vice-city-on-the-ps2-2000759500",
+        "https://www.ggrecon.com/articles/gta-6-vice-city-portal-easter-egg/"
+      ],
+      "text": "Start at a Malibu Club TV in the Keys. Then flip each substation switch, in the right order.",
+      "visual": "screenshots/Places/Leonida Keys/Leonida_Keys_01.jpg",
+      "focus": 0.58,
+      "dim": 0.24,
+      "headline": "HOW TO START",
+      "scene": {
+        "type": "list",
+        "title": "The hunt",
+        "items": [
+          "Malibu Club TV · Key Lento",
+          "Flip all 12 switches",
+          "In the right order"
+        ],
+        "tags": [
+          "",
+          "",
+          "GUIDES DIFFER"
+        ],
+        "active": "words",
+        "item_words": [
+          "malibu",
+          "flip",
+          "order"
+        ]
+      }
+    },
+    {
+      "fact": "F329",
+      "status": "CONFIRMED",
+      "source": "https://kotaku.com/gta-6-contains-a-very-hidden-secret-that-teleports-you-back-in-time-to-vice-city-on-the-ps2-2000759500",
+      "sources": [
+        "https://kotaku.com/gta-6-contains-a-very-hidden-secret-that-teleports-you-back-in-time-to-vice-city-on-the-ps2-2000759500",
+        "https://www.ggrecon.com/articles/gta-6-vice-city-portal-easter-egg/"
+      ],
+      "text": "After a text, a purple portal opens at night, into a PS2-style Malibu Club.",
+      "visual": "screenshots/Places/Ambrosia/Ambrosia_02.jpg",
+      "focus": 0.44,
+      "dim": 0.2,
+      "headline": "NIGHT ONLY",
+      "scene": {
+        "type": "route",
+        "kicker": "After the text",
+        "title": "Night portal",
+        "sub": "Reactor 2 · about 7 PM to 6 AM in-game",
+        "from": "PURPLE PORTAL",
+        "to": "PS2 MALIBU CLUB",
+        "go_word": "into"
+      }
+    },
+    {
+      "fact": "F329",
+      "status": "CONFIRMED",
+      "source": "https://kotaku.com/gta-6-contains-a-very-hidden-secret-that-teleports-you-back-in-time-to-vice-city-on-the-ps2-2000759500",
+      "text": "Come back, and you unlock Tommy's Hawaiian shirt from Vice City, plus a motorcycle.",
+      "visual": "screenshots/Places/Vice City/Vice_City_08.jpg",
+      "focus": 0.45,
+      "dim": 0.24,
+      "headline": "THE REWARDS",
+      "scene": {
+        "type": "cards",
+        "title": "Back in Leonida",
+        "items": [
+          {
+            "t": "Tommy Vercetti's Hawaiian shirt",
+            "ok": true,
+            "word": "shirt"
+          },
+          {
+            "t": "A motorcycle",
+            "ok": true,
+            "word": "motorcycle"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "CTA",
+      "status": "CONFIRMED",
+      "source": "n/a",
+      "text": "Have you found the portal to 2002 yet? Comment below.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_04.jpg",
+      "focus": 0.36,
+      "dim": 0.12,
+      "headline": "FOUND IT?",
+      "scene": {
+        "type": "list",
+        "title": "The 2002 portal",
+        "items": [
+          "Found it",
+          "Hunting now",
+          "Didn't know it existed"
+        ],
+        "letters": true,
+        "active": "cycle",
+        "cta": "COMMENT BELOW ↓"
+      }
+    }
+  ]
+}
