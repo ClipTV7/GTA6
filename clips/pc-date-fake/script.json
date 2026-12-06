@@ -7,7 +7,7 @@
   "title": "Is GTA 6 on PC now confirmed?",
   "yt_title": "Is GTA 6 on PC now confirmed? 🖥️ What Take-Two's takedowns really say",
   "description": "Is GTA 6 on PC confirmed? Take-Two's Dec 1 and Dec 3 takedown notices against thousands of unofficial GTA 6 PC port projects mention its own future 'commercial release': PC Gamer reads it as a sign of an official PC version, while others call it standard legal wording. A PC launch in Q1 2027 is still only a rumor from anonymous sources (GamesBeat), and headlines saying the PC release date is confirmed are fake: Rockstar has announced no PC date, price or specs (PC Gamer). Is a PC version coming? Comment your guess.",
-  "tiktok_caption": "Take-Two's takedowns just hinted at GTA 6 on PC 🖥️ but that 'confirmed PC date' is fake. When do you think it lands? 👇",
+  "tiktok_caption": "Did Take-Two's takedowns just hint at GTA 6 on PC? 🖥️ That 'confirmed PC date' is fake. When do you think it lands? 👇 #GTA6 #GTAVI #GTA #GTA6PC #PCGaming",
   "hashtags": [
     "#GTA6",
     "#GTAVI",
@@ -47,7 +47,7 @@
       "fact": "F332",
       "status": "CONFIRMED",
       "source": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
-      "text": "This week, Take Two took down thousands of unofficial PC ports.",
+      "text": "This month, Take Two took down thousands of fan made PC port projects.",
       "visual": "screenshots/Places/Vice City/Vice_City_17.jpg",
       "focus": 0.5,
       "dim": 0.22,
@@ -57,7 +57,7 @@
         "title": "Take-Two · Dec 1 + Dec 3",
         "items": [
           "Takedown notices on GitHub",
-          "Thousands of unofficial PC ports"
+          "Thousands of fan-made PC port projects"
         ],
         "active": "words",
         "item_words": [
@@ -106,7 +106,8 @@
             "word": "jargon"
           }
         ]
-      }
+      },
+      "receipt": false
     },
     {
       "fact": "F035",
@@ -135,7 +136,7 @@
       "source": "https://pcgamer.com/games/grand-theft-auto/gta-6-pc-release-date/",
       "text": "Is the PC date confirmed? No, that's fake. Rockstar has announced no date.",
       "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_03.jpg",
-      "focus": 0.62,
+      "focus": 0.45,
       "dim": 0.22,
       "chip_word": "fake",
       "headline": "REAL OR NOT?",
@@ -164,7 +165,7 @@
     },
     {
       "fact": "CTA",
-      "text": "Is a PC version coming? Probably. Is there a date? Not yet. Comment your guess.",
+      "text": "Is GTA 6 on PC confirmed, then? Not officially. Is it coming in 2027? Comment your guess.",
       "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_10.jpg",
       "focus": 0.53,
       "dim": 0.12,
@@ -173,7 +174,7 @@
         "pos": "low",
         "em": [
           "pc",
-          "date?",
+          "officially.",
           "comment"
         ]
       }
