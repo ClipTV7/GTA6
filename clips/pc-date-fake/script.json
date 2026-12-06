@@ -20,7 +20,7 @@
       "fact": "F332",
       "status": "CONFIRMED",
       "source": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
-      "text": "Wait, is GTA 6 on PC confirmed?",
+      "text": "Wait, is GTA 6 confirmed for PC?",
       "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_10.jpg",
       "focus": 0.53,
       "dim": 0.1,
@@ -29,17 +29,17 @@
         "type": "slam",
         "pos": "low",
         "em": [
-          "pc",
-          "confirmed?"
+          "confirmed",
+          "pc?"
         ],
         "lit": [
           "wait,",
           "is",
           "gta",
           "6",
-          "on",
-          "pc",
-          "confirmed?"
+          "confirmed",
+          "for",
+          "pc?"
         ]
       }
     },
@@ -165,7 +165,7 @@
     },
     {
       "fact": "CTA",
-      "text": "Is GTA 6 on PC confirmed, then? Not officially. Comment your guess.",
+      "text": "Is GTA 6 confirmed for PC, then? Not officially. Comment your guess.",
       "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_10.jpg",
       "focus": 0.53,
       "dim": 0.12,
@@ -173,7 +173,7 @@
         "type": "slam",
         "pos": "low",
         "em": [
-          "pc",
+          "pc,",
           "officially.",
           "comment"
         ]
