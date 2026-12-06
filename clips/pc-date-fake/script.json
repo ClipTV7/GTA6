@@ -113,7 +113,7 @@
       "fact": "F035",
       "status": "RUMOR",
       "source": "https://www.tweaktown.com/news/114580/grand-theft-auto-6-pc-and-physical-disc-news-will-come-from-rockstar-confirms-take-two/index.html",
-      "text": "A PC launch in early 2027 is still just a rumor.",
+      "text": "PC in early 2027 is just a rumor.",
       "visual": "screenshots/Places/Vice City/Vice_City_27.jpg",
       "focus": 0.5,
       "dim": 0.22,
@@ -165,7 +165,7 @@
     },
     {
       "fact": "CTA",
-      "text": "Is GTA 6 on PC confirmed, then? Not officially. Is it coming in 2027? Comment your guess.",
+      "text": "Is GTA 6 on PC confirmed, then? Not officially. Comment your guess.",
       "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_10.jpg",
       "focus": 0.53,
       "dim": 0.12,

@@ -20,7 +20,7 @@
       "text": "Wait, does GTA 6 hide a portal back to 2002? Yes.",
       "chip_word": "yes",
       "visual": "screenshots/People/Jason Duval/Jason_Duval_04.jpg",
-      "focus": 0.36,
+      "focus": 0.32,
       "dim": 0.1,
       "headline": "EASTER EGG",
       "scene": {
@@ -100,7 +100,7 @@
         "title": "GTA Vice City cheat · 2002",
         "left": "NORMAL CLOCK",
         "right": "FAST CLOCK",
-        "from_word": "sped",
+        "from_word": "it's",
         "to_word": "clock",
         "hint": "It sped up time"
       }
@@ -155,9 +155,9 @@
       "scene": {
         "type": "route",
         "kicker": "After the text",
-        "title": "Night portal",
-        "sub": "Reactor 2 · about 7 PM to 6 AM in-game",
-        "from": "PURPLE PORTAL",
+        "title": "Purple portal",
+        "sub": "About 7 PM to 6 AM in-game",
+        "from": "REACTOR 2",
         "to": "PS2 MALIBU CLUB",
         "go_word": "into"
       }
