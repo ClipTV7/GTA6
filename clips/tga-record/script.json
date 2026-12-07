@@ -1,0 +1,163 @@
+{
+  "slug": "tga-record",
+  "format": "explainer",
+  "theme": "news",
+  "tag": "GTA 6 NEWS",
+  "kicker": "TGA · DEC 10",
+  "title": "Can GTA 6 break the Game Awards record?",
+  "yt_title": "Can GTA 6 break the Game Awards record? The math says no 🏆",
+  "description": "Can GTA 6 break The Game Awards record on Thursday, December 10? The record is 9 wins in one night, set by Clair Obscur: Expedition 33 in 2025 (Push Square), and GTA 6 has 8 jury nominations plus a shot at the fan-voted Players' Voice, where it made the top 10 (Rockstar): even a clean sweep would only tie the record at 9. Betting markets make it the Game of the Year favourite (about 95% on Kalshi, via Covers), but odds are predictions, not results. Can GTA 6 tie the record? Comment your guess.",
+  "tiktok_caption": "Even if GTA 6 wins everything, it can't break the Game Awards record 🏆 Can it tie it on Thursday? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#TheGameAwards",
+    "#GOTY"
+  ],
+  "lines": [
+    {
+      "fact": "F346",
+      "status": "CONFIRMED",
+      "source": "https://www.pushsquare.com/news/2025/12/expedition-33-breaks-the-game-awards-record-for-most-gongs-in-a-single-show",
+      "text": "Can GTA 6 break the Game Awards record?",
+      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_01.jpg",
+      "focus": 0.36,
+      "dim": 0.1,
+      "receipt": false,
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "break",
+          "record?"
+        ],
+        "lit": [
+          "can",
+          "gta",
+          "6",
+          "break",
+          "the",
+          "game",
+          "awards",
+          "record?"
+        ]
+      }
+    },
+    {
+      "fact": "F346",
+      "status": "CONFIRMED",
+      "source": "https://www.pushsquare.com/news/2025/12/expedition-33-breaks-the-game-awards-record-for-most-gongs-in-a-single-show",
+      "text": "The current record is nine wins in one night, set last year.",
+      "visual": "screenshots/Places/Vice City/Vice_City_01.jpg",
+      "focus": 0.45,
+      "dim": 0.22,
+      "headline": "THE RECORD",
+      "scene": {
+        "type": "stat",
+        "title": "Most wins in one Game Awards show",
+        "value": 9,
+        "label": "wins in one night",
+        "sub": "Clair Obscur: Expedition 33 · 2025",
+        "word": "nine"
+      }
+    },
+    {
+      "fact": [
+        "F346",
+        "F075",
+        "F324"
+      ],
+      "status": "CONFIRMED",
+      "source": "https://www.pushsquare.com/news/2025/12/expedition-33-breaks-the-game-awards-record-for-most-gongs-in-a-single-show",
+      "text": "GTA 6 has eight nominations, plus the fan vote. That's nine at most.",
+      "visual": "screenshots/Places/Vice City/Vice_City_08.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "BEST CASE",
+      "scene": {
+        "type": "bars",
+        "title": "Wins in one night",
+        "note": "8 jury nominations + fan vote (Players' Voice: GTA 6 in the top 10)",
+        "rows": [
+          {
+            "label": "Record",
+            "value": 9,
+            "text": "9 wins"
+          },
+          {
+            "label": "GTA 6",
+            "value": 9,
+            "text": "8 + 1 = 9 max",
+            "word": "nine"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F346",
+      "status": "CONFIRMED",
+      "source": "https://www.pushsquare.com/news/2025/12/expedition-33-breaks-the-game-awards-record-for-most-gongs-in-a-single-show",
+      "text": "GTA 6 can't break it. At best, it ties it.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_02.jpg",
+      "focus": 0.42,
+      "dim": 0.12,
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "can't",
+          "ties"
+        ]
+      }
+    },
+    {
+      "fact": "F345",
+      "status": "RUMOR",
+      "source": "https://www.covers.com/entertainment/gta-6-game-awards-odds-predictions",
+      "text": "Betting odds say it could win Game of the Year. That's a prediction, not a result.",
+      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_03.jpg",
+      "focus": 0.4,
+      "dim": 0.22,
+      "headline": "THE ODDS",
+      "scene": {
+        "type": "cards",
+        "title": "Before Thursday's show",
+        "focus": "current",
+        "items": [
+          {
+            "t": "Record: 9 wins in one night (2025)",
+            "status": "CONFIRMED",
+            "pre": true
+          },
+          {
+            "t": "GTA 6: 9 wins at most, a tie at best",
+            "status": "CONFIRMED",
+            "pre": true
+          },
+          {
+            "t": "About 95% to win Game of the Year (Kalshi odds)",
+            "status": "RUMOR",
+            "word": "odds"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "CTA",
+      "text": "Can GTA 6 tie the record on Thursday? Comment your guess.",
+      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_01.jpg",
+      "focus": 0.36,
+      "dim": 0.12,
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "tie",
+          "thursday?",
+          "comment"
+        ]
+      }
+    }
+  ]
+}
