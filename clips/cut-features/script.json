@@ -3,7 +3,7 @@
   "format": "explainer",
   "title": "What Rockstar cut from GTA 6",
   "yt_title": "GTA 5 had tennis. Why doesn't GTA 6? 🎾 Everything Rockstar cut",
-  "description": "GTA 5 had playable tennis, but GTA 6 doesn't: Rockstar North's Rob Nelson and design producer Scott Mitchell told PC Games it never reached a version the team was happy with (via GGRecon). Cinema and theatre trips were cut for not being interactive enough, while crawling, home decorating and item crafting didn't fit the story or gameplay; Rob Nelson also told GamesRadar a system for restocking Jason and Lucia's fridge was cut as too realistic. Rockstar even considered a third playable character, like GTA 5's three, but dropped it pretty early (Dexerto). Mini golf made it in. Which cut would you bring back? Comment below.",
+  "description": "GTA 5 had playable tennis, but GTA 6 doesn't: Rockstar North's Rob Nelson and design producer Scott Mitchell told PC Games it never reached a version the team was happy with (via GGRecon). Cinema and theater trips were cut for not being interactive enough, while crawling, home decorating and item crafting didn't fit the story or gameplay; Rob Nelson also told GamesRadar a system for restocking Jason and Lucia's fridge was cut as too realistic. Rockstar even considered a third playable character, like GTA 5's three, but dropped it pretty early (Dexerto). Mini golf made it in. Which cut would you bring back? Comment below.",
   "tiktok_caption": "Rockstar cut tennis, cinema trips AND restocking your fridge from GTA 6 🎾 Which one would you bring back? 👇",
   "hashtags": [
     "#GTA6",
@@ -73,11 +73,11 @@
       "fact": "F339",
       "status": "CONFIRMED",
       "source": "https://www.ggrecon.com/articles/gta-6-cut-features-tennis-cinema/",
-      "text": "Cinema and theatre trips were cut too. They weren't interactive enough.",
+      "text": "Cinema and theater trips were cut too. They weren't interactive enough.",
       "visual": "screenshots/Places/Vice City/Vice_City_08.jpg",
       "focus": 0.35,
       "dim": 0.22,
-      "headline": "CINEMA & THEATRE",
+      "headline": "CINEMA & THEATER",
       "scene": {
         "type": "photo",
         "chip": "CUT · NOT INTERACTIVE ENOUGH"
@@ -182,7 +182,7 @@
             "pre": true
           },
           {
-            "t": "Cinema & theatre",
+            "t": "Cinema & theater",
             "ok": false,
             "pre": true
           },
@@ -214,7 +214,7 @@
         "title": "Bring one back",
         "items": [
           "Tennis",
-          "Cinema & theatre",
+          "Cinema & theater",
           "Fridge restocking",
           "Home decorating"
         ],
