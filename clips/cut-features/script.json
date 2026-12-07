@@ -2,7 +2,7 @@
   "slug": "cut-features",
   "format": "explainer",
   "title": "What Rockstar cut from GTA 6",
-  "yt_title": "GTA 5 had tennis. Why doesn't GTA 6? 🎾 Everything Rockstar cut",
+  "yt_title": "GTA 5 had tennis. Why doesn't GTA 6? 🎾 What Rockstar cut",
   "description": "GTA 5 had playable tennis, but GTA 6 doesn't: Rockstar North's Rob Nelson and design producer Scott Mitchell told PC Games it never reached a version the team was happy with (via GGRecon). Cinema and theater trips were cut for not being interactive enough, while crawling, home decorating and item crafting didn't fit the story or gameplay; Rob Nelson also told GamesRadar a system for restocking Jason and Lucia's fridge was cut as too realistic. Rockstar even considered a third playable character, like GTA 5's three, but dropped it pretty early (Dexerto). Mini golf made it in. Which cut would you bring back? Comment below.",
   "tiktok_caption": "Rockstar cut tennis, cinema trips AND restocking your fridge from GTA 6 🎾 Which one would you bring back? 👇",
   "hashtags": [
@@ -22,7 +22,6 @@
       "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_09.jpg",
       "focus": 0.48,
       "dim": 0.1,
-      "headline": "CUT FROM GTA 6",
       "scene": {
         "type": "slam",
         "pos": "low",
@@ -47,9 +46,9 @@
       "fact": "F339",
       "status": "CONFIRMED",
       "source": "https://www.ggrecon.com/articles/gta-6-cut-features-tennis-cinema/",
-      "text": "Tennis was playable in GTA 5. For GTA 6, it never reached a version Rockstar was happy with.",
+      "text": "For GTA 6, tennis never reached a version Rockstar was happy with.",
       "visual": "screenshots/Places/Vice City/Vice_City_03.jpg",
-      "focus": 0.12,
+      "focus": 0.6,
       "dim": 0.24,
       "headline": "TENNIS",
       "scene": {
@@ -59,7 +58,7 @@
           {
             "t": "GTA 5",
             "ok": true,
-            "word": "playable"
+            "pre": true
           },
           {
             "t": "GTA 6 · cut",
@@ -126,7 +125,7 @@
         "title": "Restocking the fridge",
         "left": "EASE OF PLAY",
         "right": "TOO REALISTIC",
-        "from_word": "restocking",
+        "from_word": "rob",
         "to_word": "realistic",
         "hint": "Cut, says Rob Nelson"
       }
@@ -157,7 +156,7 @@
             "label": "GTA 6",
             "value": 2,
             "text": "2 heroes",
-            "word": "dropped"
+            "word": "had"
           }
         ],
         "note": "A third hero was dropped pretty early"
@@ -208,7 +207,6 @@
       "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_09.jpg",
       "focus": 0.48,
       "dim": 0.12,
-      "headline": "YOUR PICK",
       "scene": {
         "type": "list",
         "title": "Bring one back",
