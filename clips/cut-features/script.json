@@ -1,0 +1,227 @@
+{
+  "slug": "cut-features",
+  "format": "explainer",
+  "title": "What Rockstar cut from GTA 6",
+  "yt_title": "GTA 5 had tennis. Why doesn't GTA 6? 🎾 Everything Rockstar cut",
+  "description": "GTA 5 had playable tennis, but GTA 6 doesn't: Rockstar North's Rob Nelson and design producer Scott Mitchell told PC Games it never reached a version the team was happy with (via GGRecon). Cinema and theatre trips were cut for not being interactive enough, while crawling, home decorating and item crafting didn't fit the story or gameplay; Rob Nelson also told GamesRadar a system for restocking Jason and Lucia's fridge was cut as too realistic. Rockstar even considered a third playable character, like GTA 5's three, but dropped it pretty early (Dexerto). Mini golf made it in. Which cut would you bring back? Comment below.",
+  "tiktok_caption": "Rockstar cut tennis, cinema trips AND restocking your fridge from GTA 6 🎾 Which one would you bring back? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#GTA5",
+    "#Rockstar"
+  ],
+  "lines": [
+    {
+      "fact": "F339",
+      "status": "CONFIRMED",
+      "source": "https://www.ggrecon.com/articles/gta-6-cut-features-tennis-cinema/",
+      "text": "GTA 5 had tennis. Why doesn't GTA 6? Rockstar cut it.",
+      "chip_word": "cut",
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_09.jpg",
+      "focus": 0.48,
+      "dim": 0.1,
+      "headline": "CUT FROM GTA 6",
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "hide": true,
+        "em": [
+          "tennis.",
+          "cut"
+        ],
+        "lit": [
+          "gta",
+          "5",
+          "had",
+          "tennis.",
+          "why",
+          "doesn't",
+          "gta",
+          "6?"
+        ]
+      }
+    },
+    {
+      "fact": "F339",
+      "status": "CONFIRMED",
+      "source": "https://www.ggrecon.com/articles/gta-6-cut-features-tennis-cinema/",
+      "text": "Tennis was playable in GTA 5. For GTA 6, it never reached a version Rockstar was happy with.",
+      "visual": "screenshots/Places/Vice City/Vice_City_03.jpg",
+      "focus": 0.12,
+      "dim": 0.24,
+      "headline": "TENNIS",
+      "scene": {
+        "type": "cards",
+        "title": "Playable tennis",
+        "items": [
+          {
+            "t": "GTA 5",
+            "ok": true,
+            "word": "playable"
+          },
+          {
+            "t": "GTA 6 · cut",
+            "ok": false,
+            "word": "never"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F339",
+      "status": "CONFIRMED",
+      "source": "https://www.ggrecon.com/articles/gta-6-cut-features-tennis-cinema/",
+      "text": "Cinema and theatre trips were cut too. They weren't interactive enough.",
+      "visual": "screenshots/Places/Vice City/Vice_City_08.jpg",
+      "focus": 0.35,
+      "dim": 0.22,
+      "headline": "CINEMA & THEATRE",
+      "scene": {
+        "type": "photo",
+        "chip": "CUT · NOT INTERACTIVE ENOUGH"
+      }
+    },
+    {
+      "fact": "F339",
+      "status": "CONFIRMED",
+      "source": "https://www.ggrecon.com/articles/gta-6-cut-features-tennis-cinema/",
+      "text": "Crawling, home decorating and crafting items didn't fit the story or the gameplay.",
+      "visual": "screenshots/Places/Grassrivers/Grassrivers_02.jpg",
+      "focus": 0.6,
+      "dim": 0.24,
+      "headline": "DIDN'T FIT",
+      "scene": {
+        "type": "list",
+        "title": "Also cut",
+        "items": [
+          "Crawling",
+          "Home decorating",
+          "Crafting items"
+        ],
+        "active": "words",
+        "item_words": [
+          "crawling",
+          "decorating",
+          "crafting"
+        ]
+      }
+    },
+    {
+      "fact": "F339",
+      "status": "CONFIRMED",
+      "source": "https://www.ggrecon.com/articles/gta-6-cut-features-tennis-cinema/",
+      "sources": [
+        "https://www.ggrecon.com/articles/gta-6-cut-features-tennis-cinema/",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-became-too-realistic-for-even-rockstar-so-the-devs-had-to-cut-a-system-for-restocking-jason-and-lucias-fridge-to-find-the-right-balance-between-realism-and-ease-of-play/"
+      ],
+      "text": "Rob Nelson told GamesRadar that restocking Jason and Lucia's fridge was cut too. It was too realistic.",
+      "visual": "screenshots/Places/Leonida Keys/Leonida_Keys_02.jpg",
+      "focus": 0.47,
+      "dim": 0.24,
+      "headline": "TOO REALISTIC",
+      "scene": {
+        "type": "meter",
+        "title": "Restocking the fridge",
+        "left": "EASE OF PLAY",
+        "right": "TOO REALISTIC",
+        "from_word": "restocking",
+        "to_word": "realistic",
+        "hint": "Cut, says Rob Nelson"
+      }
+    },
+    {
+      "fact": [
+        "F340",
+        "F099"
+      ],
+      "status": "CONFIRMED",
+      "source": "https://dexerto.com/gta/rockstar-says-they-considered-third-gta-6-character-but-he-was-scrapped-pretty-early-3433591",
+      "text": "Rockstar even considered a third hero, like GTA 5 had. That idea was dropped pretty early.",
+      "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_13.jpg",
+      "focus": 0.5,
+      "dim": 0.24,
+      "headline": "3RD HERO: DROPPED",
+      "scene": {
+        "type": "bars",
+        "title": "Playable heroes",
+        "rows": [
+          {
+            "label": "GTA 5",
+            "value": 3,
+            "text": "3 heroes",
+            "word": "third"
+          },
+          {
+            "label": "GTA 6",
+            "value": 2,
+            "text": "2 heroes",
+            "word": "dropped"
+          }
+        ],
+        "note": "A third hero was dropped pretty early"
+      }
+    },
+    {
+      "fact": "F339",
+      "status": "CONFIRMED",
+      "source": "https://www.ggrecon.com/articles/gta-6-cut-features-tennis-cinema/",
+      "text": "Mini golf made it into the game, though.",
+      "visual": "screenshots/People/Cal Hampton/Cal_Hampton_01.jpg",
+      "focus": 0.7,
+      "dim": 0.2,
+      "headline": "MINI GOLF STAYED",
+      "scene": {
+        "type": "cards",
+        "title": "In or out?",
+        "items": [
+          {
+            "t": "Tennis",
+            "ok": false,
+            "pre": true
+          },
+          {
+            "t": "Cinema & theatre",
+            "ok": false,
+            "pre": true
+          },
+          {
+            "t": "Fridge restocking",
+            "ok": false,
+            "pre": true
+          },
+          {
+            "t": "Mini golf",
+            "ok": true,
+            "word": "mini",
+            "hl": true
+          }
+        ]
+      }
+    },
+    {
+      "fact": "CTA",
+      "status": "CONFIRMED",
+      "source": "n/a",
+      "text": "GTA 5 had tennis. Which cut would you bring back? Comment below.",
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_09.jpg",
+      "focus": 0.48,
+      "dim": 0.12,
+      "headline": "YOUR PICK",
+      "scene": {
+        "type": "list",
+        "title": "Bring one back",
+        "items": [
+          "Tennis",
+          "Cinema & theatre",
+          "Fridge restocking",
+          "Home decorating"
+        ],
+        "letters": true,
+        "active": "cycle",
+        "cta": "COMMENT BELOW ↓"
+      }
+    }
+  ]
+}
