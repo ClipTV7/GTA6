@@ -83,13 +83,14 @@
           {
             "label": "Record",
             "value": 9,
-            "text": "9 wins"
+            "text": "9 wins",
+            "word": "gta"
           },
           {
             "label": "GTA 6",
             "value": 9,
             "text": "8 + 1 = 9 max",
-            "word": "nine"
+            "word": "plus"
           }
         ]
       }

@@ -16,3 +16,4 @@ screenshots/Places/Ambrosia/Ambrosia_05.jpg
 screenshots/Places/Vice City/Vice_City_25.jpg
 screenshots/Places/Vice City/Vice_City_23.jpg
 screenshots/People/Boobie Ike/Boobie_Ike_03.jpg
+screenshots/People/Lucia Caminos/Lucia_Caminos_12.jpg
