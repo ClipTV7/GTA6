@@ -17,3 +17,24 @@ screenshots/Places/Vice City/Vice_City_25.jpg
 screenshots/Places/Vice City/Vice_City_23.jpg
 screenshots/People/Boobie Ike/Boobie_Ike_03.jpg
 screenshots/People/Lucia Caminos/Lucia_Caminos_12.jpg
+# 2026-12-07 Iconographe : nouveaux packs (artworks, Ultimate Edition)
+artworks/Boobie_Ike/Boobie_Ike_landscape.jpg
+artworks/Boobie_Ike/Boobie_Ike_phone.jpg
+artworks/Boobie_Ike/Boobie_Ike_portrait.jpg
+artworks/Boobie_Ike/Boobie_Ike_square.jpg
+artworks/Boobie_Ike/Boobie_Ike_tablet.jpg
+artworks/Boobie_Ike/Boobie_Ike_ultrawide.jpg
+artworks/Brian_Heder/Brian_Heder_landscape.jpg
+artworks/Brian_Heder/Brian_Heder_phone.jpg
+artworks/Brian_Heder/Brian_Heder_portrait.jpg
+artworks/Brian_Heder/Brian_Heder_square.jpg
+artworks/Brian_Heder/Brian_Heder_tablet.jpg
+artworks/Brian_Heder/Brian_Heder_ultrawide.jpg
+artworks/DreQuan_Priest/DreQuan_Priest_landscape.jpg
+artworks/DreQuan_Priest/DreQuan_Priest_phone.jpg
+artworks/DreQuan_Priest/DreQuan_Priest_portrait.jpg
+artworks/DreQuan_Priest/DreQuan_Priest_square.jpg
+artworks/DreQuan_Priest/DreQuan_Priest_tablet.jpg
+artworks/DreQuan_Priest/DreQuan_Priest_ultrawide.jpg
+screenshots/Ultimate Edition/ULTIMATE_EDITION_PTT_STORE_01.jpg
+screenshots/Ultimate Edition/ULTIMATE_EDITION_HAWK_AND_LITTLE_MORGAN_REVOLVERS_01.jpg
