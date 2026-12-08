@@ -1,0 +1,110 @@
+{
+  "slug": "gta7-postcard",
+  "format": "explainer",
+  "theme": "news",
+  "tag": "GTA 6 NEWS",
+  "kicker": "GTA 7? · FAN THEORY",
+  "title": "Did GTA 6 just reveal GTA 7's city? The Liberty City postcard theory",
+  "yt_title": "Did GTA 6 just reveal GTA 7's city? 🗽 The Liberty City postcard theory",
+  "description": "Did GTA 6 just reveal where GTA 7 is set? Fans reportedly spotted a Liberty City postcard on the rack at the Starlet Motel front desk, in the seventh slot under the number 107, and some read it as a GTA 7 hint, but that is only a fan theory (Dexerto). What Rockstar really said: VP of design Stephen Donkin told Kotaku that a few areas on the GTA 6 map give options for the future, without naming any area or announcing any expansion (Engadget). Rockstar has not announced GTA 7. Is GTA 7 going to Liberty City? Comment your guess.",
+  "tiktok_caption": "Fans think a postcard in GTA 6 just revealed where GTA 7 is set 🗽 Is GTA 7 going to Liberty City? 👇",
+  "hashtags": ["#GTA6", "#GTAVI", "#GTA", "#GTA7", "#LibertyCity"],
+  "lines": [
+    {
+      "fact": "F356",
+      "status": "RUMOR",
+      "source": "https://www.dexerto.com/gaming/gta-6-players-convinced-postcard-easter-egg-confirms-gta-7s-setting-3434279/",
+      "text": "Wait, could GTA 6 have just revealed GTA 7?",
+      "visual": "site/People/Lucia_Car_Window_vertical.jpg",
+      "focus": 0.5,
+      "dim": 0.1,
+      "receipt": false,
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": ["revealed", "7?"],
+        "lit": ["wait,", "could", "gta", "6", "have", "just", "revealed", "gta", "7?"]
+      }
+    },
+    {
+      "fact": "F356",
+      "status": "RUMOR",
+      "source": "https://www.dexerto.com/gaming/gta-6-players-convinced-postcard-easter-egg-confirms-gta-7s-setting-3434279/",
+      "text": "Fans reportedly spotted a Liberty City postcard at this motel's front desk.",
+      "visual": "screenshots/Places/Port Gellhorn/Port_Gellhorn_01.jpg",
+      "focus": 0.12,
+      "dim": 0.14,
+      "headline": "THE POSTCARD",
+      "scene": {"type": "photo", "chip": "STARLET MOTEL · PORT GELLHORN"}
+    },
+    {
+      "fact": "F356",
+      "status": "RUMOR",
+      "source": "https://www.dexerto.com/gaming/gta-6-players-convinced-postcard-easter-egg-confirms-gta-7s-setting-3434279/",
+      "text": "It sits in slot seven, under number 107. Fans claim that's a GTA 7 hint.",
+      "visual": "screenshots/Places/Port Gellhorn/Port_Gellhorn_06.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "THE THEORY",
+      "scene": {
+        "type": "cards",
+        "title": "Spotted by fans · Dec 5",
+        "focus": "current",
+        "items": [
+          {"t": "Liberty City postcard · slot 7 · no. 107", "status": "RUMOR", "word": "slot"},
+          {"t": "Fans' reading: a hint at GTA 7", "status": "RUMOR", "word": "hint"}
+        ]
+      }
+    },
+    {
+      "fact": "F342",
+      "status": "CONFIRMED",
+      "source": "https://engadget.com/2321545/rockstar-says-that-gta-6s-map-has-room-to-expand-for-future-storylines/",
+      "text": "Rockstar did say a few map areas give options for the future.",
+      "visual": "site/Places/Leonida_Keys_Aerial.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "WHAT ROCKSTAR SAID",
+      "scene": {
+        "type": "quote",
+        "title": "GTA 6's map",
+        "text": "A few areas on the map give us <b>options in the future</b>",
+        "who": "Stephen Donkin, Rockstar VP of design, to Kotaku · no area named",
+        "word": "future"
+      }
+    },
+    {
+      "fact": "F356",
+      "status": "RUMOR",
+      "source": "https://www.dexerto.com/gaming/gta-6-players-convinced-postcard-easter-egg-confirms-gta-7s-setting-3434279/",
+      "text": "Rockstar hasn't announced GTA 7. Liberty City is only a rumor.",
+      "visual": "site/Places/Vice_City_Port_Dusk_vertical.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "REAL OR RUMOR?",
+      "scene": {
+        "type": "cards",
+        "focus": "current",
+        "items": [
+          {"t": "Liberty City postcard in the motel", "status": "RUMOR", "pre": true},
+          {"t": "A few map areas kept for the future", "status": "CONFIRMED", "pre": true},
+          {"t": "GTA 7 is set in Liberty City", "status": "RUMOR", "word": "liberty"}
+        ]
+      }
+    },
+    {
+      "fact": "CTA",
+      "status": "CONFIRMED",
+      "source": "n/a",
+      "text": "Is GTA 7 going to Liberty City? Comment your guess.",
+      "visual": "site/People/Lucia_Car_Window_vertical.jpg",
+      "focus": 0.5,
+      "dim": 0.12,
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": ["liberty", "city?", "comment"]
+      }
+    }
+  ]
+}
