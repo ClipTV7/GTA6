@@ -6,7 +6,7 @@
   "kicker": "GTA 7? · FAN THEORY",
   "title": "Did GTA 6 just reveal GTA 7's city? The Liberty City postcard theory",
   "yt_title": "Did GTA 6 just reveal GTA 7's city? 🗽 The Liberty City postcard theory",
-  "description": "Did GTA 6 just reveal where GTA 7 is set? Fans reportedly spotted a Liberty City postcard on the rack at the Starlet Motel front desk, in the seventh slot under the number 107, and some read it as a GTA 7 hint, but that is only a fan theory (Dexerto). What Rockstar really said: VP of design Stephen Donkin told Kotaku that a few areas on the GTA 6 map give options for the future, without naming any area or announcing any expansion (Engadget). Rockstar has not announced GTA 7. Is GTA 7 going to Liberty City? Comment your guess.",
+  "description": "Did GTA 6 just reveal where GTA 7 is set? Fans reportedly spotted a Liberty City postcard on the rack at the Starlet Motel front desk, in the seventh slot under the number 107, and some read it as a GTA 7 hint, but that is only a fan theory (Dexerto). What Rockstar really said: VP of design Stephen Donkin told Kotaku that a few areas on the GTA 6 map give options for the future, without naming any area or announcing any expansion (Engadget, TweakTown). Rockstar has not announced GTA 7. Is GTA 7 going to Liberty City? Comment your guess.",
   "tiktok_caption": "Fans think a postcard in GTA 6 just revealed where GTA 7 is set 🗽 Is GTA 7 going to Liberty City? 👇",
   "hashtags": [
     "#GTA6",
@@ -21,7 +21,7 @@
       "status": "RUMOR",
       "source": "https://www.dexerto.com/gaming/gta-6-players-convinced-postcard-easter-egg-confirms-gta-7s-setting-3434279/",
       "text": "Wait, could GTA 6 have just revealed GTA 7?",
-      "visual": "site/People/Lucia_Car_Window_vertical.jpg",
+      "visual": "site/People/Jason_and_Lucia_Truck_Trunk_vertical.jpg",
       "focus": 0.5,
       "dim": 0.1,
       "receipt": false,
@@ -103,7 +103,8 @@
         "word": "future"
       },
       "sources": [
-        "https://www.tweaktown.com/news/115009/rockstar-purposely-left-spaces-in-gta-6s-map-to-fill-in-later/index.html"
+        "https://www.tweaktown.com/news/115009/rockstar-purposely-left-spaces-in-gta-6s-map-to-fill-in-later/index.html",
+        "https://engadget.com/2321545/rockstar-says-that-gta-6s-map-has-room-to-expand-for-future-storylines/"
       ]
     },
     {
@@ -142,7 +143,7 @@
       "status": "CONFIRMED",
       "source": "n/a",
       "text": "Is GTA 7 going to Liberty City? Comment your guess.",
-      "visual": "site/People/Lucia_Car_Window_vertical.jpg",
+      "visual": "site/People/Jason_and_Lucia_Truck_Trunk_vertical.jpg",
       "focus": 0.5,
       "dim": 0.12,
       "scene": {
