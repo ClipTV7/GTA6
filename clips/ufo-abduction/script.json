@@ -1,0 +1,206 @@
+{
+  "slug": "ufo-abduction",
+  "format": "explainer",
+  "title": "GTA 6 has a secret alien abduction",
+  "yt_title": "Wait, you can get ABDUCTED by aliens in GTA 6? 🛸 The secret night quest",
+  "description": "Can you get abducted by aliens in GTA 6? Yes. From Chapter 2, a random night-time encounter on a road northwest of the Starlet Motel (Port Gellhorn, Kelly County; around 2 AM in-game per guides, and not every night) starts a three-part quest: you're abducted when you return to an abandoned car, a dream gives you a door code, then you free an alien from a hidden bunker that fills with toxic gas once you pick it up (PC Gamer, Vice, Insider Gaming). Guides disagree on the bunker's location and the code, so we don't list them. Rumor: many guides say it unlocks a hidden trophy called The Truth Is Out There and permanent Health, Stamina and Focus upgrades, but no major outlet has confirmed the trophy name. No story spoilers. Have you been abducted yet? Comment below.",
+  "tiktok_caption": "GTA 6 hides a secret alien abduction at night 🛸 Have you been abducted yet? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#GTA6EasterEgg",
+    "#GTA6Secrets"
+  ],
+  "lines": [
+    {
+      "fact": "F353",
+      "status": "CONFIRMED",
+      "source": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+        "https://www.vice.com/en/article/gta-6-alien-abduction-location/"
+      ],
+      "text": "Wait, can you get abducted by aliens in GTA 6? Yes.",
+      "chip_word": "yes",
+      "visual": "site/People/Jason_Night_Hug_vertical.jpg",
+      "focus": 0.5,
+      "dim": 0.1,
+      "headline": "ALIEN ABDUCTION",
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "hide": true,
+        "em": [
+          "abducted",
+          "aliens",
+          "yes."
+        ],
+        "lit": [
+          "wait,",
+          "can",
+          "you",
+          "get",
+          "abducted",
+          "by",
+          "aliens",
+          "in",
+          "gta",
+          "6?"
+        ]
+      }
+    },
+    {
+      "fact": "F353",
+      "status": "CONFIRMED",
+      "source": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+        "https://www.vice.com/en/article/gta-6-alien-abduction-location/"
+      ],
+      "text": "Once you reach chapter two, drive northwest of the Starlet Motel at night.",
+      "visual": "screenshots/Places/Port Gellhorn/Port_Gellhorn_01.jpg",
+      "focus": 0.3,
+      "dim": 0.22,
+      "headline": "WHERE TO GO",
+      "scene": {
+        "type": "route",
+        "kicker": "From Chapter 2 · at night",
+        "title": "The night road",
+        "sub": "Port Gellhorn · Kelly County",
+        "from": "STARLET MOTEL",
+        "to": "NORTHWEST ROAD",
+        "go_word": "northwest"
+      }
+    },
+    {
+      "fact": "F353",
+      "status": "CONFIRMED",
+      "source": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+        "https://insider-gaming.com/where-to-find-ufo-in-gta-6-explained/"
+      ],
+      "text": "Guides say it's around 2 AM, and it won't happen every night.",
+      "visual": "site/Places/Port_Gellhorn_Night.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "AROUND 2 AM",
+      "scene": {
+        "type": "stat",
+        "title": "Around, per guides",
+        "value": 2,
+        "suffix": " AM",
+        "label": "in-game time",
+        "sub": "Random: not every night",
+        "word": "around",
+        "count": false
+      }
+    },
+    {
+      "fact": "F353",
+      "status": "CONFIRMED",
+      "source": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+        "https://www.vice.com/en/article/gta-6-alien-abduction-location/"
+      ],
+      "text": "Then it's a three-part quest. You get abducted when you walk back to an abandoned car. Next, a dream gives you a door code. Then you free an alien.",
+      "visual": "screenshots/Places/Grassrivers/Grassrivers_08.jpg",
+      "focus": 0.22,
+      "dim": 0.24,
+      "headline": "3-PART QUEST",
+      "scene": {
+        "type": "list",
+        "title": "The alien quest",
+        "items": [
+          "Abducted at an abandoned car",
+          "A dream gives a door code",
+          "Free an alien from a bunker"
+        ],
+        "tags": [
+          "",
+          "GUIDES DIFFER",
+          "GUIDES DIFFER"
+        ],
+        "active": "words",
+        "item_words": [
+          "abducted",
+          "dream",
+          "free"
+        ]
+      }
+    },
+    {
+      "fact": "F353",
+      "status": "CONFIRMED",
+      "source": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+        "https://www.vice.com/en/article/gta-6-alien-abduction-location/"
+      ],
+      "text": "Grab the alien, and the hidden bunker fills with toxic gas.",
+      "visual": "screenshots/Places/Ambrosia/Ambrosia_02.jpg",
+      "focus": 0.35,
+      "dim": 0.24,
+      "headline": "TOXIC GAS",
+      "scene": {
+        "type": "meter",
+        "title": "Hidden bunker",
+        "left": "CLEAR AIR",
+        "right": "TOXIC GAS",
+        "from_word": "grab",
+        "to_word": "gas",
+        "hint": "Once you pick up the alien"
+      }
+    },
+    {
+      "fact": "F354",
+      "status": "RUMOR",
+      "source": "https://beebom.com/gta-6-ufo-location-trophy-guide/",
+      "text": "Reportedly, it also unlocks a hidden trophy, The Truth Is Out There, plus permanent health, stamina and focus upgrades.",
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_09.jpg",
+      "focus": 0.5,
+      "dim": 0.24,
+      "headline": "THE REWARDS?",
+      "scene": {
+        "type": "cards",
+        "title": "Reportedly, per guides",
+        "items": [
+          {
+            "t": "Hidden trophy: The Truth Is Out There",
+            "status": "RUMOR",
+            "word": "trophy"
+          },
+          {
+            "t": "Permanent Health, Stamina, Focus upgrades",
+            "status": "RUMOR",
+            "word": "permanent"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "CTA",
+      "status": "CONFIRMED",
+      "source": "n/a",
+      "text": "Have you been abducted yet? Comment below.",
+      "visual": "site/People/Jason_Night_Hug_vertical.jpg",
+      "focus": 0.5,
+      "dim": 0.12,
+      "headline": "ABDUCTED YET?",
+      "scene": {
+        "type": "list",
+        "title": "The alien abduction",
+        "items": [
+          "Abducted already",
+          "Hunting at 2 AM tonight",
+          "Didn't know it existed"
+        ],
+        "letters": true,
+        "active": "cycle",
+        "cta": "COMMENT BELOW ↓"
+      }
+    }
+  ]
+}
