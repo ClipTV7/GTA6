@@ -23,9 +23,9 @@
       ],
       "text": "Wait, can you get abducted by aliens in GTA 6? Yes.",
       "chip_word": "yes",
-      "visual": "site/People/Jason_Night_Hug_vertical.jpg",
-      "focus": 0.5,
-      "dim": 0.1,
+      "visual": "screenshots/Places/Grassrivers/Grassrivers_08.jpg",
+      "focus": 0.3,
+      "dim": 0.15,
       "headline": "ALIEN ABDUCTION",
       "scene": {
         "type": "slam",
@@ -66,10 +66,10 @@
       "scene": {
         "type": "route",
         "kicker": "From Chapter 2 · at night",
-        "title": "The night road",
+        "title": "Northwest of the motel",
         "sub": "Port Gellhorn · Kelly County",
         "from": "STARLET MOTEL",
-        "to": "NORTHWEST ROAD",
+        "to": "THE NIGHT ROAD",
         "go_word": "northwest"
       }
     },
@@ -106,8 +106,7 @@
         "https://www.vice.com/en/article/gta-6-alien-abduction-location/"
       ],
       "text": "Then it's a three-part quest. You get abducted when you walk back to an abandoned car. Next, a dream gives you a door code. Then you free an alien.",
-      "visual": "screenshots/Places/Grassrivers/Grassrivers_08.jpg",
-      "focus": 0.22,
+      "visual": "site/People/Jason_Night_Hug_vertical.jpg",
       "dim": 0.24,
       "headline": "3-PART QUEST",
       "scene": {
@@ -185,9 +184,9 @@
       "status": "CONFIRMED",
       "source": "n/a",
       "text": "Have you been abducted yet? Comment below.",
-      "visual": "site/People/Jason_Night_Hug_vertical.jpg",
-      "focus": 0.5,
-      "dim": 0.12,
+      "visual": "screenshots/Places/Grassrivers/Grassrivers_08.jpg",
+      "focus": 0.3,
+      "dim": 0.15,
       "headline": "ABDUCTED YET?",
       "scene": {
         "type": "list",

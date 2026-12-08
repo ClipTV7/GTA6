@@ -299,7 +299,8 @@ def word_timings(wavs, lines, cfg, gap):
         nz = lambda x: canon(x)
         heard_join = "".join(canon(w.word, heard=True) for w in heard)
         hj2 = heard_join.replace("dollars", "").replace("percent", "")
-        missing = [w for w in script_words if nz(w) and nz(w).rstrip("s") not in heard_join and nz(w).rstrip("s") not in hj2]
+        missing = [w for w in script_words if nz(w) and nz(w).rstrip("s") not in heard_join and nz(w).rstrip("s") not in hj2
+                   and not ("-" in w and all(nz(p).rstrip("s") in heard_join for p in w.split("-") if nz(p)))]  # « three-part » entendu « 3 » + « part »
         heard_txt = "".join(w.word for w in heard)
         hq = [(nz(w.word), w.word.strip().endswith("?")) for w in heard]
         for sw in [w for w in script_words if w.endswith("?")]:  # chaque question doit être entendue comme une question

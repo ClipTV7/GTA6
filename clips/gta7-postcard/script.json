@@ -8,7 +8,13 @@
   "yt_title": "Did GTA 6 just reveal GTA 7's city? 🗽 The Liberty City postcard theory",
   "description": "Did GTA 6 just reveal where GTA 7 is set? Fans reportedly spotted a Liberty City postcard on the rack at the Starlet Motel front desk, in the seventh slot under the number 107, and some read it as a GTA 7 hint, but that is only a fan theory (Dexerto). What Rockstar really said: VP of design Stephen Donkin told Kotaku that a few areas on the GTA 6 map give options for the future, without naming any area or announcing any expansion (Engadget). Rockstar has not announced GTA 7. Is GTA 7 going to Liberty City? Comment your guess.",
   "tiktok_caption": "Fans think a postcard in GTA 6 just revealed where GTA 7 is set 🗽 Is GTA 7 going to Liberty City? 👇",
-  "hashtags": ["#GTA6", "#GTAVI", "#GTA", "#GTA7", "#LibertyCity"],
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#GTA7",
+    "#LibertyCity"
+  ],
   "lines": [
     {
       "fact": "F356",
@@ -22,8 +28,21 @@
       "scene": {
         "type": "slam",
         "pos": "low",
-        "em": ["revealed", "7?"],
-        "lit": ["wait,", "could", "gta", "6", "have", "just", "revealed", "gta", "7?"]
+        "em": [
+          "revealed",
+          "7?"
+        ],
+        "lit": [
+          "wait,",
+          "could",
+          "gta",
+          "6",
+          "have",
+          "just",
+          "revealed",
+          "gta",
+          "7?"
+        ]
       }
     },
     {
@@ -35,7 +54,10 @@
       "focus": 0.12,
       "dim": 0.14,
       "headline": "THE POSTCARD",
-      "scene": {"type": "photo", "chip": "STARLET MOTEL · PORT GELLHORN"}
+      "scene": {
+        "type": "photo",
+        "chip": "STARLET MOTEL · PORT GELLHORN"
+      }
     },
     {
       "fact": "F356",
@@ -51,8 +73,16 @@
         "title": "Spotted by fans · Dec 5",
         "focus": "current",
         "items": [
-          {"t": "Liberty City postcard · slot 7 · no. 107", "status": "RUMOR", "word": "slot"},
-          {"t": "Fans' reading: a hint at GTA 7", "status": "RUMOR", "word": "hint"}
+          {
+            "t": "Reported: Liberty City postcard · slot 7 · no. 107",
+            "status": "RUMOR",
+            "word": "slot"
+          },
+          {
+            "t": "Fans' reading: a hint at GTA 7",
+            "status": "RUMOR",
+            "word": "hint"
+          }
         ]
       }
     },
@@ -71,14 +101,17 @@
         "text": "A few areas on the map give us <b>options in the future</b>",
         "who": "Stephen Donkin, Rockstar VP of design, to Kotaku · no area named",
         "word": "future"
-      }
+      },
+      "sources": [
+        "https://www.tweaktown.com/news/115009/rockstar-purposely-left-spaces-in-gta-6s-map-to-fill-in-later/index.html"
+      ]
     },
     {
       "fact": "F356",
       "status": "RUMOR",
       "source": "https://www.dexerto.com/gaming/gta-6-players-convinced-postcard-easter-egg-confirms-gta-7s-setting-3434279/",
-      "text": "Rockstar hasn't announced GTA 7. Liberty City is only a rumor.",
-      "visual": "site/Places/Vice_City_Port_Dusk_vertical.jpg",
+      "text": "Rockstar hasn't announced GTA 7. The Liberty City link is only a rumor.",
+      "visual": "site/Places/Grassrivers_Sunset.jpg",
       "focus": 0.5,
       "dim": 0.22,
       "headline": "REAL OR RUMOR?",
@@ -86,9 +119,21 @@
         "type": "cards",
         "focus": "current",
         "items": [
-          {"t": "Liberty City postcard in the motel", "status": "RUMOR", "pre": true},
-          {"t": "A few map areas kept for the future", "status": "CONFIRMED", "pre": true},
-          {"t": "GTA 7 is set in Liberty City", "status": "RUMOR", "word": "liberty"}
+          {
+            "t": "Liberty City postcard in the motel",
+            "status": "RUMOR",
+            "pre": true
+          },
+          {
+            "t": "A few map areas give future options",
+            "status": "CONFIRMED",
+            "pre": true
+          },
+          {
+            "t": "GTA 7 is set in Liberty City",
+            "status": "RUMOR",
+            "word": "liberty"
+          }
         ]
       }
     },
@@ -103,7 +148,11 @@
       "scene": {
         "type": "slam",
         "pos": "low",
-        "em": ["liberty", "city?", "comment"]
+        "em": [
+          "liberty",
+          "city?",
+          "comment"
+        ]
       }
     }
   ]
