@@ -20,7 +20,7 @@
       "fact": "F364",
       "status": "CONFIRMED",
       "source": "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
-      "text": "Rockstar just killed the million dollar glitch.",
+      "text": "Is the million dollar glitch still working?",
       "visual": "site/People/Jason_and_Lucia_Heist_vertical.jpg",
       "focus": 0.5,
       "dim": 0.1,
@@ -28,26 +28,25 @@
         "type": "slam",
         "pos": "low",
         "em": [
-          "killed",
           "million",
-          "glitch"
+          "glitch",
+          "working?"
         ],
         "lit": [
-          "rockstar",
-          "just",
-          "killed",
+          "is",
           "the",
           "million",
           "dollar",
           "glitch"
         ]
-      }
+      },
+      "receipt": false
     },
     {
       "fact": "F363",
       "status": "CONFIRMED",
       "source": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
-      "text": "Players doubled the cash in a stash bag: about a million in five minutes.",
+      "text": "Players doubled the cash in a stash bag. PC Gamer said a million in five minutes.",
       "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_08.jpg",
       "focus": 0.42,
       "dim": 0.18,
@@ -100,28 +99,23 @@
         "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
         "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/"
       ],
-      "text": "The notes list fixes for missions, autosaves and wanted levels. Rockstar never mentions the glitch.",
+      "text": "Rockstar's patch notes never even mention it.",
       "visual": "screenshots/Places/Vice City/Vice_City_27.jpg",
       "focus": 0.5,
       "dim": 0.24,
-      "headline": "THE PATCH NOTES",
+      "headline": "NOT IN THE NOTES",
       "scene": {
         "type": "cards",
-        "title": "Official notes · fixes only",
+        "title": "Official notes · Dec 8",
         "focus": "current",
         "items": [
           {
-            "t": "Stuck missions fixed (Fully Catered, Power Play…)",
+            "t": "Missions, autosaves, Wanted levels: fixed",
             "status": "CONFIRMED",
-            "word": "missions"
+            "word": "notes"
           },
           {
-            "t": "Autosaves and Wanted levels fixed",
-            "status": "CONFIRMED",
-            "word": "autosaves"
-          },
-          {
-            "t": "Glitch fix: not in the notes",
+            "t": "Money glitch: not mentioned",
             "status": "CONFIRMED",
             "word": "never"
           }
@@ -148,7 +142,7 @@
         "focus": "current",
         "items": [
           {
-            "t": "Guides: \"still works in December\"",
+            "t": "Older guides: \"still works in December\"",
             "status": "FALSE",
             "word": "guides",
             "reveal_word": "wrong"
@@ -165,7 +159,7 @@
       "fact": "CTA",
       "status": "CONFIRMED",
       "source": "n/a",
-      "text": "Be honest: did you cash in before Rockstar killed it? Comment yes or no.",
+      "text": "Be honest. Did you cash in before Rockstar killed it? Comment yes or no.",
       "visual": "site/People/Jason_and_Lucia_Heist_vertical.jpg",
       "focus": 0.5,
       "dim": 0.12,
