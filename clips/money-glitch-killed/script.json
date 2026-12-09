@@ -1,0 +1,182 @@
+{
+  "slug": "money-glitch-killed",
+  "format": "explainer",
+  "theme": "news",
+  "tag": "GTA 6 NEWS",
+  "kicker": "PATCH 1.003.001 · DEC 8",
+  "title": "Rockstar just killed GTA 6's million dollar money glitch",
+  "yt_title": "Rockstar just killed GTA 6's $1M money glitch 💸 Patch 1.003.001",
+  "description": "GTA 6's stash bag glitch doubled the value of a bag's contents, and PC Gamer headlined about $1M in five minutes; it even survived the November 30 patch (PC Gamer, GameSpot, Insider Gaming). Patch 1.003.001 (December 8, PS5 and Xbox Series X|S) quietly killed it: retests after the update found the value no longer doubles, and GamesRadar says it took 19 days. The official notes only list fixes for stuck missions, autosaves and Wanted levels, never the glitch, and Rockstar hasn't commented (Rockstar Support, Push Square, Kotaku). Guides saying it still works in December are wrong: they were written for the previous patch. Did you cash in before Rockstar killed it? Comment yes or no.",
+  "tiktok_caption": "Rockstar quietly killed GTA 6's million dollar stash bag glitch 💸 Did you cash in before the patch? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#GTA6Patch",
+    "#GTA6Glitch"
+  ],
+  "lines": [
+    {
+      "fact": "F364",
+      "status": "CONFIRMED",
+      "source": "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
+      "text": "Rockstar just killed the million dollar glitch.",
+      "visual": "site/People/Jason_and_Lucia_Heist_vertical.jpg",
+      "focus": 0.5,
+      "dim": 0.1,
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "killed",
+          "million",
+          "glitch"
+        ],
+        "lit": [
+          "rockstar",
+          "just",
+          "killed",
+          "the",
+          "million",
+          "dollar",
+          "glitch"
+        ]
+      }
+    },
+    {
+      "fact": "F363",
+      "status": "CONFIRMED",
+      "source": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
+      "text": "A stash bag trick doubled the cash inside: about a million in five minutes.",
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_08.jpg",
+      "focus": 0.42,
+      "dim": 0.18,
+      "headline": "THE STASH BAG GLITCH",
+      "scene": {
+        "type": "stat",
+        "title": "Bag value doubled",
+        "value": 1,
+        "prefix": "~$",
+        "suffix": "M",
+        "label": "in five minutes",
+        "sub": "PC Gamer headline · survived the Nov 30 patch",
+        "word": "million",
+        "count": false
+      }
+    },
+    {
+      "fact": "F364",
+      "status": "CONFIRMED",
+      "source": "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
+      "text": "Then the December 8th patch quietly killed it. It took 19 days.",
+      "visual": "screenshots/Places/Vice City/Vice_City_22.jpg",
+      "focus": 0.7,
+      "dim": 0.22,
+      "headline": "PATCHED OUT",
+      "scene": {
+        "type": "stat",
+        "title": "Patch 1.003.001 · Dec 8",
+        "value": 19,
+        "label": "days to kill it",
+        "sub": "GamesRadar · retested: the value no longer doubles",
+        "word": "19"
+      },
+      "sticker": {
+        "name": "crab",
+        "x": 770,
+        "y": 400,
+        "w": 190,
+        "word": "quietly"
+      }
+    },
+    {
+      "fact": [
+        "F362",
+        "F364"
+      ],
+      "status": "CONFIRMED",
+      "source": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
+      "sources": [
+        "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
+        "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/"
+      ],
+      "text": "The notes list fixes for missions, autosaves and wanted levels. Rockstar never mentions the glitch.",
+      "visual": "screenshots/Places/Vice City/Vice_City_27.jpg",
+      "focus": 0.5,
+      "dim": 0.24,
+      "headline": "THE PATCH NOTES",
+      "scene": {
+        "type": "cards",
+        "title": "Official notes · fixes only",
+        "focus": "current",
+        "items": [
+          {
+            "t": "Stuck missions fixed (Fully Catered, Power Play…)",
+            "status": "CONFIRMED",
+            "word": "missions"
+          },
+          {
+            "t": "Autosaves and Wanted levels fixed",
+            "status": "CONFIRMED",
+            "word": "autosaves"
+          },
+          {
+            "t": "Glitch fix: not in the notes",
+            "status": "CONFIRMED",
+            "word": "never"
+          }
+        ]
+      }
+    },
+    {
+      "fact": [
+        "F371",
+        "F364"
+      ],
+      "status": "FALSE",
+      "source": "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
+      "sources": [
+        "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/"
+      ],
+      "text": "Guides say it still works in December. That's wrong: the cash no longer doubles.",
+      "visual": "screenshots/Places/Vice City/Vice_City_17.jpg",
+      "focus": 0.5,
+      "dim": 0.24,
+      "headline": "STILL WORKS?",
+      "scene": {
+        "type": "cards",
+        "focus": "current",
+        "items": [
+          {
+            "t": "Guides: \"still works in December\"",
+            "status": "FALSE",
+            "word": "guides",
+            "reveal_word": "wrong"
+          },
+          {
+            "t": "Retested after the patch: no more doubling",
+            "status": "CONFIRMED",
+            "word": "doubles"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "CTA",
+      "status": "CONFIRMED",
+      "source": "n/a",
+      "text": "Be honest: did you cash in before Rockstar killed it? Comment yes or no.",
+      "visual": "site/People/Jason_and_Lucia_Heist_vertical.jpg",
+      "focus": 0.5,
+      "dim": 0.12,
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "cash",
+          "killed"
+        ]
+      }
+    }
+  ]
+}

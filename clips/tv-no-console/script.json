@@ -1,0 +1,232 @@
+{
+  "slug": "tv-no-console",
+  "format": "explainer",
+  "title": "You can play GTA 6 without a console",
+  "yt_title": "Wait, you can play GTA 6 WITHOUT a console? 📺 Here's how",
+  "description": "Since December 8, GTA VI can be streamed with Xbox Cloud Gaming through the Xbox app in the Samsung Gaming Hub, on select Samsung smart TVs from 2021 onward, with no console and no download (Samsung Newsroom, Kotaku, GameSpot, Insider Gaming). You still need to own the game on Xbox or buy it in the app (Standard Edition $79.99) plus a compatible Bluetooth controller; Game Pass members use their included cloud time, others can buy playtime, and saves follow your Xbox profile. It is not a PC version: the viral 4K GTA 6 PC clip is fake (PC Guide, XDA) and Rockstar has announced no PC version. Would you play GTA 6 on your TV?",
+  "tiktok_caption": "You can now play GTA 6 on a Samsung TV with no console 📺 Would you play it on your TV? 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#XboxCloudGaming",
+    "#Samsung"
+  ],
+  "lines": [
+    {
+      "fact": "F365",
+      "status": "CONFIRMED",
+      "source": "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/",
+      "sources": [
+        "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/",
+        "https://kotaku.com/theres-now-a-way-to-play-gta-6-without-a-game-console-2001006292"
+      ],
+      "text": "Wait, can you play GTA 6 without a console? Yes.",
+      "chip_word": "yes",
+      "visual": "site/Places/Vice_City_Port_Dusk_vertical.jpg",
+      "focus": 0.5,
+      "dim": 0.15,
+      "headline": "NO CONSOLE?",
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "hide": true,
+        "em": [
+          "without",
+          "console?",
+          "yes."
+        ],
+        "lit": [
+          "wait,",
+          "can",
+          "you",
+          "play",
+          "gta",
+          "6",
+          "without",
+          "a",
+          "console?"
+        ]
+      }
+    },
+    {
+      "fact": "F365",
+      "status": "CONFIRMED",
+      "source": "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/",
+      "sources": [
+        "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/",
+        "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/"
+      ],
+      "text": "Since December 8th, it's playable on Samsung smart TVs through Xbox Cloud Gaming.",
+      "visual": "site/Places/Vice_City_Aerial.jpg",
+      "focus": 0.5,
+      "dim": 0.22,
+      "headline": "SINCE DEC 8",
+      "scene": {
+        "type": "date",
+        "title": "Playable since",
+        "month": "DECEMBER",
+        "day": "8",
+        "weekday": "TUESDAY",
+        "chips": [
+          {
+            "t": "SAMSUNG SMART TVS",
+            "word": "samsung"
+          },
+          {
+            "t": "XBOX CLOUD GAMING",
+            "word": "xbox"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F365",
+      "status": "CONFIRMED",
+      "source": "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/",
+      "sources": [
+        "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/",
+        "https://kotaku.com/theres-now-a-way-to-play-gta-6-without-a-game-console-2001006292"
+      ],
+      "text": "The game streams from the cloud straight to your TV. No console, no download.",
+      "visual": "site/Places/Leonida_Keys_Aerial.jpg",
+      "focus": 0.45,
+      "dim": 0.22,
+      "headline": "CLOUD TO TV",
+      "scene": {
+        "type": "route",
+        "kicker": "No console · No download",
+        "title": "Cloud to TV",
+        "sub": "Xbox app · Samsung Gaming Hub",
+        "from": "XBOX CLOUD",
+        "to": "SAMSUNG TV",
+        "go_word": "straight"
+      }
+    },
+    {
+      "fact": "F365",
+      "status": "CONFIRMED",
+      "source": "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/",
+      "sources": [
+        "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/",
+        "https://insider-gaming.com/gta-6-samsung-smart-tvs-xbox-cloud-gaming/"
+      ],
+      "text": "You still need 3 things: a 2021 or newer Samsung TV, the game on Xbox, and a Bluetooth controller.",
+      "visual": "screenshots/Places/Vice City/Vice_City_24.jpg",
+      "focus": 0.66,
+      "dim": 0.24,
+      "headline": "WHAT YOU NEED",
+      "scene": {
+        "type": "list",
+        "title": "What you need",
+        "items": [
+          "Samsung TV, 2021+",
+          "GTA 6 on Xbox",
+          "Bluetooth controller"
+        ],
+        "tags": [
+          "SELECT MODELS",
+          "OR BUY IN APP",
+          "COMPATIBLE"
+        ],
+        "active": "words",
+        "item_words": [
+          "samsung",
+          "game",
+          "bluetooth"
+        ]
+      }
+    },
+    {
+      "fact": "F365",
+      "status": "CONFIRMED",
+      "source": "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/",
+      "sources": [
+        "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/",
+        "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/"
+      ],
+      "text": "Game Pass members use their included cloud time, others can buy playtime, and saves follow your Xbox profile.",
+      "visual": "screenshots/Places/Vice City/Vice_City_09.jpg",
+      "focus": 0.6,
+      "dim": 0.24,
+      "headline": "HOW IT WORKS",
+      "scene": {
+        "type": "cards",
+        "title": "How it works",
+        "items": [
+          {
+            "t": "Game Pass: included cloud time",
+            "ok": true,
+            "word": "pass"
+          },
+          {
+            "t": "No Game Pass: buy playtime",
+            "ok": true,
+            "word": "others"
+          },
+          {
+            "t": "Saves follow your Xbox profile",
+            "ok": true,
+            "word": "saves"
+          }
+        ]
+      }
+    },
+    {
+      "fact": [
+        "F360",
+        "F365"
+      ],
+      "status": "FALSE",
+      "source": "https://www.pcguide.com/news/gta-6-running-on-pc-at-4k-120-fps-labeled-a-fake-as-modders-rush-to-improve-performance/",
+      "sources": [
+        "https://www.pcguide.com/news/gta-6-running-on-pc-at-4k-120-fps-labeled-a-fake-as-modders-rush-to-improve-performance/",
+        "https://www.xda-developers.com/that-viral-gta-6-pc-port-video-hoax-made-from-recycled-gta-5-footage/",
+        "https://pcgamer.com/games/grand-theft-auto/gta-6-pc-release-date/"
+      ],
+      "text": "Does this mean GTA 6 is on PC? No, that's fake. There's still no official PC version.",
+      "visual": "screenshots/Places/Vice City/Vice_City_27.jpg",
+      "focus": 0.5,
+      "dim": 0.24,
+      "headline": "NOT ON PC",
+      "scene": {
+        "type": "cards",
+        "focus": "current",
+        "items": [
+          {
+            "t": "Playable on Samsung TVs, no console",
+            "status": "CONFIRMED",
+            "pre": true
+          },
+          {
+            "t": "This means GTA 6 is on PC",
+            "status": "FALSE",
+            "word": "mean",
+            "reveal_word": "fake"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "CTA",
+      "status": "CONFIRMED",
+      "source": "n/a",
+      "text": "Would you play GTA 6 on your TV? Comment below.",
+      "visual": "site/Places/Vice_City_Port_Dusk_vertical.jpg",
+      "focus": 0.5,
+      "dim": 0.15,
+      "headline": "ON YOUR TV?",
+      "scene": {
+        "type": "list",
+        "title": "GTA 6 on your TV?",
+        "items": [
+          "Yes, no console needed",
+          "Console only for me"
+        ],
+        "letters": true,
+        "active": "cycle",
+        "cta": "COMMENT BELOW ↓"
+      }
+    }
+  ]
+}
