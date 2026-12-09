@@ -145,7 +145,7 @@
         "https://news.samsung.com/us/grand-theft-auto-vi-now-playable-on-samsung-smart-tvs-no-console-required/",
         "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/"
       ],
-      "text": "Game Pass members use their included cloud time, others can buy playtime, and saves follow your Xbox profile.",
+      "text": "Game Pass members use their cloud time, others buy playtime, and saves follow your Xbox profile.",
       "visual": "screenshots/Places/Vice City/Vice_City_09.jpg",
       "focus": 0.6,
       "dim": 0.24,
@@ -184,7 +184,7 @@
         "https://www.xda-developers.com/that-viral-gta-6-pc-port-video-hoax-made-from-recycled-gta-5-footage/",
         "https://pcgamer.com/games/grand-theft-auto/gta-6-pc-release-date/"
       ],
-      "text": "Does this mean GTA 6 is on PC? No, that's fake. There's still no official PC version.",
+      "text": "Does that put GTA 6 on PC? Nope. That viral PC clip is fake, and there's still no official PC version.",
       "visual": "screenshots/Places/Vice City/Vice_City_27.jpg",
       "focus": 0.5,
       "dim": 0.24,
@@ -199,9 +199,9 @@
             "pre": true
           },
           {
-            "t": "This means GTA 6 is on PC",
+            "t": "Viral clip: GTA 6 running on PC",
             "status": "FALSE",
-            "word": "mean",
+            "word": "viral",
             "reveal_word": "fake"
           }
         ]
@@ -211,16 +211,16 @@
       "fact": "CTA",
       "status": "CONFIRMED",
       "source": "n/a",
-      "text": "Would you play GTA 6 on your TV? Comment below.",
+      "text": "Would you play GTA 6 without a console? Comment below.",
       "visual": "site/Places/Vice_City_Port_Dusk_vertical.jpg",
       "focus": 0.5,
       "dim": 0.15,
-      "headline": "ON YOUR TV?",
+      "headline": "NO CONSOLE?",
       "scene": {
         "type": "list",
-        "title": "GTA 6 on your TV?",
+        "title": "GTA 6 without a console?",
         "items": [
-          "Yes, no console needed",
+          "Yes, my TV is enough",
           "Console only for me"
         ],
         "letters": true,
