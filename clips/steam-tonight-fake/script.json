@@ -122,7 +122,7 @@
           {
             "t": "The Music of GTA VI · live segment",
             "status": "CONFIRMED",
-            "word": "music"
+            "pre": true
           },
           {
             "t": "No PC version announced",
