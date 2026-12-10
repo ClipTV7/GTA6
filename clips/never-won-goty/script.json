@@ -3,7 +3,7 @@
   "format": "explainer",
   "title": "Rockstar has never won Game of the Year at The Game Awards",
   "yt_title": "Rockstar has NEVER won Game of the Year at The Game Awards 🏆 Can GTA 6 change that?",
-  "description": "Rockstar has never won Game of the Year at The Game Awards, which began in 2014: in 2018, Red Dead Redemption 2 lost to God of War, while still winning 4 awards including Best Narrative and Best Score (GameSpot, The Game Awards). To be fair, GTA V did win Game of the Year in 2013 at Spike's VGX, the show that came before The Game Awards (Game Informer). GTA 6 won Most Anticipated in 2024 and 2025, a double only Elden Ring had done before (2020 and 2021) before it won Game of the Year in 2022 (Gameranx, VGC): a precedent, not a prediction. Betting markets reportedly make GTA 6 the favorite at about 95% (Covers), but odds are predictions, not results. The show airs tonight, December 10, at 5 PM PT / 8 PM ET (01:00 UTC on December 11), on YouTube, Twitch and Disney+ (GGRecon). Can GTA 6 finally win it?",
+  "description": "Rockstar has never won Game of the Year at The Game Awards, which began in 2014: in 2018, Red Dead Redemption 2 lost to God of War, while still winning 4 awards including Best Narrative and Best Score (GameSpot, The Game Awards). To be fair, GTA V did win Game of the Year in 2013 at Spike's VGX, the show that came before The Game Awards (Game Informer). GTA 6 won Most Anticipated in 2024 and 2025, a double Elden Ring also pulled off (2020 and 2021) before it won Game of the Year in 2022 (Gameranx, VGC): a precedent, not a prediction. Betting markets reportedly make GTA 6 the favorite at about 95% (Covers), but odds are predictions, not results. The show airs tonight, December 10, at 5 PM PT / 8 PM ET (01:00 UTC on December 11), on YouTube, Twitch and Disney+ (GGRecon). Can GTA 6 finally win it?",
   "tiktok_caption": "Rockstar has never won Game of the Year at The Game Awards 🏆 Can GTA 6 finally win it tonight? 👇",
   "hashtags": [
     "#GTA6",
@@ -41,7 +41,8 @@
           "this",
           "award."
         ]
-      }
+      },
+      "headline": "GAME OF THE YEAR"
     },
     {
       "fact": "F377",
@@ -110,7 +111,7 @@
         ],
         "tags": [
           "",
-          "NARRATIVE + SCORE"
+          "INCL. NARRATIVE"
         ],
         "active": "words",
         "item_words": [
@@ -127,7 +128,7 @@
         "https://gameranx.com/updates/id/559475/article/grand-theft-auto-6-is-the-game-awards-most-anticipated-game-two-years-in-a-row/",
         "https://www.videogameschronicle.com/news/elden-ring-wins-game-of-the-year-at-the-game-awards-2022/"
       ],
-      "text": "GTA 6 won Most Anticipated twice. Only Elden Ring did that, then won Game of the Year.",
+      "text": "GTA 6 won Most Anticipated twice. Elden Ring did that too, and later won Game of the Year.",
       "visual": "screenshots/Places/Leonida Keys/Leonida_Keys_01.jpg",
       "focus": 0.7,
       "dim": 0.24,
@@ -168,7 +169,7 @@
       "headline": "THE ODDS",
       "scene": {
         "type": "stat",
-        "title": "Betting markets, reportedly",
+        "title": "Top betting market, reportedly",
         "prefix": "~",
         "value": 95,
         "suffix": "%",
@@ -178,14 +179,17 @@
       }
     },
     {
-      "fact": "F382",
+      "fact": [
+        "F382",
+        "F073"
+      ],
       "status": "CONFIRMED",
       "source": "https://www.ggrecon.com/articles/the-game-awards-2026-disney-plus/",
       "sources": [
         "https://www.ggrecon.com/articles/the-game-awards-2026-disney-plus/",
-        "https://www.gfinityesports.com/article/the-game-awards-2026-start-times-how-to-watch-and-what-to-expect"
+        "https://variety.com/2026/awards/news/game-awards-nominations-2026-list-1236949480/"
       ],
-      "text": "The show starts tonight at 5 Pacific, 8 Eastern.",
+      "text": "GTA 6 is up for it tonight, at 5 Pacific, 8 Eastern.",
       "visual": "screenshots/Places/Vice City/Vice_City_08.jpg",
       "focus": 0.45,
       "dim": 0.22,
@@ -206,7 +210,7 @@
             "word": "eastern"
           },
           {
-            "t": "01:00 UTC · DEC 11",
+            "t": "DEC 11 · 1 AM UTC",
             "word": "eastern"
           }
         ]
