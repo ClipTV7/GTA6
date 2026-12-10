@@ -1,0 +1,174 @@
+{
+  "slug": "steam-tonight-fake",
+  "format": "explainer",
+  "theme": "news",
+  "tag": "GTA 6 NEWS",
+  "kicker": "THE GAME AWARDS · DEC 10",
+  "title": "Is GTA 6 coming to Steam tonight? The 44 blank entries explained",
+  "yt_title": "Is GTA 6 coming to Steam tonight? 🎮 The 44 blank Rockstar entries",
+  "description": "The rumor of a GTA 6 PC reveal at The Game Awards comes from about 44 blank ValveTestApp entries that appeared on Rockstar North's SteamDB page on December 8-9. GamesRadar checked every one: they have no name, art or price, and the ones that lead anywhere point to GTA 5 or GTA IV: The Complete Edition, not GTA 6. Tonight's show does include a confirmed GTA VI music segment (Insider Gaming), but no PC version, date or price has been announced (PC Gamer), and fake 'GTA 6 PC' downloads spread malware (TechRadar). Is GTA 6 coming to PC tonight? Comment your guess.",
+  "tiktok_caption": "Those 44 'GTA 6' Steam entries are blank and point to GTA 5 and GTA 4 👀 Is GTA 6 coming to PC tonight? Comment your guess 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#TheGameAwards",
+    "#GTA6PC",
+    "#Steam"
+  ],
+  "lines": [
+    {
+      "fact": "F382",
+      "status": "CONFIRMED",
+      "source": "https://www.ggrecon.com/articles/the-game-awards-2026-disney-plus/",
+      "text": "Is GTA 6 really coming to Steam tonight?",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_19.jpg",
+      "focus": 0.75,
+      "dim": 0.1,
+      "receipt": false,
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "steam",
+          "tonight?"
+        ],
+        "lit": [
+          "is",
+          "gta",
+          "6",
+          "really",
+          "coming",
+          "to",
+          "steam",
+          "tonight?"
+        ]
+      }
+    },
+    {
+      "fact": "F374",
+      "status": "RUMOR",
+      "source": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-hopium-surges-as-44-rockstar-valvetestapps-appear-on-steam-ahead-of-the-game-awards-but-after-investigating-every-single-one-of-them-i-wouldnt-get-your-hopes-up/",
+      "text": "The rumor started with 44 blank Rockstar entries on Steam.",
+      "visual": "screenshots/Places/Vice City/Vice_City_11.jpg",
+      "focus": 0.25,
+      "dim": 0.22,
+      "headline": "WHERE IT STARTED",
+      "scene": {
+        "type": "stat",
+        "title": "Rockstar North on SteamDB · Dec 8-9",
+        "value": 44,
+        "label": "blank test entries",
+        "sub": "No name, no art, no price",
+        "word": "44"
+      },
+      "sticker": {
+        "name": "alligator",
+        "x": 770,
+        "y": 400,
+        "w": 190,
+        "word": "blank"
+      }
+    },
+    {
+      "fact": "F375",
+      "status": "FALSE",
+      "source": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-hopium-surges-as-44-rockstar-valvetestapps-appear-on-steam-ahead-of-the-game-awards-but-after-investigating-every-single-one-of-them-i-wouldnt-get-your-hopes-up/",
+      "text": "GamesRadar checked all 44. Are they GTA 6 pages? That's false: they're blank, or lead to GTA 5 and GTA 4.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_03.jpg",
+      "focus": 0.93,
+      "dim": 0.26,
+      "headline": "GTA 6 PAGES?",
+      "scene": {
+        "type": "cards",
+        "title": "GamesRadar checked all 44",
+        "focus": "current",
+        "items": [
+          {
+            "t": "Hidden GTA 6 store pages",
+            "status": "FALSE",
+            "word": "pages",
+            "reveal_word": "false"
+          },
+          {
+            "t": "Blank, or linked to GTA 5 / GTA IV: The Complete Edition",
+            "status": "CONFIRMED",
+            "word": "blank"
+          }
+        ]
+      }
+    },
+    {
+      "fact": [
+        "F325",
+        "F005"
+      ],
+      "status": "CONFIRMED",
+      "source": "https://insider-gaming.com/music-of-gta-6-live-game-awards/",
+      "sources": [
+        "https://insider-gaming.com/music-of-gta-6-live-game-awards/",
+        "https://www.pcgamer.com/games/grand-theft-auto/asked-whether-grand-theft-auto-6-will-come-to-pc-take-two-ceo-strauss-zelnick-says-rockstar-will-make-more-announcements-in-due-time/"
+      ],
+      "text": "Tonight's GTA 6 music segment is confirmed. A PC version is not.",
+      "visual": "screenshots/Places/Vice City/Vice_City_13.jpg",
+      "focus": 0.5,
+      "dim": 0.26,
+      "headline": "WHAT'S CONFIRMED",
+      "scene": {
+        "type": "cards",
+        "title": "The Game Awards · tonight",
+        "focus": "current",
+        "items": [
+          {
+            "t": "The Music of GTA VI · live segment",
+            "status": "CONFIRMED",
+            "word": "music"
+          },
+          {
+            "t": "No PC version announced",
+            "status": "CONFIRMED",
+            "word": "version"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F142",
+      "status": "CONFIRMED",
+      "source": "https://www.techradar.com/vpn/vpn-privacy-security/fake-gta-6-pc-downloads-are-spreading-malware-through-dark-web-scam-bundle-nordvpn-warns",
+      "text": "Beware of GTA 6 PC downloads. It's a malware trap.",
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_10.jpg",
+      "focus": 0.6,
+      "dim": 0.16,
+      "headline": "DON'T DOWNLOAD",
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "downloads",
+          "malware"
+        ]
+      },
+      "sources": [
+        "https://www.techradar.com/vpn/vpn-privacy-security/fake-gta-6-pc-downloads-are-spreading-malware-through-dark-web-scam-bundle-nordvpn-warns",
+        "https://pcgamer.com/games/grand-theft-auto/a-gta-6-pc-scam-kit-using-a-fake-pc-port-as-bait-is-available-for-usd200-on-the-dark-web-says-nordvpn-so-watch-what-you-click"
+      ]
+    },
+    {
+      "fact": "CTA",
+      "status": "CONFIRMED",
+      "source": "n/a",
+      "text": "Is GTA 6 coming to PC tonight? Comment your guess.",
+      "visual": "screenshots/People/Jason Duval/Jason_Duval_19.jpg",
+      "focus": 0.75,
+      "dim": 0.12,
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "tonight?",
+          "guess."
+        ]
+      }
+    }
+  ]
+}
