@@ -1,0 +1,232 @@
+{
+  "slug": "gta6-wins-goty",
+  "format": "explainer",
+  "theme": "news",
+  "tag": "GTA 6 NEWS",
+  "kicker": "THE GAME AWARDS · DEC 10",
+  "title": "GTA 6 wins Game of the Year at The Game Awards 2026",
+  "yt_title": "Did GTA 6 just win Game of the Year? Yes. Rockstar's first ever 🏆",
+  "description": "GTA 6 won Game of the Year at The Game Awards 2026, Rockstar's first Game of the Year at the show since it began in 2014 (Variety, Deadline). It took 8 awards that night: 7 of its 8 jury nominations, including Best Performance for Manni L. Perez as Lucia, plus the fan-voted Players' Voice; its only loss was Best Art Direction, won by The Legend of Zelda: Ocarina of Time (TheGamer, GameSpot). Posts claiming it broke the one-night record are false: 8 is one short of the 9 won by Clair Obscur: Expedition 33 in 2025, and the '10' in Variety's headline adds GTA 6's two Most Anticipated awards from 2024 and 2025 (Variety, Nacionale). Did GTA 6 really deserve it? Comment yes or no.",
+  "tiktok_caption": "GTA 6 just gave Rockstar its first ever Game of the Year at The Game Awards 🏆 Did it really deserve it? Comment yes or no 👇",
+  "hashtags": [
+    "#GTA6",
+    "#GTAVI",
+    "#GTA",
+    "#TheGameAwards",
+    "#GOTY"
+  ],
+  "lines": [
+    {
+      "fact": "F384",
+      "status": "CONFIRMED",
+      "source": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "sources": [
+        "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+        "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/"
+      ],
+      "text": "Did GTA 6 just win Game of the Year? Yes.",
+      "visual": "site/People/Jason_and_Lucia_Green_Car_Beach_vertical.jpg",
+      "focus": 0.5,
+      "dim": 0.1,
+      "receipt": false,
+      "chip_word": "yes",
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "game",
+          "year?"
+        ],
+        "lit": [
+          "did",
+          "gta",
+          "6",
+          "just",
+          "win",
+          "game",
+          "of",
+          "the",
+          "year?"
+        ]
+      }
+    },
+    {
+      "fact": [
+        "F384",
+        "F377"
+      ],
+      "status": "CONFIRMED",
+      "source": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+      "sources": [
+        "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+        "https://www.gamespot.com/articles/game-awards-2018-all-the-winners-revealed-here/1100-6463733/"
+      ],
+      "text": "That's Rockstar's first one ever at The Game Awards.",
+      "visual": "site/Places/Vice_City_Aerial.jpg",
+      "focus": 0.55,
+      "dim": 0.22,
+      "headline": "A ROCKSTAR FIRST",
+      "scene": {
+        "type": "stat",
+        "title": "Rockstar at The Game Awards",
+        "value": 1,
+        "suffix": "st",
+        "label": "Game of the Year win",
+        "sub": "Red Dead Redemption 2 lost in 2018",
+        "word": "first",
+        "count": false
+      },
+      "sticker": {
+        "name": "flamingo",
+        "x": 770,
+        "y": 400,
+        "w": 190,
+        "word": "ever"
+      }
+    },
+    {
+      "fact": "F385",
+      "status": "CONFIRMED",
+      "source": "https://www.thegamer.com/every-winner-at-the-game-awards-2026/",
+      "sources": [
+        "https://www.thegamer.com/every-winner-at-the-game-awards-2026/",
+        "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/"
+      ],
+      "text": "In total, it won 8 awards, including the fan vote.",
+      "visual": "screenshots/Places/Leonida Keys/Leonida_Keys_01.jpg",
+      "focus": 0.8,
+      "dim": 0.22,
+      "headline": "8 AWARDS",
+      "scene": {
+        "type": "stat",
+        "title": "GTA VI · The Game Awards 2026",
+        "value": 8,
+        "label": "awards in one night",
+        "sub": "7 of 8 jury nominations + Players' Voice fan vote",
+        "word": "8"
+      }
+    },
+    {
+      "fact": [
+        "F385",
+        "F391"
+      ],
+      "status": "CONFIRMED",
+      "source": "https://www.thegamer.com/every-winner-at-the-game-awards-2026/",
+      "sources": [
+        "https://www.thegamer.com/every-winner-at-the-game-awards-2026/",
+        "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/"
+      ],
+      "text": "Lucia's actress won Best Performance. The only loss went to Zelda.",
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_09.jpg",
+      "focus": 0.5,
+      "dim": 0.24,
+      "headline": "WON OR LOST?",
+      "scene": {
+        "type": "cards",
+        "title": "GTA VI · won or lost?",
+        "focus": "current",
+        "items": [
+          {
+            "t": "Game of the Year",
+            "status": "CONFIRMED",
+            "label": "✓ WON",
+            "pre": true
+          },
+          {
+            "t": "Best Performance · Manni L. Perez as Lucia",
+            "status": "CONFIRMED",
+            "label": "✓ WON",
+            "word": "performance"
+          },
+          {
+            "t": "Best Art Direction → Zelda: Ocarina of Time",
+            "status": "CONFIRMED",
+            "label": "✗ LOST",
+            "word": "zelda"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "F392",
+      "status": "CONFIRMED",
+      "source": "https://beebom.com/gta-6-wins-game-of-the-year-at-the-game-awards-2026/",
+      "text": "No PC or Online news came with it, though.",
+      "visual": "screenshots/Places/Vice City/Vice_City_08.jpg",
+      "focus": 0.45,
+      "dim": 0.22,
+      "headline": "NO REVEAL",
+      "scene": {
+        "type": "cards",
+        "title": "Announced at the show",
+        "focus": "current",
+        "items": [
+          {
+            "t": "GTA 6 on PC: no news",
+            "status": "CONFIRMED",
+            "word": "pc"
+          },
+          {
+            "t": "GTA 6 Online: no news",
+            "status": "CONFIRMED",
+            "word": "online"
+          }
+        ]
+      }
+    },
+    {
+      "fact": [
+        "F387",
+        "F386"
+      ],
+      "status": "FALSE",
+      "source": "https://www.nacionale.com/en/articles/did-gta-6-break-game-awards-record-most-wins-8-awards-clair-obscur-9",
+      "sources": [
+        "https://www.nacionale.com/en/articles/did-gta-6-break-game-awards-record-most-wins-8-awards-clair-obscur-9",
+        "https://variety.com/2026/gaming/awards/gta-6-game-of-the-year-game-awards-2026-all-time-record-1236972111/"
+      ],
+      "text": "Posts say it broke the one-night record. That's false: last year's winner got 9.",
+      "visual": "screenshots/Places/Vice City/Vice_City_10.jpg",
+      "focus": 0.4,
+      "dim": 0.26,
+      "headline": "RECORD BROKEN?",
+      "chip_word": "false",
+      "scene": {
+        "type": "cards",
+        "title": "Most wins in one night",
+        "focus": "current",
+        "items": [
+          {
+            "t": "\"GTA 6 broke the one-night record\"",
+            "status": "FALSE",
+            "word": "record",
+            "reveal_word": "false"
+          },
+          {
+            "t": "Still 9 · Clair Obscur: Expedition 33 (2025) · GTA VI: 8",
+            "status": "CONFIRMED",
+            "word": "9"
+          }
+        ]
+      }
+    },
+    {
+      "fact": "CTA",
+      "status": "CONFIRMED",
+      "source": "n/a",
+      "text": "Did GTA 6 really deserve it? Comment yes or no.",
+      "visual": "site/People/Jason_and_Lucia_Green_Car_Beach_vertical.jpg",
+      "focus": 0.5,
+      "dim": 0.12,
+      "scene": {
+        "type": "slam",
+        "pos": "low",
+        "em": [
+          "deserve",
+          "comment"
+        ]
+      }
+    }
+  ]
+}
