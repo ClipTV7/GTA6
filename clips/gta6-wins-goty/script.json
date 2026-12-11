@@ -28,7 +28,6 @@
       "visual": "site/People/Jason_and_Lucia_Green_Car_Beach_vertical.jpg",
       "focus": 0.5,
       "dim": 0.1,
-      "receipt": false,
       "chip_word": "yes",
       "scene": {
         "type": "slam",
@@ -47,7 +46,8 @@
           "of",
           "the",
           "year?"
-        ]
+        ],
+        "hide": true
       }
     },
     {
@@ -72,7 +72,7 @@
         "value": 1,
         "suffix": "st",
         "label": "Game of the Year win",
-        "sub": "Red Dead Redemption 2 lost in 2018",
+        "sub": "Red Dead Redemption 2 lost it in 2018",
         "word": "first",
         "count": false
       },
@@ -92,7 +92,7 @@
         "https://www.thegamer.com/every-winner-at-the-game-awards-2026/",
         "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/"
       ],
-      "text": "In total, it won 8 awards, including the fan vote.",
+      "text": "That night, it won 8 awards, including the fan vote.",
       "visual": "screenshots/Places/Leonida Keys/Leonida_Keys_01.jpg",
       "focus": 0.8,
       "dim": 0.22,
@@ -118,8 +118,8 @@
         "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/"
       ],
       "text": "Lucia's actress won Best Performance. The only loss went to Zelda.",
-      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_09.jpg",
-      "focus": 0.5,
+      "visual": "screenshots/People/Lucia Caminos/Lucia_Caminos_08.jpg",
+      "focus": 0.55,
       "dim": 0.24,
       "headline": "WON OR LOST?",
       "scene": {

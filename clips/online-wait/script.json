@@ -20,7 +20,7 @@
       "sources": [
         "https://www.pushsquare.com/news/2026/11/psa-gta-6-does-not-have-online-multiplayer-at-launch"
       ],
-      "text": "GTA 5 got online in 2 weeks. What about GTA 6?",
+      "text": "Is GTA 6 Online late? GTA 5 got it in 2 weeks.",
       "visual": "artworks/Jason_and_Lucia_01/Jason_and_Lucia_01_portrait.jpg",
       "focus": 0.5,
       "dim": 0.15,
@@ -29,22 +29,20 @@
         "pos": "low",
         "hide": true,
         "em": [
-          "2",
-          "two",
-          "weeks.",
-          "6?"
-        ],
-        "lit": [
-          "gta",
-          "5",
-          "got",
-          "online",
-          "in",
+          "late?",
           "2",
           "two",
           "weeks."
+        ],
+        "lit": [
+          "is",
+          "gta",
+          "6",
+          "online",
+          "late?"
         ]
-      }
+      },
+      "chip_word": "weeks"
     },
     {
       "fact": [
@@ -56,7 +54,7 @@
       "sources": [
         "https://www.pushsquare.com/news/2026/11/psa-gta-6-does-not-have-online-multiplayer-at-launch"
       ],
-      "text": "It launched November 19th as a single-player game. No online mode at all.",
+      "text": "GTA 6 launched November 19th as a single-player game. No online mode at all.",
       "visual": "screenshots/People/Jason and Lucia/Jason_and_Lucia_16.jpg",
       "focus": 0.3,
       "dim": 0.24,
@@ -90,7 +88,7 @@
         "https://www.pushsquare.com/news/2026/11/psa-gta-6-does-not-have-online-multiplayer-at-launch",
         "https://gematsu.com/2018/11/read-dead-online-beta-early-access-begins-november-27-full-public-access-begins-november-30"
       ],
-      "text": "Red Dead 2's online beta took about a month. GTA 6 is past 3 weeks, still counting.",
+      "text": "Red Dead 2's online beta took about a month. GTA 6 is past 3 weeks, and still no date.",
       "visual": "screenshots/Places/Vice City/Vice_City_03.jpg",
       "focus": 0.5,
       "dim": 0.26,
@@ -136,7 +134,7 @@
       "visual": "screenshots/Places/Vice City/Vice_City_27.jpg",
       "focus": 0.55,
       "dim": 0.24,
-      "headline": "NOT EVEN AT TGA",
+      "headline": "NOT EVEN AT THE GAME AWARDS",
       "scene": {
         "type": "date",
         "title": "The Game Awards",
@@ -156,6 +154,30 @@
       }
     },
     {
+      "fact": "F372",
+      "status": "RUMOR",
+      "source": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
+      "sources": [
+        "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683"
+      ],
+      "text": "Rockstar reportedly aimed for about 6 months after launch.",
+      "visual": "screenshots/Places/Vice City/Vice_City_15.jpg",
+      "focus": 0.5,
+      "dim": 0.24,
+      "headline": "THE PLAN",
+      "scene": {
+        "type": "cards",
+        "title": "Kotaku · Dec 9",
+        "items": [
+          {
+            "t": "First target: ~6 months after launch",
+            "status": "RUMOR",
+            "word": "aimed"
+          }
+        ]
+      }
+    },
+    {
       "fact": [
         "F372",
         "F036"
@@ -166,49 +188,25 @@
         "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
         "https://www.forbes.com/sites/paultassi/2026/11/13/the-gta-6-online-release-date-is-far-off-says-new-report/"
       ],
-      "text": "Kotaku's sources now say it may not arrive until summer 2027, or even later.",
+      "text": "But Kotaku's sources now say it may not arrive until summer 2027, or even later.",
       "visual": "screenshots/Places/Leonida Keys/Leonida_Keys_01.jpg",
       "focus": 0.45,
       "dim": 0.24,
-      "headline": "THE REPORT",
-      "scene": {
-        "type": "cards",
-        "title": "Kotaku · Dec 9",
-        "items": [
-          {
-            "t": "GTA 6 Online: summer 2027 or later",
-            "status": "RUMOR",
-            "word": "summer"
-          }
-        ]
-      }
-    },
-    {
-      "fact": "F372",
-      "status": "RUMOR",
-      "source": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
-      "sources": [
-        "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683"
-      ],
-      "text": "Rockstar had reportedly aimed for about 6 months after launch.",
-      "visual": "screenshots/Places/Vice City/Vice_City_15.jpg",
-      "focus": 0.5,
-      "dim": 0.24,
-      "headline": "THE PLAN",
+      "headline": "NOW REPORTEDLY",
       "scene": {
         "type": "cards",
         "focus": "current",
-        "title": "Kotaku also reports",
+        "title": "Kotaku · Dec 9",
         "items": [
           {
-            "t": "Online: summer 2027 or later",
+            "t": "First target: ~6 months after launch",
             "status": "RUMOR",
             "pre": true
           },
           {
-            "t": "First target: ~6 months after launch",
+            "t": "GTA 6 Online: summer 2027 or later",
             "status": "RUMOR",
-            "word": "aimed"
+            "word": "summer"
           }
         ]
       }
